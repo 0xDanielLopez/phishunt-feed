@@ -1,11 +1,12 @@
 # phishunt.io blocklist - hosts file format
-# Entries: 775
-# Updated: 2026-11-28T20:04:38Z
+# Entries: 795
+# Updated: 2026-11-29T07:28:44Z
 # License: CC0 1.0
 # Source: https://phishunt.io/blocklist/hosts.txt
 # https://phishunt.io
 # Community-reported phishing domains. Use at your own risk.
 
+0.0.0.0 049lfm2s8rezerwacja.top
 0.0.0.0 098532-kraken.com
 0.0.0.0 1056804.com
 0.0.0.0 19349144-coinbase.com
@@ -15,12 +16,10 @@
 0.0.0.0 3177550-coinbase.com
 0.0.0.0 58733.sbs
 0.0.0.0 6710014.cc
-0.0.0.0 6zq29sv30sj6vz12va7.cfd
 0.0.0.0 822312-coinbase.com
 0.0.0.0 a2zapk.co
 0.0.0.0 a2zapk.dev
 0.0.0.0 a3.coinbase-secured.com
-0.0.0.0 account-netflix.top
 0.0.0.0 acct-goog1e.com
 0.0.0.0 achiit.github.io
 0.0.0.0 adb-viewersv.com
@@ -34,16 +33,15 @@
 0.0.0.0 alibabasauce.com
 0.0.0.0 alibabatradeonline.com
 0.0.0.0 all-music-spotify-vnzx.netlify.app
-0.0.0.0 allegrolokalnie.top
 0.0.0.0 amazon-game-online.life
 0.0.0.0 amazon-harshdeep.vercel.app
 0.0.0.0 amazon-section-opal.vercel.app
 0.0.0.0 amazon-slots.buzz
 0.0.0.0 amazon-slots.digital
+0.0.0.0 americanexpresstransportation.com
 0.0.0.0 amnesiacuracao.com
 0.0.0.0 anacms1.coinbase-secured.com
 0.0.0.0 apexrecoveryconsulting.com.glovonetwork.com
-0.0.0.0 apis.coinbase-secured.com
 0.0.0.0 app-trezor-starts.pages.dev
 0.0.0.0 app81-facebook.blogspot.com
 0.0.0.0 apple-cl0ud.com
@@ -84,8 +82,10 @@
 0.0.0.0 binancenn.com
 0.0.0.0 binanceokc.com
 0.0.0.0 binancereferralid.github.io
+0.0.0.0 binancethperks.com
 0.0.0.0 binanceuz.co
 0.0.0.0 binancewallett.blogspot.com
+0.0.0.0 bm521.cc
 0.0.0.0 bnext.es
 0.0.0.0 boost-coinbase-verify.web.app
 0.0.0.0 bradesco-conviteprincipal.com
@@ -109,6 +109,7 @@
 0.0.0.0 cashapp-liart.vercel.app
 0.0.0.0 cashapp-secure-account-access.165-154-255-254.cpanel.site
 0.0.0.0 cashappps.com
+0.0.0.0 cceng.netflixuae.com
 0.0.0.0 centralempresas.pro
 0.0.0.0 centre-google.com
 0.0.0.0 chatgpt-vwas-us.com
@@ -138,9 +139,11 @@
 0.0.0.0 comcastupdate1b.weebly.com
 0.0.0.0 comtqnxbwrc.coinbase-secured.com
 0.0.0.0 comwtsfiopg.coinbase-secured.com
+0.0.0.0 conversion-scotiabank.vercel.app
 0.0.0.0 correosicri.cc
 0.0.0.0 correosncr.cc
 0.0.0.0 cpanel.glovonetwork.com
+0.0.0.0 craftedbyecho.com
 0.0.0.0 creyt.cl
 0.0.0.0 ct.ws
 0.0.0.0 daservglobal.com
@@ -184,7 +187,6 @@
 0.0.0.0 emeklialbay.site
 0.0.0.0 employmentlawyerlongisland.com
 0.0.0.0 en-ledgre.pages.dev
-0.0.0.0 en-trezor-suite-io.square.site
 0.0.0.0 en-whatsapp.com
 0.0.0.0 eu-facebook.blogspot.com
 0.0.0.0 eventshouse.app
@@ -299,6 +301,8 @@
 0.0.0.0 get-googlemeet.com
 0.0.0.0 getdigicore.com
 0.0.0.0 ggzh-google.com.cn
+0.0.0.0 githubinform.netflixuae.com
+0.0.0.0 githubsubs.netflixuae.com
 0.0.0.0 glallegro.com
 0.0.0.0 gls-groaup.bond
 0.0.0.0 goku8.workers.dev
@@ -343,7 +347,6 @@
 0.0.0.0 hsbc-sec.com
 0.0.0.0 hsbcnetlivesupportchat.com
 0.0.0.0 hsbcprivatebanksupport.com
-0.0.0.0 https--www--roblox.com
 0.0.0.0 https-wwwv-roblox.co
 0.0.0.0 icloud-finm.com
 0.0.0.0 icloud-id.rip
@@ -356,6 +359,7 @@
 0.0.0.0 info-eng-ledgerlive-learn.typedream.app
 0.0.0.0 info-facebook.blogspot.com
 0.0.0.0 ingdirect-accesoweb-login.com
+0.0.0.0 ingdirect-incidencias-app.com
 0.0.0.0 ingdirect-portal-ingreso.com
 0.0.0.0 iniciamazon.com.br
 0.0.0.0 instagram-12.blogspot.com
@@ -451,16 +455,17 @@
 0.0.0.0 live-ledgre.com
 0.0.0.0 livepackagetracking.com
 0.0.0.0 lobster-cloud.com
+0.0.0.0 log--ledgrelive--connect.pages.dev
 0.0.0.0 log-in-facebook.blogspot.com
 0.0.0.0 login-coinbase.net
 0.0.0.0 login-facebookaccount.blogspot.com
 0.0.0.0 login-my-facebook.blogspot.com
 0.0.0.0 login-page-instagram.blogspot.com
 0.0.0.0 login-page-instagram.vercel.app
-0.0.0.0 login-xfinitysimple.weebly.com
 0.0.0.0 login.coinbase-secured.com
 0.0.0.0 lovefive-facebook.blogspot.com
 0.0.0.0 ly-facebook.blogspot.com
+0.0.0.0 m-facebookk.com.vn
 0.0.0.0 m-microsoft.com
 0.0.0.0 m.www.znzfgdld.login.microsoftonline-billing-verification-secured-help.51-254-125-38.cpanel.site
 0.0.0.0 m365cloud-microsoft.com
@@ -512,15 +517,16 @@
 0.0.0.0 my-kraken.com
 0.0.0.0 my-spotify.app
 0.0.0.0 mybluehost.me
+0.0.0.0 mydhlapp.com
 0.0.0.0 mylogin-microsoftonline.com
 0.0.0.0 mytemp.website
 0.0.0.0 neda-facebook.blogspot.com
+0.0.0.0 netflix-actualizar.com
 0.0.0.0 netflix-col.vercel.app
 0.0.0.0 netflix-coral-zeta.vercel.app
 0.0.0.0 netflix-dashboard-login.8-219-97-148.cpanel.site
 0.0.0.0 netflix-homepage-pi.vercel.app
 0.0.0.0 netflix-signin-update-payment-secured-billing-mainapp.8-219-97-148.cpanel.site
-0.0.0.0 netflix-support-center.com
 0.0.0.0 netflix-updateinfo.com
 0.0.0.0 netflix-updatepayment.com
 0.0.0.0 netflix-verification.fr
@@ -532,7 +538,6 @@
 0.0.0.0 netflixfeitoaqui.com.br
 0.0.0.0 netflixmedia.com
 0.0.0.0 netflixquebec.blogspot.com
-0.0.0.0 netflixuae.com
 0.0.0.0 netflixvoid.org
 0.0.0.0 netflixy-bixy.vercel.app
 0.0.0.0 netflixzap.com
@@ -545,6 +550,9 @@
 0.0.0.0 oauthe-xfinity.weebly.com
 0.0.0.0 oauthes-xfinity.weebly.com
 0.0.0.0 ofe.lol
+0.0.0.0 oferta-2837.sbs
+0.0.0.0 oferta-9544.sbs
+0.0.0.0 oferta2568902.top
 0.0.0.0 office365licensingsupport.com
 0.0.0.0 onedrive-live-shared-folder-attachment-microsoft365.com
 0.0.0.0 onedrive.business
@@ -581,12 +589,16 @@
 0.0.0.0 ph-whatsapp.com
 0.0.0.0 photos-instagram.vercel.app
 0.0.0.0 phpmyadmin.coinbase-secured.com
+0.0.0.0 pi-8758721.lat
+0.0.0.0 pl-oferta38025.cfd
+0.0.0.0 pl2059.sbs
 0.0.0.0 platform-kraken.cc
 0.0.0.0 play-amazon.site
-0.0.0.0 poland321.sbs
+0.0.0.0 poland-order.sbs
 0.0.0.0 porrtal-stpmex.com
 0.0.0.0 portall-stpmex.com
 0.0.0.0 premio-instagram.com
+0.0.0.0 premium-scotiabank.vercel.app
 0.0.0.0 prestamo-santander-cliente.vercel.app
 0.0.0.0 prod24.top
 0.0.0.0 profil-facebook-saya.blogspot.com
@@ -596,6 +608,7 @@
 0.0.0.0 recover-paypal-p73809.com
 0.0.0.0 recreate-instagrampage.vercel.app
 0.0.0.0 redeemgift-amazon.com
+0.0.0.0 reservationpoland-pl.cfd
 0.0.0.0 reserveringenavonturenboerderij.nl
 0.0.0.0 rev.it
 0.0.0.0 rezerwacja175798.click
@@ -632,11 +645,13 @@
 0.0.0.0 sexy-whatsapp.blogspot.com
 0.0.0.0 shslpskl.top
 0.0.0.0 signin.broker
+0.0.0.0 sip.coinbase-secured.com
 0.0.0.0 sk-facebook.blogspot.com
 0.0.0.0 sklsklpss.top
 0.0.0.0 skylar.web.id
 0.0.0.0 smallflyingarts.net
 0.0.0.0 snmxtehc.coinbase-secured.com
+0.0.0.0 sports.netflixuae.com
 0.0.0.0 spotify-client-beta.vercel.app
 0.0.0.0 spotify-login-teal.vercel.app
 0.0.0.0 spotifymode.org
@@ -645,6 +660,7 @@
 0.0.0.0 spotifypremiumz.net
 0.0.0.0 spotifyprimiumapk.com
 0.0.0.0 sso-site-ledgrr.square.site
+0.0.0.0 sso-trezor-io-start-cdn-en.typedream.app
 0.0.0.0 start-ledgren.zapier.app
 0.0.0.0 steam000.com
 0.0.0.0 steamcommunity.blog
@@ -689,8 +705,10 @@
 0.0.0.0 trustwallet-page.com
 0.0.0.0 trustwallet-tokentwtowner.vercel.app
 0.0.0.0 trustwalletindia-beta.vercel.app
+0.0.0.0 trustwalletinternational.com
 0.0.0.0 tunishopia.tn
 0.0.0.0 twitterbikeusahq.shop
+0.0.0.0 twittergroup.netflixuae.com
 0.0.0.0 under-security.in
 0.0.0.0 uniswap-binance.cn
 0.0.0.0 updata.net.cn
@@ -722,13 +740,14 @@
 0.0.0.0 webmail.glovonetwork.com
 0.0.0.0 webpage-edge-start-trezo.pages.dev
 0.0.0.0 wellsfargobanking.app
+0.0.0.0 wellsfargocustomerservice.com
 0.0.0.0 whatsapp-dp-images.in
 0.0.0.0 whatsapp-fast.vercel.app
 0.0.0.0 whatsapp-iamsuyash.vercel.app
 0.0.0.0 whatsapp-verify.blogspot.com
+0.0.0.0 whatsapp1-4f3.pages.dev
 0.0.0.0 whatsapp11-cnj.pages.dev
 0.0.0.0 whatsapp2233.com
-0.0.0.0 whatsappapk.org
 0.0.0.0 whatsappcampaign.online
 0.0.0.0 whatsappfreewhatsapp.blogspot.com
 0.0.0.0 whatsappo-ten.vercel.app
@@ -759,6 +778,7 @@
 0.0.0.0 www.www.www.xxdjqszw.amazon-signin-update-payment-secure-verify-billing-mainsec.52-234-07-169.cpanel.site
 0.0.0.0 www.www.znzfgdld.login.microsoftonline-billing-verification-secured-help.51-254-125-38.cpanel.site
 0.0.0.0 xfinity-106534.square.site
+0.0.0.0 xfinitydesktoplogin.weebly.com
 0.0.0.0 xfinityecure.weebly.com
 0.0.0.0 xfinityinfoltdorgltd.weebly.com
 0.0.0.0 xfinityloggingin.weebly.com

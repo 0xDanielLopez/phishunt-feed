@@ -1,11 +1,12 @@
 # phishunt.io blocklist - plain domain list (Pi-hole compatible)
-# Entries: 775
-# Updated: 2026-11-28T20:04:37Z
+# Entries: 795
+# Updated: 2026-11-29T07:23:15Z
 # License: CC0 1.0
 # Source: https://phishunt.io/blocklist/domains.txt
 # https://phishunt.io
 # Community-reported phishing domains. Use at your own risk.
 
+049lfm2s8rezerwacja.top
 098532-kraken.com
 1056804.com
 19349144-coinbase.com
@@ -15,12 +16,10 @@
 3177550-coinbase.com
 58733.sbs
 6710014.cc
-6zq29sv30sj6vz12va7.cfd
 822312-coinbase.com
 a2zapk.co
 a2zapk.dev
 a3.coinbase-secured.com
-account-netflix.top
 acct-goog1e.com
 achiit.github.io
 adb-viewersv.com
@@ -34,16 +33,15 @@ alibabamobaile.ir
 alibabasauce.com
 alibabatradeonline.com
 all-music-spotify-vnzx.netlify.app
-allegrolokalnie.top
 amazon-game-online.life
 amazon-harshdeep.vercel.app
 amazon-section-opal.vercel.app
 amazon-slots.buzz
 amazon-slots.digital
+americanexpresstransportation.com
 amnesiacuracao.com
 anacms1.coinbase-secured.com
 apexrecoveryconsulting.com.glovonetwork.com
-apis.coinbase-secured.com
 app-trezor-starts.pages.dev
 app81-facebook.blogspot.com
 apple-cl0ud.com
@@ -84,8 +82,10 @@ binancelivetrade.blogspot.com
 binancenn.com
 binanceokc.com
 binancereferralid.github.io
+binancethperks.com
 binanceuz.co
 binancewallett.blogspot.com
+bm521.cc
 bnext.es
 boost-coinbase-verify.web.app
 bradesco-conviteprincipal.com
@@ -109,6 +109,7 @@ cashapp-account-security-check.165-154-255-254.cpanel.site
 cashapp-liart.vercel.app
 cashapp-secure-account-access.165-154-255-254.cpanel.site
 cashappps.com
+cceng.netflixuae.com
 centralempresas.pro
 centre-google.com
 chatgpt-vwas-us.com
@@ -138,9 +139,11 @@ coma3.coinbase-secured.com
 comcastupdate1b.weebly.com
 comtqnxbwrc.coinbase-secured.com
 comwtsfiopg.coinbase-secured.com
+conversion-scotiabank.vercel.app
 correosicri.cc
 correosncr.cc
 cpanel.glovonetwork.com
+craftedbyecho.com
 creyt.cl
 ct.ws
 daservglobal.com
@@ -184,7 +187,6 @@ emekastudios.co.za
 emeklialbay.site
 employmentlawyerlongisland.com
 en-ledgre.pages.dev
-en-trezor-suite-io.square.site
 en-whatsapp.com
 eu-facebook.blogspot.com
 eventshouse.app
@@ -299,6 +301,8 @@ gestorweb.cl
 get-googlemeet.com
 getdigicore.com
 ggzh-google.com.cn
+githubinform.netflixuae.com
+githubsubs.netflixuae.com
 glallegro.com
 gls-groaup.bond
 goku8.workers.dev
@@ -343,7 +347,6 @@ hotmail666.com
 hsbc-sec.com
 hsbcnetlivesupportchat.com
 hsbcprivatebanksupport.com
-https--www--roblox.com
 https-wwwv-roblox.co
 icloud-finm.com
 icloud-id.rip
@@ -356,6 +359,7 @@ id53455.shop
 info-eng-ledgerlive-learn.typedream.app
 info-facebook.blogspot.com
 ingdirect-accesoweb-login.com
+ingdirect-incidencias-app.com
 ingdirect-portal-ingreso.com
 iniciamazon.com.br
 instagram-12.blogspot.com
@@ -451,16 +455,17 @@ leia-santander.vercel.app
 live-ledgre.com
 livepackagetracking.com
 lobster-cloud.com
+log--ledgrelive--connect.pages.dev
 log-in-facebook.blogspot.com
 login-coinbase.net
 login-facebookaccount.blogspot.com
 login-my-facebook.blogspot.com
 login-page-instagram.blogspot.com
 login-page-instagram.vercel.app
-login-xfinitysimple.weebly.com
 login.coinbase-secured.com
 lovefive-facebook.blogspot.com
 ly-facebook.blogspot.com
+m-facebookk.com.vn
 m-microsoft.com
 m.www.znzfgdld.login.microsoftonline-billing-verification-secured-help.51-254-125-38.cpanel.site
 m365cloud-microsoft.com
@@ -512,15 +517,16 @@ my-coinbase.vercel.app
 my-kraken.com
 my-spotify.app
 mybluehost.me
+mydhlapp.com
 mylogin-microsoftonline.com
 mytemp.website
 neda-facebook.blogspot.com
+netflix-actualizar.com
 netflix-col.vercel.app
 netflix-coral-zeta.vercel.app
 netflix-dashboard-login.8-219-97-148.cpanel.site
 netflix-homepage-pi.vercel.app
 netflix-signin-update-payment-secured-billing-mainapp.8-219-97-148.cpanel.site
-netflix-support-center.com
 netflix-updateinfo.com
 netflix-updatepayment.com
 netflix-verification.fr
@@ -532,7 +538,6 @@ netflixbymanoj.vercel.app
 netflixfeitoaqui.com.br
 netflixmedia.com
 netflixquebec.blogspot.com
-netflixuae.com
 netflixvoid.org
 netflixy-bixy.vercel.app
 netflixzap.com
@@ -545,6 +550,9 @@ oauthe-xfinity-comm.weebly.com
 oauthe-xfinity.weebly.com
 oauthes-xfinity.weebly.com
 ofe.lol
+oferta-2837.sbs
+oferta-9544.sbs
+oferta2568902.top
 office365licensingsupport.com
 onedrive-live-shared-folder-attachment-microsoft365.com
 onedrive.business
@@ -581,12 +589,16 @@ perfectgiftchoice.life
 ph-whatsapp.com
 photos-instagram.vercel.app
 phpmyadmin.coinbase-secured.com
+pi-8758721.lat
+pl-oferta38025.cfd
+pl2059.sbs
 platform-kraken.cc
 play-amazon.site
-poland321.sbs
+poland-order.sbs
 porrtal-stpmex.com
 portall-stpmex.com
 premio-instagram.com
+premium-scotiabank.vercel.app
 prestamo-santander-cliente.vercel.app
 prod24.top
 profil-facebook-saya.blogspot.com
@@ -596,6 +608,7 @@ railway.app
 recover-paypal-p73809.com
 recreate-instagrampage.vercel.app
 redeemgift-amazon.com
+reservationpoland-pl.cfd
 reserveringenavonturenboerderij.nl
 rev.it
 rezerwacja175798.click
@@ -632,11 +645,13 @@ seurexpress.wpenginepowered.com
 sexy-whatsapp.blogspot.com
 shslpskl.top
 signin.broker
+sip.coinbase-secured.com
 sk-facebook.blogspot.com
 sklsklpss.top
 skylar.web.id
 smallflyingarts.net
 snmxtehc.coinbase-secured.com
+sports.netflixuae.com
 spotify-client-beta.vercel.app
 spotify-login-teal.vercel.app
 spotifymode.org
@@ -645,6 +660,7 @@ spotifypremiummodapk.com.co
 spotifypremiumz.net
 spotifyprimiumapk.com
 sso-site-ledgrr.square.site
+sso-trezor-io-start-cdn-en.typedream.app
 start-ledgren.zapier.app
 steam000.com
 steamcommunity.blog
@@ -689,8 +705,10 @@ trustwallet-ownership.net
 trustwallet-page.com
 trustwallet-tokentwtowner.vercel.app
 trustwalletindia-beta.vercel.app
+trustwalletinternational.com
 tunishopia.tn
 twitterbikeusahq.shop
+twittergroup.netflixuae.com
 under-security.in
 uniswap-binance.cn
 updata.net.cn
@@ -722,13 +740,14 @@ webaccess-alert.com
 webmail.glovonetwork.com
 webpage-edge-start-trezo.pages.dev
 wellsfargobanking.app
+wellsfargocustomerservice.com
 whatsapp-dp-images.in
 whatsapp-fast.vercel.app
 whatsapp-iamsuyash.vercel.app
 whatsapp-verify.blogspot.com
+whatsapp1-4f3.pages.dev
 whatsapp11-cnj.pages.dev
 whatsapp2233.com
-whatsappapk.org
 whatsappcampaign.online
 whatsappfreewhatsapp.blogspot.com
 whatsappo-ten.vercel.app
@@ -759,6 +778,7 @@ www.www.www.www.www.appleid-support-security-verify.8-219-97-148.cpanel.site
 www.www.www.xxdjqszw.amazon-signin-update-payment-secure-verify-billing-mainsec.52-234-07-169.cpanel.site
 www.www.znzfgdld.login.microsoftonline-billing-verification-secured-help.51-254-125-38.cpanel.site
 xfinity-106534.square.site
+xfinitydesktoplogin.weebly.com
 xfinityecure.weebly.com
 xfinityinfoltdorgltd.weebly.com
 xfinityloggingin.weebly.com
