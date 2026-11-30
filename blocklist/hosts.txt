@@ -1,6 +1,6 @@
 # phishunt.io blocklist - hosts file format
-# Entries: 797
-# Updated: 2026-11-29T20:31:41Z
+# Entries: 812
+# Updated: 2026-11-30T08:24:51Z
 # License: CC0 1.0
 # Source: https://phishunt.io/blocklist/hosts.txt
 # https://phishunt.io
@@ -11,19 +11,18 @@
 0.0.0.0 19349144-coinbase.com
 0.0.0.0 199281-coinbase.com
 0.0.0.0 2017-facebook.blogspot.com
-0.0.0.0 258660e1-client.id
 0.0.0.0 3177550-coinbase.com
 0.0.0.0 6710014.cc
+0.0.0.0 780411.xyz
 0.0.0.0 822312-coinbase.com
 0.0.0.0 a2zapk.co
 0.0.0.0 a2zapk.dev
 0.0.0.0 a3.coinbase-secured.com
 0.0.0.0 acct-goog1e.com
 0.0.0.0 achiit.github.io
+0.0.0.0 activisionvip.net
 0.0.0.0 adb-viewersv.com
 0.0.0.0 admin.coinbase-secured.com
-0.0.0.0 adobe-arfwttabzcrorcomluanvggh.pages.dev
-0.0.0.0 adobe-oecikkqwuvaffpyruaysmftz.pages.dev
 0.0.0.0 adobefileviewer.dpdns.org
 0.0.0.0 adobeinstaller-virid.vercel.app
 0.0.0.0 agentforce.cc
@@ -35,15 +34,22 @@
 0.0.0.0 all-music-spotify-vnzx.netlify.app
 0.0.0.0 amazon-game-online.life
 0.0.0.0 amazon-harshdeep.vercel.app
+0.0.0.0 amazon-order-service.us
 0.0.0.0 amazon-section-opal.vercel.app
 0.0.0.0 amazon-slots.buzz
 0.0.0.0 amazon-slots.digital
 0.0.0.0 americanexpresstransportation.com
 0.0.0.0 amnesiacuracao.com
+0.0.0.0 an.web-binance-ba.com.cn
+0.0.0.0 an.web-cn-binance.com.cn
+0.0.0.0 an.zhorg-binance.com.cn
 0.0.0.0 anacms1.coinbase-secured.com
 0.0.0.0 anthonyrobbie302rir3.workers.dev
 0.0.0.0 apexrecoveryconsulting.com.glovonetwork.com
 0.0.0.0 app-trezor-starts.pages.dev
+0.0.0.0 app.web-binance-ba.com.cn
+0.0.0.0 app.web-cn-binance.com.cn
+0.0.0.0 app.zhorg-binance.com.cn
 0.0.0.0 app81-facebook.blogspot.com
 0.0.0.0 apple-cl0ud.com
 0.0.0.0 apple-supportt.click
@@ -54,9 +60,11 @@
 0.0.0.0 asso-entrautres.fr
 0.0.0.0 att-mail-com-110087.square.site
 0.0.0.0 attmail8566575.weebly.com
-0.0.0.0 aukcja-73819465.cfd
 0.0.0.0 autoconfig.glovonetwork.com
 0.0.0.0 avaturefed.net
+0.0.0.0 b.web-binance-ba.com.cn
+0.0.0.0 b.web-cn-binance.com.cn
+0.0.0.0 b.zhorg-binance.com.cn
 0.0.0.0 bankofamerica-tx.com
 0.0.0.0 bankofamericatreasury.info
 0.0.0.0 barclaysea.com
@@ -110,16 +118,24 @@
 0.0.0.0 cashapp-liart.vercel.app
 0.0.0.0 cashapp-secure-account-access.165-154-255-254.cpanel.site
 0.0.0.0 cashappps.com
-0.0.0.0 cceng.netflixuae.com
 0.0.0.0 centralempresas.pro
 0.0.0.0 centre-google.com
 0.0.0.0 chatgpt-vwas-us.com
 0.0.0.0 chatgpt0005.eu.org
 0.0.0.0 chatgptown.cn
 0.0.0.0 checkleaked.cc
+0.0.0.0 chinese.web-binance-ba.com.cn
+0.0.0.0 chinese.web-cn-binance.com.cn
+0.0.0.0 chinese.zhorg-binance.com.cn
 0.0.0.0 citrix-secure-access.com
 0.0.0.0 click-facebook.blogspot.com
 0.0.0.0 cn-fedex.com
+0.0.0.0 cn.web-binance-ba.com.cn
+0.0.0.0 cn.web-cn-binance.com.cn
+0.0.0.0 cn.zhorg-binance.com.cn
+0.0.0.0 cns.web-binance-ba.com.cn
+0.0.0.0 cns.web-cn-binance.com.cn
+0.0.0.0 cns.zhorg-binance.com.cn
 0.0.0.0 coinbase-advanced-trial.pages.dev
 0.0.0.0 coinbase-backup.com
 0.0.0.0 coinbase-billing.com
@@ -157,26 +173,15 @@
 0.0.0.0 discoveryloft.com
 0.0.0.0 docs--trezr-css.gitbook.io
 0.0.0.0 docs-google.com
+0.0.0.0 docusign-eab.pages.dev
 0.0.0.0 dogsitters.ie
 0.0.0.0 dothome.co.kr
 0.0.0.0 dow-nload-ledger-live--doc.typedream.app
-0.0.0.0 download-outlook.com
-0.0.0.0 dpd-bexnaro.com
-0.0.0.0 dpd-calnori.com
-0.0.0.0 dpd-calviro.click
-0.0.0.0 dpd-cenviro.com
 0.0.0.0 dpd-ie-kmr.club
-0.0.0.0 dpd-ie-pack.club
-0.0.0.0 dpd-ie-pack.vip
-0.0.0.0 dpd-ie-pzr.club
 0.0.0.0 dpd-ie-twn.link
-0.0.0.0 dpd-malvexa.click
 0.0.0.0 dpd-packages.club
 0.0.0.0 dpd-paketkosten.click
 0.0.0.0 dpd-polska.com
-0.0.0.0 dpd-ravlimo.com
-0.0.0.0 dpd-telvora.com
-0.0.0.0 dpd-xelvora.com
 0.0.0.0 drive03.com
 0.0.0.0 dropboxpdf.com
 0.0.0.0 e-docssign.net
@@ -304,8 +309,6 @@
 0.0.0.0 get-googlemeet.com
 0.0.0.0 getdigicore.com
 0.0.0.0 ggzh-google.com.cn
-0.0.0.0 githubinform.netflixuae.com
-0.0.0.0 githubsubs.netflixuae.com
 0.0.0.0 glallegro.com
 0.0.0.0 gls-groaup.bond
 0.0.0.0 goku8.workers.dev
@@ -343,8 +346,14 @@
 0.0.0.0 googlesupportt.netlify.app
 0.0.0.0 granometrics.io
 0.0.0.0 gruposuplidores.com
+0.0.0.0 hans.web-binance-ba.com.cn
+0.0.0.0 hans.web-cn-binance.com.cn
+0.0.0.0 hans.zhorg-binance.com.cn
 0.0.0.0 hashnode.dev
 0.0.0.0 hellzing.my.id
+0.0.0.0 home.web-binance-ba.com.cn
+0.0.0.0 home.web-cn-binance.com.cn
+0.0.0.0 home.zhorg-binance.com.cn
 0.0.0.0 hotmail-two.vercel.app
 0.0.0.0 hotmail666.com
 0.0.0.0 hsbc-sec.com
@@ -418,6 +427,9 @@
 0.0.0.0 internal-alerts.com
 0.0.0.0 io-docs--trezor.gitbook.io
 0.0.0.0 io-trezostarts.pages.dev
+0.0.0.0 ios.web-binance-ba.com.cn
+0.0.0.0 ios.web-cn-binance.com.cn
+0.0.0.0 ios.zhorg-binance.com.cn
 0.0.0.0 isha-dev.com
 0.0.0.0 itau-cassino.com
 0.0.0.0 itau-snowy.vercel.app
@@ -432,7 +444,6 @@
 0.0.0.0 kraken-17--at.net
 0.0.0.0 kraken-24.net
 0.0.0.0 kraken-binance.cn
-0.0.0.0 kraken-cc.com
 0.0.0.0 kraken-tor.co.com
 0.0.0.0 kuc0inlgin2.gitbook.io
 0.0.0.0 kuc0inlgin5.gitbook.io
@@ -472,7 +483,10 @@
 0.0.0.0 ly-facebook.blogspot.com
 0.0.0.0 m-facebookk.com.vn
 0.0.0.0 m-microsoft.com
+0.0.0.0 m.web-binance-ba.com.cn
+0.0.0.0 m.web-cn-binance.com.cn
 0.0.0.0 m.www.znzfgdld.login.microsoftonline-billing-verification-secured-help.51-254-125-38.cpanel.site
+0.0.0.0 m.zhorg-binance.com.cn
 0.0.0.0 m365cloud-microsoft.com
 0.0.0.0 m4ntapaset.ink
 0.0.0.0 mail.cashapp-account-recovery-verify.165-154-255-254.cpanel.site
@@ -543,6 +557,7 @@
 0.0.0.0 netflixfeitoaqui.com.br
 0.0.0.0 netflixmedia.com
 0.0.0.0 netflixquebec.blogspot.com
+0.0.0.0 netflixuae.com
 0.0.0.0 netflixvoid.org
 0.0.0.0 netflixy-bixy.vercel.app
 0.0.0.0 netflixzap.com
@@ -556,8 +571,7 @@
 0.0.0.0 oauthes-xfinity.weebly.com
 0.0.0.0 odakeegan74330j2.workers.dev
 0.0.0.0 ofe.lol
-0.0.0.0 oferta2568902.top
-0.0.0.0 oferta6831.cfd
+0.0.0.0 oferta-4902.sbs
 0.0.0.0 office365licensingsupport.com
 0.0.0.0 onedrive-live-shared-folder-attachment-microsoft365.com
 0.0.0.0 onedrive.business
@@ -595,10 +609,13 @@
 0.0.0.0 photos-instagram.vercel.app
 0.0.0.0 phpmyadmin.coinbase-secured.com
 0.0.0.0 pl-23847a7.sbs
+0.0.0.0 pl-oferta-9312-39123-342132-2312.sbs
+0.0.0.0 pl-oferta802389426.sbs
 0.0.0.0 platform-kraken.cc
 0.0.0.0 play-amazon.site
 0.0.0.0 porrtal-stpmex.com
 0.0.0.0 portall-stpmex.com
+0.0.0.0 postoffer2.top
 0.0.0.0 premio-instagram.com
 0.0.0.0 premium-scotiabank.vercel.app
 0.0.0.0 prestamo-santander-cliente.vercel.app
@@ -612,7 +629,6 @@
 0.0.0.0 redeemgift-amazon.com
 0.0.0.0 reserveringenavonturenboerderij.nl
 0.0.0.0 rev.it
-0.0.0.0 rezerwacja175798.click
 0.0.0.0 rheagerard691u9j2.workers.dev
 0.0.0.0 roblox.com.bo
 0.0.0.0 roblox.com.ee
@@ -631,7 +647,6 @@
 0.0.0.0 santander-comprovante-r7kqtg9ycnkpzgxvzk.duckdns.org
 0.0.0.0 santander-dev-week.vercel.app
 0.0.0.0 santander-inicio.vercel.app
-0.0.0.0 santander-revogar.com
 0.0.0.0 santanderarena.cl
 0.0.0.0 santandercitas.com
 0.0.0.0 saque-instagram.com
@@ -653,7 +668,6 @@
 0.0.0.0 skylar.web.id
 0.0.0.0 smallflyingarts.net
 0.0.0.0 snmxtehc.coinbase-secured.com
-0.0.0.0 sports.netflixuae.com
 0.0.0.0 spotify-client-beta.vercel.app
 0.0.0.0 spotify-login-teal.vercel.app
 0.0.0.0 spotifymode.org
@@ -678,6 +692,7 @@
 0.0.0.0 support.zoom.us.trojan.d165.dpdns.org
 0.0.0.0 support.zoom.us.vless.d165.dpdns.org
 0.0.0.0 support24h.app
+0.0.0.0 supporte-icloud.com
 0.0.0.0 swift-hsbc.com
 0.0.0.0 swswss.shop
 0.0.0.0 syracusehousepainters.com
@@ -709,7 +724,6 @@
 0.0.0.0 trustwalletindia-beta.vercel.app
 0.0.0.0 tunishopia.tn
 0.0.0.0 twitterbikeusahq.shop
-0.0.0.0 twittergroup.netflixuae.com
 0.0.0.0 under-security.in
 0.0.0.0 uniswap-binance.cn
 0.0.0.0 updata.net.cn
@@ -786,6 +800,7 @@
 0.0.0.0 xfinitymailogs.weebly.com
 0.0.0.0 xfinityteamhelper.weebly.com
 0.0.0.0 xfinityteamlogin.weebly.com
+0.0.0.0 xfinityupdates.com
 0.0.0.0 xfinitywebslogin.weebly.com
 0.0.0.0 xr-amazon.com
 0.0.0.0 xucoxuqh.amazon-signin-update-payment-secure-verify-billing-mainsec.54-037-73-097.cpanel.site

@@ -1,6 +1,6 @@
 # phishunt.io blocklist - plain domain list (Pi-hole compatible)
-# Entries: 797
-# Updated: 2026-11-29T20:30:52Z
+# Entries: 812
+# Updated: 2026-11-30T08:24:50Z
 # License: CC0 1.0
 # Source: https://phishunt.io/blocklist/domains.txt
 # https://phishunt.io
@@ -11,19 +11,18 @@
 19349144-coinbase.com
 199281-coinbase.com
 2017-facebook.blogspot.com
-258660e1-client.id
 3177550-coinbase.com
 6710014.cc
+780411.xyz
 822312-coinbase.com
 a2zapk.co
 a2zapk.dev
 a3.coinbase-secured.com
 acct-goog1e.com
 achiit.github.io
+activisionvip.net
 adb-viewersv.com
 admin.coinbase-secured.com
-adobe-arfwttabzcrorcomluanvggh.pages.dev
-adobe-oecikkqwuvaffpyruaysmftz.pages.dev
 adobefileviewer.dpdns.org
 adobeinstaller-virid.vercel.app
 agentforce.cc
@@ -35,15 +34,22 @@ alibabatradeonline.com
 all-music-spotify-vnzx.netlify.app
 amazon-game-online.life
 amazon-harshdeep.vercel.app
+amazon-order-service.us
 amazon-section-opal.vercel.app
 amazon-slots.buzz
 amazon-slots.digital
 americanexpresstransportation.com
 amnesiacuracao.com
+an.web-binance-ba.com.cn
+an.web-cn-binance.com.cn
+an.zhorg-binance.com.cn
 anacms1.coinbase-secured.com
 anthonyrobbie302rir3.workers.dev
 apexrecoveryconsulting.com.glovonetwork.com
 app-trezor-starts.pages.dev
+app.web-binance-ba.com.cn
+app.web-cn-binance.com.cn
+app.zhorg-binance.com.cn
 app81-facebook.blogspot.com
 apple-cl0ud.com
 apple-supportt.click
@@ -54,9 +60,11 @@ ashy-moss-0bc074f03.5.azurestaticapps.net
 asso-entrautres.fr
 att-mail-com-110087.square.site
 attmail8566575.weebly.com
-aukcja-73819465.cfd
 autoconfig.glovonetwork.com
 avaturefed.net
+b.web-binance-ba.com.cn
+b.web-cn-binance.com.cn
+b.zhorg-binance.com.cn
 bankofamerica-tx.com
 bankofamericatreasury.info
 barclaysea.com
@@ -110,16 +118,24 @@ cashapp-account-security-check.165-154-255-254.cpanel.site
 cashapp-liart.vercel.app
 cashapp-secure-account-access.165-154-255-254.cpanel.site
 cashappps.com
-cceng.netflixuae.com
 centralempresas.pro
 centre-google.com
 chatgpt-vwas-us.com
 chatgpt0005.eu.org
 chatgptown.cn
 checkleaked.cc
+chinese.web-binance-ba.com.cn
+chinese.web-cn-binance.com.cn
+chinese.zhorg-binance.com.cn
 citrix-secure-access.com
 click-facebook.blogspot.com
 cn-fedex.com
+cn.web-binance-ba.com.cn
+cn.web-cn-binance.com.cn
+cn.zhorg-binance.com.cn
+cns.web-binance-ba.com.cn
+cns.web-cn-binance.com.cn
+cns.zhorg-binance.com.cn
 coinbase-advanced-trial.pages.dev
 coinbase-backup.com
 coinbase-billing.com
@@ -157,26 +173,15 @@ dir.com.my
 discoveryloft.com
 docs--trezr-css.gitbook.io
 docs-google.com
+docusign-eab.pages.dev
 dogsitters.ie
 dothome.co.kr
 dow-nload-ledger-live--doc.typedream.app
-download-outlook.com
-dpd-bexnaro.com
-dpd-calnori.com
-dpd-calviro.click
-dpd-cenviro.com
 dpd-ie-kmr.club
-dpd-ie-pack.club
-dpd-ie-pack.vip
-dpd-ie-pzr.club
 dpd-ie-twn.link
-dpd-malvexa.click
 dpd-packages.club
 dpd-paketkosten.click
 dpd-polska.com
-dpd-ravlimo.com
-dpd-telvora.com
-dpd-xelvora.com
 drive03.com
 dropboxpdf.com
 e-docssign.net
@@ -304,8 +309,6 @@ gestorweb.cl
 get-googlemeet.com
 getdigicore.com
 ggzh-google.com.cn
-githubinform.netflixuae.com
-githubsubs.netflixuae.com
 glallegro.com
 gls-groaup.bond
 goku8.workers.dev
@@ -343,8 +346,14 @@ googlerelayinbox.blogspot.com
 googlesupportt.netlify.app
 granometrics.io
 gruposuplidores.com
+hans.web-binance-ba.com.cn
+hans.web-cn-binance.com.cn
+hans.zhorg-binance.com.cn
 hashnode.dev
 hellzing.my.id
+home.web-binance-ba.com.cn
+home.web-cn-binance.com.cn
+home.zhorg-binance.com.cn
 hotmail-two.vercel.app
 hotmail666.com
 hsbc-sec.com
@@ -418,6 +427,9 @@ instagramusicabrasilinstagram.blogspot.com
 internal-alerts.com
 io-docs--trezor.gitbook.io
 io-trezostarts.pages.dev
+ios.web-binance-ba.com.cn
+ios.web-cn-binance.com.cn
+ios.zhorg-binance.com.cn
 isha-dev.com
 itau-cassino.com
 itau-snowy.vercel.app
@@ -432,7 +444,6 @@ kraken--17att.net
 kraken-17--at.net
 kraken-24.net
 kraken-binance.cn
-kraken-cc.com
 kraken-tor.co.com
 kuc0inlgin2.gitbook.io
 kuc0inlgin5.gitbook.io
@@ -472,7 +483,10 @@ lovefive-facebook.blogspot.com
 ly-facebook.blogspot.com
 m-facebookk.com.vn
 m-microsoft.com
+m.web-binance-ba.com.cn
+m.web-cn-binance.com.cn
 m.www.znzfgdld.login.microsoftonline-billing-verification-secured-help.51-254-125-38.cpanel.site
+m.zhorg-binance.com.cn
 m365cloud-microsoft.com
 m4ntapaset.ink
 mail.cashapp-account-recovery-verify.165-154-255-254.cpanel.site
@@ -543,6 +557,7 @@ netflixbymanoj.vercel.app
 netflixfeitoaqui.com.br
 netflixmedia.com
 netflixquebec.blogspot.com
+netflixuae.com
 netflixvoid.org
 netflixy-bixy.vercel.app
 netflixzap.com
@@ -556,8 +571,7 @@ oauthe-xfinity.weebly.com
 oauthes-xfinity.weebly.com
 odakeegan74330j2.workers.dev
 ofe.lol
-oferta2568902.top
-oferta6831.cfd
+oferta-4902.sbs
 office365licensingsupport.com
 onedrive-live-shared-folder-attachment-microsoft365.com
 onedrive.business
@@ -595,10 +609,13 @@ ph-whatsapp.com
 photos-instagram.vercel.app
 phpmyadmin.coinbase-secured.com
 pl-23847a7.sbs
+pl-oferta-9312-39123-342132-2312.sbs
+pl-oferta802389426.sbs
 platform-kraken.cc
 play-amazon.site
 porrtal-stpmex.com
 portall-stpmex.com
+postoffer2.top
 premio-instagram.com
 premium-scotiabank.vercel.app
 prestamo-santander-cliente.vercel.app
@@ -612,7 +629,6 @@ recreate-instagrampage.vercel.app
 redeemgift-amazon.com
 reserveringenavonturenboerderij.nl
 rev.it
-rezerwacja175798.click
 rheagerard691u9j2.workers.dev
 roblox.com.bo
 roblox.com.ee
@@ -631,7 +647,6 @@ santander-comprovante-fr8kq2lm7xv9pqa4nx.duckdns.org
 santander-comprovante-r7kqtg9ycnkpzgxvzk.duckdns.org
 santander-dev-week.vercel.app
 santander-inicio.vercel.app
-santander-revogar.com
 santanderarena.cl
 santandercitas.com
 saque-instagram.com
@@ -653,7 +668,6 @@ sklsklpss.top
 skylar.web.id
 smallflyingarts.net
 snmxtehc.coinbase-secured.com
-sports.netflixuae.com
 spotify-client-beta.vercel.app
 spotify-login-teal.vercel.app
 spotifymode.org
@@ -678,6 +692,7 @@ support-barclays-inc.info
 support.zoom.us.trojan.d165.dpdns.org
 support.zoom.us.vless.d165.dpdns.org
 support24h.app
+supporte-icloud.com
 swift-hsbc.com
 swswss.shop
 syracusehousepainters.com
@@ -709,7 +724,6 @@ trustwallet-tokentwtowner.vercel.app
 trustwalletindia-beta.vercel.app
 tunishopia.tn
 twitterbikeusahq.shop
-twittergroup.netflixuae.com
 under-security.in
 uniswap-binance.cn
 updata.net.cn
@@ -786,6 +800,7 @@ xfinityloggingin.weebly.com
 xfinitymailogs.weebly.com
 xfinityteamhelper.weebly.com
 xfinityteamlogin.weebly.com
+xfinityupdates.com
 xfinitywebslogin.weebly.com
 xr-amazon.com
 xucoxuqh.amazon-signin-update-payment-secure-verify-billing-mainsec.54-037-73-097.cpanel.site
