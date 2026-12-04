@@ -1,12 +1,11 @@
 ! phishunt.io blocklist - uBlock Origin / AdGuard filter list
-! Entries: 717
-! Updated: 2026-12-04T07:56:29Z
+! Entries: 732
+! Updated: 2026-12-04T20:51:45Z
 ! License: CC0 1.0
 ! Source: https://phishunt.io/blocklist/adblock.txt
 ! https://phishunt.io
 ! Community-reported phishing domains. Use at your own risk.
 
-||098532-kraken.com^
 ||1056804.com^
 ||18kraken.cc^
 ||19349144-coinbase.com^
@@ -15,6 +14,7 @@
 ||3177550-coinbase.com^
 ||612736.cc^
 ||6710014.cc^
+||6e960cfc01e049.de^
 ||822312-coinbase.com^
 ||a2zapk.co^
 ||a2zapk.dev^
@@ -22,6 +22,7 @@
 ||aadcdn.microsoftspros.com^
 ||account.microsoftspros.com^
 ||acct-goog1e.com^
+||add-tx2-kraken.com^
 ||adobefileviewer.dpdns.org^
 ||adobegivesthanks.com^
 ||adobeinstaller-virid.vercel.app^
@@ -38,6 +39,7 @@
 ||amazon-harshdeep.vercel.app^
 ||amazon-order-service.us^
 ||amazon-section-opal.vercel.app^
+||amazon-slot.bar^
 ||amazon-slots.buzz^
 ||amazon-slots.digital^
 ||americanexpresstransportation.com^
@@ -81,6 +83,7 @@
 ||binancereferralid.github.io^
 ||binanceuz.co^
 ||binancewallett.blogspot.com^
+||binancezhongwenguanwangdd.org.cn^
 ||bnext.es^
 ||boost-coinbase-verify.web.app^
 ||bradesco-conviteprincipal.com^
@@ -106,6 +109,7 @@
 ||chatgptown.cn^
 ||ci1.binance-web.com^
 ||click-facebook.blogspot.com^
+||cnba-binance.com.cn^
 ||cnw-binance.com.cn^
 ||coinbase-advanced-trial.pages.dev^
 ||coinbase-backup.com^
@@ -124,7 +128,6 @@
 ||com-microsoftonline-ondrive.ca^
 ||comcastbhdj.weebly.com^
 ||comcastupdate1b.weebly.com^
-||comwellsfargo.com^
 ||correosncr.cc^
 ||cpanel.glovonetwork.com^
 ||creyt.cl^
@@ -139,8 +142,6 @@
 ||docs--trezr-css.gitbook.io^
 ||docs-google.com^
 ||docs-ledgrr-eng.square.site^
-||docusign-server-stat-8mty.bolt.host^
-||docusign-static-page-ofzj.bolt.host^
 ||dogsitters.ie^
 ||dothome.co.kr^
 ||dow-nload-ledger-live--doc.typedream.app^
@@ -150,20 +151,25 @@
 ||dr.binance-web.com^
 ||drive03.com^
 ||dropboxpdf.com^
+||dwp.binance-web.com^
+||dy.binance-web.com^
 ||e-docssign.net^
 ||ebay-app.com^
 ||ebay-phone-number.blogspot.com^
 ||ebay-seller-center-managedpayments.vercel.app^
 ||ebayreviewa.com^
-||elcorteingles-esqq55.sbs^
+||ee.binance-web.com^
 ||email-microsoft.com^
 ||emekastudios.co.za^
 ||employmentlawyerlongisland.com^
 ||en-whatsapp.com^
+||ene.binance-web.com^
 ||eu-facebook.blogspot.com^
 ||eventshouse.app^
 ||exodus-web3-saport.square.site^
 ||exoduswallethelpcenter.vercel.app^
+||f1r.binance-web.com^
+||f8.binance-web.com^
 ||faceb0okk.blogspot.com^
 ||facebok-facebook.blogspot.com^
 ||facebook--br.blogspot.com^
@@ -198,7 +204,6 @@
 ||facebook-login-page-kappa.vercel.app^
 ||facebook-login-page.blogspot.com^
 ||facebook-login-pages.blogspot.com^
-||facebook-login-web.github.io^
 ||facebook-login.vercel.app^
 ||facebook-logo.blogspot.com^
 ||facebook-new-security.blogspot.com^
@@ -263,7 +268,11 @@
 ||forsakens-crew-teman-facebook.blogspot.com^
 ||fotos-icloud.info^
 ||freeopenai.me^
+||ft.binance-web.com^
+||fw.binance-web.com^
 ||fwh.is^
+||fy.binance-web.com^
+||gar.binance-web.com^
 ||geosolum.com.br^
 ||gestorweb.cl^
 ||get-googlemeet.com^
@@ -286,12 +295,13 @@
 ||google1308.com^
 ||googleapps.lk^
 ||googleappsbr.com^
+||googlebr.com^
+||googlecloudservices.com^
 ||googlecontacts.email^
 ||googleepkay.com^
 ||googleeppay.com^
 ||googleeptay.com^
 ||googleepway.com^
-||googleinv.pages.dev^
 ||googlel0gin.netlify.app^
 ||googlelikenadav.com^
 ||googlelogos.com^
@@ -386,6 +396,7 @@
 ||klarnaplayes.shop^
 ||kora-office365.com^
 ||kraken--17att.net^
+||kraken-cc.com^
 ||kraken-onion.cc^
 ||kraken-tor.co.com^
 ||kraken-v2tor.info^
@@ -443,6 +454,7 @@
 ||meet-googlee7563454656.pages.dev^
 ||meet-googlee7823629056.pages.dev^
 ||meraksoul.com^
+||mercadonagpt-pt.fyi^
 ||metamask-connect.vercel.app^
 ||metamask-login.vercel.app^
 ||metamask-six.vercel.app^
@@ -514,7 +526,6 @@
 ||olashilex.github.io^
 ||onedrive-live-shared-folder-attachment-microsoft365.com^
 ||onedrive.business^
-||onyxcaotings.com^
 ||open-instagram.vercel.app^
 ||openanthropic.com^
 ||opensea-six.vercel.app^
@@ -543,7 +554,11 @@
 ||perfectgiftchoice.life^
 ||ph-whatsapp.com^
 ||photos-instagram.vercel.app^
+||pl-412542.cfd^
 ||pl-oferta-7308-8038-8038-8397.sbs^
+||pl-oferta-8208-8028-9028-8039.sbs^
+||pl-oferta19027150.sbs^
+||pl564356.shop^
 ||platform-kraken.cc^
 ||play-amazon.site^
 ||playstore-google.click^
@@ -610,6 +625,7 @@
 ||sue-wellsfargo.com^
 ||sugar-outlook.com^
 ||suite-app-docs-trezr.typedream.app^
+||suite-trezor-auth-sso.typedream.app^
 ||support-apple.help^
 ||support-appleld.info^
 ||support-barclays-inc.info^
@@ -645,6 +661,7 @@
 ||tunishopia.tn^
 ||updata.net.cn^
 ||us27zoom.us^
+||us30zoom.us^
 ||usps-vmts.azurewebsites.net^
 ||uspsaunitedworkforce.com^
 ||uspssmartparcellocker.tech^
@@ -660,6 +677,7 @@
 ||vinted.repair^
 ||vodafone-business-berlin.de^
 ||vodafone-business-berlin.store^
+||vodafone-dachau.de^
 ||vpnuse.eu.org^
 ||w1-whatsapp.com.cn^
 ||waplusapks.net^
@@ -673,7 +691,6 @@
 ||whatsapp-dp-images.in^
 ||whatsapp-fast.vercel.app^
 ||whatsapp-iamsuyash.vercel.app^
-||whatsapp-sex-free.pages.dev^
 ||whatsapp-verify.blogspot.com^
 ||whatsapp.blogspot.com^
 ||whatsapp11-cnj.pages.dev^
@@ -687,7 +704,6 @@
 ||windows-ledger-live.typedream.app^
 ||winnersvoyagetours.com^
 ||wise-transfer.com^
-||wolfpackadventure.surf^
 ||worldtk-whatsapp.com.cn^
 ||wvvw--roblox.com^
 ||ww-facebook.blogspot.com^
@@ -713,7 +729,6 @@
 ||xfinitywebslogin.weebly.com^
 ||xr-amazon.com^
 ||yahoo888.xyz^
-||yunjin-tec.com^
 ||yzz.me^
 ||z-facebook.blogspot.com^
 ||z-instagram.blogspot.com^

@@ -1,12 +1,11 @@
 # phishunt.io blocklist - hosts file format
-# Entries: 717
-# Updated: 2026-12-04T07:56:29Z
+# Entries: 732
+# Updated: 2026-12-04T20:51:44Z
 # License: CC0 1.0
 # Source: https://phishunt.io/blocklist/hosts.txt
 # https://phishunt.io
 # Community-reported phishing domains. Use at your own risk.
 
-0.0.0.0 098532-kraken.com
 0.0.0.0 1056804.com
 0.0.0.0 18kraken.cc
 0.0.0.0 19349144-coinbase.com
@@ -15,6 +14,7 @@
 0.0.0.0 3177550-coinbase.com
 0.0.0.0 612736.cc
 0.0.0.0 6710014.cc
+0.0.0.0 6e960cfc01e049.de
 0.0.0.0 822312-coinbase.com
 0.0.0.0 a2zapk.co
 0.0.0.0 a2zapk.dev
@@ -22,6 +22,7 @@
 0.0.0.0 aadcdn.microsoftspros.com
 0.0.0.0 account.microsoftspros.com
 0.0.0.0 acct-goog1e.com
+0.0.0.0 add-tx2-kraken.com
 0.0.0.0 adobefileviewer.dpdns.org
 0.0.0.0 adobegivesthanks.com
 0.0.0.0 adobeinstaller-virid.vercel.app
@@ -38,6 +39,7 @@
 0.0.0.0 amazon-harshdeep.vercel.app
 0.0.0.0 amazon-order-service.us
 0.0.0.0 amazon-section-opal.vercel.app
+0.0.0.0 amazon-slot.bar
 0.0.0.0 amazon-slots.buzz
 0.0.0.0 amazon-slots.digital
 0.0.0.0 americanexpresstransportation.com
@@ -81,6 +83,7 @@
 0.0.0.0 binancereferralid.github.io
 0.0.0.0 binanceuz.co
 0.0.0.0 binancewallett.blogspot.com
+0.0.0.0 binancezhongwenguanwangdd.org.cn
 0.0.0.0 bnext.es
 0.0.0.0 boost-coinbase-verify.web.app
 0.0.0.0 bradesco-conviteprincipal.com
@@ -106,6 +109,7 @@
 0.0.0.0 chatgptown.cn
 0.0.0.0 ci1.binance-web.com
 0.0.0.0 click-facebook.blogspot.com
+0.0.0.0 cnba-binance.com.cn
 0.0.0.0 cnw-binance.com.cn
 0.0.0.0 coinbase-advanced-trial.pages.dev
 0.0.0.0 coinbase-backup.com
@@ -124,7 +128,6 @@
 0.0.0.0 com-microsoftonline-ondrive.ca
 0.0.0.0 comcastbhdj.weebly.com
 0.0.0.0 comcastupdate1b.weebly.com
-0.0.0.0 comwellsfargo.com
 0.0.0.0 correosncr.cc
 0.0.0.0 cpanel.glovonetwork.com
 0.0.0.0 creyt.cl
@@ -139,8 +142,6 @@
 0.0.0.0 docs--trezr-css.gitbook.io
 0.0.0.0 docs-google.com
 0.0.0.0 docs-ledgrr-eng.square.site
-0.0.0.0 docusign-server-stat-8mty.bolt.host
-0.0.0.0 docusign-static-page-ofzj.bolt.host
 0.0.0.0 dogsitters.ie
 0.0.0.0 dothome.co.kr
 0.0.0.0 dow-nload-ledger-live--doc.typedream.app
@@ -150,20 +151,25 @@
 0.0.0.0 dr.binance-web.com
 0.0.0.0 drive03.com
 0.0.0.0 dropboxpdf.com
+0.0.0.0 dwp.binance-web.com
+0.0.0.0 dy.binance-web.com
 0.0.0.0 e-docssign.net
 0.0.0.0 ebay-app.com
 0.0.0.0 ebay-phone-number.blogspot.com
 0.0.0.0 ebay-seller-center-managedpayments.vercel.app
 0.0.0.0 ebayreviewa.com
-0.0.0.0 elcorteingles-esqq55.sbs
+0.0.0.0 ee.binance-web.com
 0.0.0.0 email-microsoft.com
 0.0.0.0 emekastudios.co.za
 0.0.0.0 employmentlawyerlongisland.com
 0.0.0.0 en-whatsapp.com
+0.0.0.0 ene.binance-web.com
 0.0.0.0 eu-facebook.blogspot.com
 0.0.0.0 eventshouse.app
 0.0.0.0 exodus-web3-saport.square.site
 0.0.0.0 exoduswallethelpcenter.vercel.app
+0.0.0.0 f1r.binance-web.com
+0.0.0.0 f8.binance-web.com
 0.0.0.0 faceb0okk.blogspot.com
 0.0.0.0 facebok-facebook.blogspot.com
 0.0.0.0 facebook--br.blogspot.com
@@ -198,7 +204,6 @@
 0.0.0.0 facebook-login-page-kappa.vercel.app
 0.0.0.0 facebook-login-page.blogspot.com
 0.0.0.0 facebook-login-pages.blogspot.com
-0.0.0.0 facebook-login-web.github.io
 0.0.0.0 facebook-login.vercel.app
 0.0.0.0 facebook-logo.blogspot.com
 0.0.0.0 facebook-new-security.blogspot.com
@@ -263,7 +268,11 @@
 0.0.0.0 forsakens-crew-teman-facebook.blogspot.com
 0.0.0.0 fotos-icloud.info
 0.0.0.0 freeopenai.me
+0.0.0.0 ft.binance-web.com
+0.0.0.0 fw.binance-web.com
 0.0.0.0 fwh.is
+0.0.0.0 fy.binance-web.com
+0.0.0.0 gar.binance-web.com
 0.0.0.0 geosolum.com.br
 0.0.0.0 gestorweb.cl
 0.0.0.0 get-googlemeet.com
@@ -286,12 +295,13 @@
 0.0.0.0 google1308.com
 0.0.0.0 googleapps.lk
 0.0.0.0 googleappsbr.com
+0.0.0.0 googlebr.com
+0.0.0.0 googlecloudservices.com
 0.0.0.0 googlecontacts.email
 0.0.0.0 googleepkay.com
 0.0.0.0 googleeppay.com
 0.0.0.0 googleeptay.com
 0.0.0.0 googleepway.com
-0.0.0.0 googleinv.pages.dev
 0.0.0.0 googlel0gin.netlify.app
 0.0.0.0 googlelikenadav.com
 0.0.0.0 googlelogos.com
@@ -386,6 +396,7 @@
 0.0.0.0 klarnaplayes.shop
 0.0.0.0 kora-office365.com
 0.0.0.0 kraken--17att.net
+0.0.0.0 kraken-cc.com
 0.0.0.0 kraken-onion.cc
 0.0.0.0 kraken-tor.co.com
 0.0.0.0 kraken-v2tor.info
@@ -443,6 +454,7 @@
 0.0.0.0 meet-googlee7563454656.pages.dev
 0.0.0.0 meet-googlee7823629056.pages.dev
 0.0.0.0 meraksoul.com
+0.0.0.0 mercadonagpt-pt.fyi
 0.0.0.0 metamask-connect.vercel.app
 0.0.0.0 metamask-login.vercel.app
 0.0.0.0 metamask-six.vercel.app
@@ -514,7 +526,6 @@
 0.0.0.0 olashilex.github.io
 0.0.0.0 onedrive-live-shared-folder-attachment-microsoft365.com
 0.0.0.0 onedrive.business
-0.0.0.0 onyxcaotings.com
 0.0.0.0 open-instagram.vercel.app
 0.0.0.0 openanthropic.com
 0.0.0.0 opensea-six.vercel.app
@@ -543,7 +554,11 @@
 0.0.0.0 perfectgiftchoice.life
 0.0.0.0 ph-whatsapp.com
 0.0.0.0 photos-instagram.vercel.app
+0.0.0.0 pl-412542.cfd
 0.0.0.0 pl-oferta-7308-8038-8038-8397.sbs
+0.0.0.0 pl-oferta-8208-8028-9028-8039.sbs
+0.0.0.0 pl-oferta19027150.sbs
+0.0.0.0 pl564356.shop
 0.0.0.0 platform-kraken.cc
 0.0.0.0 play-amazon.site
 0.0.0.0 playstore-google.click
@@ -610,6 +625,7 @@
 0.0.0.0 sue-wellsfargo.com
 0.0.0.0 sugar-outlook.com
 0.0.0.0 suite-app-docs-trezr.typedream.app
+0.0.0.0 suite-trezor-auth-sso.typedream.app
 0.0.0.0 support-apple.help
 0.0.0.0 support-appleld.info
 0.0.0.0 support-barclays-inc.info
@@ -645,6 +661,7 @@
 0.0.0.0 tunishopia.tn
 0.0.0.0 updata.net.cn
 0.0.0.0 us27zoom.us
+0.0.0.0 us30zoom.us
 0.0.0.0 usps-vmts.azurewebsites.net
 0.0.0.0 uspsaunitedworkforce.com
 0.0.0.0 uspssmartparcellocker.tech
@@ -660,6 +677,7 @@
 0.0.0.0 vinted.repair
 0.0.0.0 vodafone-business-berlin.de
 0.0.0.0 vodafone-business-berlin.store
+0.0.0.0 vodafone-dachau.de
 0.0.0.0 vpnuse.eu.org
 0.0.0.0 w1-whatsapp.com.cn
 0.0.0.0 waplusapks.net
@@ -673,7 +691,6 @@
 0.0.0.0 whatsapp-dp-images.in
 0.0.0.0 whatsapp-fast.vercel.app
 0.0.0.0 whatsapp-iamsuyash.vercel.app
-0.0.0.0 whatsapp-sex-free.pages.dev
 0.0.0.0 whatsapp-verify.blogspot.com
 0.0.0.0 whatsapp.blogspot.com
 0.0.0.0 whatsapp11-cnj.pages.dev
@@ -687,7 +704,6 @@
 0.0.0.0 windows-ledger-live.typedream.app
 0.0.0.0 winnersvoyagetours.com
 0.0.0.0 wise-transfer.com
-0.0.0.0 wolfpackadventure.surf
 0.0.0.0 worldtk-whatsapp.com.cn
 0.0.0.0 wvvw--roblox.com
 0.0.0.0 ww-facebook.blogspot.com
@@ -713,7 +729,6 @@
 0.0.0.0 xfinitywebslogin.weebly.com
 0.0.0.0 xr-amazon.com
 0.0.0.0 yahoo888.xyz
-0.0.0.0 yunjin-tec.com
 0.0.0.0 yzz.me
 0.0.0.0 z-facebook.blogspot.com
 0.0.0.0 z-instagram.blogspot.com
