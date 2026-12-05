@@ -1,6 +1,6 @@
 # phishunt.io blocklist - hosts file format
-# Entries: 732
-# Updated: 2026-12-04T20:51:44Z
+# Entries: 745
+# Updated: 2026-12-05T07:48:07Z
 # License: CC0 1.0
 # Source: https://phishunt.io/blocklist/hosts.txt
 # https://phishunt.io
@@ -16,6 +16,7 @@
 0.0.0.0 6710014.cc
 0.0.0.0 6e960cfc01e049.de
 0.0.0.0 822312-coinbase.com
+0.0.0.0 8331202-coinbase.com
 0.0.0.0 a2zapk.co
 0.0.0.0 a2zapk.dev
 0.0.0.0 a6c.binance-web.com
@@ -42,9 +43,9 @@
 0.0.0.0 amazon-slot.bar
 0.0.0.0 amazon-slots.buzz
 0.0.0.0 amazon-slots.digital
+0.0.0.0 amazon-slots.rest
 0.0.0.0 americanexpresstransportation.com
 0.0.0.0 amnesiacuracao.com
-0.0.0.0 antimoney-laundering.org
 0.0.0.0 apexrecoveryconsulting.com.glovonetwork.com
 0.0.0.0 app-trezor-starts.pages.dev
 0.0.0.0 app81-facebook.blogspot.com
@@ -106,6 +107,7 @@
 0.0.0.0 centre-google.com
 0.0.0.0 chatgpt-vwas-us.com
 0.0.0.0 chatgpt0005.eu.org
+0.0.0.0 chatgptaigt.com
 0.0.0.0 chatgptown.cn
 0.0.0.0 ci1.binance-web.com
 0.0.0.0 click-facebook.blogspot.com
@@ -115,13 +117,16 @@
 0.0.0.0 coinbase-backup.com
 0.0.0.0 coinbase-connetct.vercel.app
 0.0.0.0 coinbase-invest.com
+0.0.0.0 coinbase-login.framer.ai
 0.0.0.0 coinbase-secured.com
 0.0.0.0 coinbase-supportdesk.vercel.app
+0.0.0.0 coinbase-vault.firebaseapp.com
 0.0.0.0 coinbase.am.in
 0.0.0.0 coinbase2017.net
 0.0.0.0 coinbaseplogininin.gitbook.io
 0.0.0.0 coinbaseprotect.com
 0.0.0.0 coinbasevip2012.net
+0.0.0.0 coinbasewalletsupport.vercel.app
 0.0.0.0 coinbaseweb3wallet.com
 0.0.0.0 com-chz.vip
 0.0.0.0 com-microsoft-onedrive.ca
@@ -155,8 +160,10 @@
 0.0.0.0 dy.binance-web.com
 0.0.0.0 e-docssign.net
 0.0.0.0 ebay-app.com
+0.0.0.0 ebay-globalstore.com
 0.0.0.0 ebay-phone-number.blogspot.com
 0.0.0.0 ebay-seller-center-managedpayments.vercel.app
+0.0.0.0 ebay-wholesalestore.vip
 0.0.0.0 ebayreviewa.com
 0.0.0.0 ee.binance-web.com
 0.0.0.0 email-microsoft.com
@@ -164,6 +171,7 @@
 0.0.0.0 employmentlawyerlongisland.com
 0.0.0.0 en-whatsapp.com
 0.0.0.0 ene.binance-web.com
+0.0.0.0 epicgenetics.com
 0.0.0.0 eu-facebook.blogspot.com
 0.0.0.0 eventshouse.app
 0.0.0.0 exodus-web3-saport.square.site
@@ -324,9 +332,6 @@
 0.0.0.0 icloud-a-in.com
 0.0.0.0 icloud-finm.com
 0.0.0.0 icloud-fotos.app
-0.0.0.0 icloud-id.rip
-0.0.0.0 icloud-my.rip
-0.0.0.0 icloud-ny.rip
 0.0.0.0 icloud-p.com
 0.0.0.0 icloud.you
 0.0.0.0 icloud0411.com
@@ -417,6 +422,7 @@
 0.0.0.0 ld-icloud.info
 0.0.0.0 ledger-live-download-sso-conect.typedream.app
 0.0.0.0 ledger-live-login-web.square.site
+0.0.0.0 ledgerwallet.support
 0.0.0.0 ledgrr-start-info.gitbook.io
 0.0.0.0 ledgrr-strt-auth-io.square.site
 0.0.0.0 ledzer-live.square.site
@@ -442,6 +448,7 @@
 0.0.0.0 m.www.znzfgdld.login.microsoftonline-billing-verification-secured-help.51-254-125-38.cpanel.site
 0.0.0.0 m365cloud-microsoft.com
 0.0.0.0 m4ntapaset.ink
+0.0.0.0 ma-amazon.com
 0.0.0.0 mail.cashapp-account-recovery-verify.165-154-255-254.cpanel.site
 0.0.0.0 mail.cashapp-account-security-check.165-154-255-254.cpanel.site
 0.0.0.0 mail.cashapp-secure-account-access.165-154-255-254.cpanel.site
@@ -533,6 +540,7 @@
 0.0.0.0 opensealogin1.blogspot.com
 0.0.0.0 openseavxr.vercel.app
 0.0.0.0 ossama-instagram.vercel.app
+0.0.0.0 ouegw.org.cn
 0.0.0.0 outlook-8.onrender.com
 0.0.0.0 outlook-mailer.com
 0.0.0.0 outlook-notifications.com
@@ -551,14 +559,13 @@
 0.0.0.0 paypalacc.shop
 0.0.0.0 paypalcorp.blogspot.com
 0.0.0.0 paypall.shop
+0.0.0.0 paypalmoneyfree.com
 0.0.0.0 perfectgiftchoice.life
 0.0.0.0 ph-whatsapp.com
 0.0.0.0 photos-instagram.vercel.app
-0.0.0.0 pl-412542.cfd
 0.0.0.0 pl-oferta-7308-8038-8038-8397.sbs
 0.0.0.0 pl-oferta-8208-8028-9028-8039.sbs
 0.0.0.0 pl-oferta19027150.sbs
-0.0.0.0 pl564356.shop
 0.0.0.0 platform-kraken.cc
 0.0.0.0 play-amazon.site
 0.0.0.0 playstore-google.click
@@ -629,6 +636,7 @@
 0.0.0.0 support-apple.help
 0.0.0.0 support-appleld.info
 0.0.0.0 support-barclays-inc.info
+0.0.0.0 support-google.help
 0.0.0.0 support.zoom.us.on1.d165.dpdns.org
 0.0.0.0 support.zoom.us.trojan.d165.dpdns.org
 0.0.0.0 support.zoom.us.vless.d165.dpdns.org
@@ -648,6 +656,7 @@
 0.0.0.0 therelayservice.com
 0.0.0.0 tk-binance.cn
 0.0.0.0 trackingnumbers.org
+0.0.0.0 trezo.shop
 0.0.0.0 trezoorr--thego.gitbook.io
 0.0.0.0 trezor-eo-startd.pages.dev
 0.0.0.0 trezorguide.vercel.app
@@ -678,6 +687,7 @@
 0.0.0.0 vodafone-business-berlin.de
 0.0.0.0 vodafone-business-berlin.store
 0.0.0.0 vodafone-dachau.de
+0.0.0.0 vodafoner.top
 0.0.0.0 vpnuse.eu.org
 0.0.0.0 w1-whatsapp.com.cn
 0.0.0.0 waplusapks.net
@@ -691,6 +701,7 @@
 0.0.0.0 whatsapp-dp-images.in
 0.0.0.0 whatsapp-fast.vercel.app
 0.0.0.0 whatsapp-iamsuyash.vercel.app
+0.0.0.0 whatsapp-main.vercel.app
 0.0.0.0 whatsapp-verify.blogspot.com
 0.0.0.0 whatsapp.blogspot.com
 0.0.0.0 whatsapp11-cnj.pages.dev
@@ -720,10 +731,12 @@
 0.0.0.0 www.www.www.www.www.appleid-support-security-verify.8-219-97-148.cpanel.site
 0.0.0.0 www.www.znzfgdld.login.microsoftonline-billing-verification-secured-help.51-254-125-38.cpanel.site
 0.0.0.0 xfinity-106534.square.site
+0.0.0.0 xfinity-account-access.weebly.com
 0.0.0.0 xfinityecure.weebly.com
 0.0.0.0 xfinityinfoltdorgltd.weebly.com
 0.0.0.0 xfinityloggingin.weebly.com
 0.0.0.0 xfinitymailogs.weebly.com
+0.0.0.0 xfinitysigninpages.weebly.com
 0.0.0.0 xfinityteamhelper.weebly.com
 0.0.0.0 xfinityteamlogin.weebly.com
 0.0.0.0 xfinitywebslogin.weebly.com

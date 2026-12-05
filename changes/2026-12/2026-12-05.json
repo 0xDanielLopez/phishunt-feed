@@ -1,0 +1,45 @@
+{
+ "date": "2026-12-05",
+ "updated": "2026-12-05T07:48:07Z",
+ "source": "https://phishunt.io/feed.txt",
+ "license": "CC0-1.0",
+ "counts": {
+  "added": 23,
+  "removed": 8
+ },
+ "added": [
+  "http://coinbase-login.framer.ai",
+  "http://coinbasewalletsupport.vercel.app",
+  "http://ma-amazon.com",
+  "http://xfinity-account-access.weebly.com",
+  "http://xfinitysigninpages.weebly.com",
+  "https://amazon-slots.rest",
+  "https://app.8331202-coinbase.com",
+  "https://coinbase-vault.firebaseapp.com",
+  "https://cpcontacts.8331202-coinbase.com",
+  "https://ebay-globalstore.com",
+  "https://ebay-wholesalestore.vip",
+  "https://epicgenetics.com",
+  "https://metamask.ledgerwallet.support",
+  "https://ouegw.org.cn",
+  "https://pochtabank.pay.www.yandex.ozon.paypal-caseid89.paypalmoneyfree.com",
+  "https://support-google.help",
+  "https://trezo.shop",
+  "https://trezor.ledgerwallet.support",
+  "https://vinted.pl-oferta19027150.sbs/karta-graficzna-geforce-rtx-3060/2kmyagpas7md",
+  "https://vodafoner.top",
+  "https://web.chatgptaigt.com",
+  "https://whatsapp-main.vercel.app",
+  "https://whm.8331202-coinbase.com"
+ ],
+ "removed": [
+  "https://allegro.pl-412542.cfd/sony-playstation-5-pro-2tb-4k-ze/xlcoyt4rfnuz",
+  "https://allegrolokalnie.pl-412542.cfd/sony-playstation-5-pro-2tb-4k-ze/xlcoyt4rfnuz",
+  "https://icloud-id.rip",
+  "https://icloud-my.rip",
+  "https://icloud-ny.rip",
+  "https://paypal-password.antimoney-laundering.org",
+  "https://vinted.pl-412542.cfd/sony-playstation-5-pro-2tb-4k-ze/xlcoyt4rfnuz",
+  "https://vinted.pl564356.shop/drukarka-3d-bambu-lab-p2s/vnz4cnzyyb70"
+ ]
+}
