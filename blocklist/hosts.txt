@@ -1,6 +1,6 @@
 # phishunt.io blocklist - hosts file format
-# Entries: 745
-# Updated: 2026-12-05T07:48:07Z
+# Entries: 741
+# Updated: 2026-12-05T20:30:24Z
 # License: CC0 1.0
 # Source: https://phishunt.io/blocklist/hosts.txt
 # https://phishunt.io
@@ -11,6 +11,7 @@
 0.0.0.0 19349144-coinbase.com
 0.0.0.0 199281-coinbase.com
 0.0.0.0 2017-facebook.blogspot.com
+0.0.0.0 3-trustwallet.com
 0.0.0.0 3177550-coinbase.com
 0.0.0.0 612736.cc
 0.0.0.0 6710014.cc
@@ -24,6 +25,7 @@
 0.0.0.0 account.microsoftspros.com
 0.0.0.0 acct-goog1e.com
 0.0.0.0 add-tx2-kraken.com
+0.0.0.0 adobe-wgebozsnvizgvlastwljtnvr.pages.dev
 0.0.0.0 adobefileviewer.dpdns.org
 0.0.0.0 adobegivesthanks.com
 0.0.0.0 adobeinstaller-virid.vercel.app
@@ -72,11 +74,12 @@
 0.0.0.0 bill-account-netflix-dashboard.15-204-230-53.cpanel.site
 0.0.0.0 bill-account-netflix-dashboard.8-219-97-148.cpanel.site
 0.0.0.0 bill-netflix-dashboard-account.03-022-22-000.cpanel.site
+0.0.0.0 binance-channel.com
 0.0.0.0 binance-promo-code.vercel.app
 0.0.0.0 binance-red-packet.vercel.app
 0.0.0.0 binance-referral-code-btcbonus.vercel.app
 0.0.0.0 binance-register.blogspot.com
-0.0.0.0 binance-verif.com
+0.0.0.0 binance-shuttle.com
 0.0.0.0 binanceii.com
 0.0.0.0 binancelivetrade.blogspot.com
 0.0.0.0 binancenn.com
@@ -107,7 +110,6 @@
 0.0.0.0 centre-google.com
 0.0.0.0 chatgpt-vwas-us.com
 0.0.0.0 chatgpt0005.eu.org
-0.0.0.0 chatgptaigt.com
 0.0.0.0 chatgptown.cn
 0.0.0.0 ci1.binance-web.com
 0.0.0.0 click-facebook.blogspot.com
@@ -117,15 +119,11 @@
 0.0.0.0 coinbase-backup.com
 0.0.0.0 coinbase-connetct.vercel.app
 0.0.0.0 coinbase-invest.com
-0.0.0.0 coinbase-login.framer.ai
 0.0.0.0 coinbase-secured.com
 0.0.0.0 coinbase-supportdesk.vercel.app
-0.0.0.0 coinbase-vault.firebaseapp.com
 0.0.0.0 coinbase.am.in
-0.0.0.0 coinbase2017.net
 0.0.0.0 coinbaseplogininin.gitbook.io
 0.0.0.0 coinbaseprotect.com
-0.0.0.0 coinbasevip2012.net
 0.0.0.0 coinbasewalletsupport.vercel.app
 0.0.0.0 coinbaseweb3wallet.com
 0.0.0.0 com-chz.vip
@@ -152,7 +150,6 @@
 0.0.0.0 dow-nload-ledger-live--doc.typedream.app
 0.0.0.0 dpd-ie-kmr.club
 0.0.0.0 dpd-packages.club
-0.0.0.0 dpdaudyc.com
 0.0.0.0 dr.binance-web.com
 0.0.0.0 drive03.com
 0.0.0.0 dropboxpdf.com
@@ -160,6 +157,7 @@
 0.0.0.0 dy.binance-web.com
 0.0.0.0 e-docssign.net
 0.0.0.0 ebay-app.com
+0.0.0.0 ebay-globalmall.vip
 0.0.0.0 ebay-globalstore.com
 0.0.0.0 ebay-phone-number.blogspot.com
 0.0.0.0 ebay-seller-center-managedpayments.vercel.app
@@ -172,6 +170,7 @@
 0.0.0.0 en-whatsapp.com
 0.0.0.0 ene.binance-web.com
 0.0.0.0 epicgenetics.com
+0.0.0.0 epicgtx.com
 0.0.0.0 eu-facebook.blogspot.com
 0.0.0.0 eventshouse.app
 0.0.0.0 exodus-web3-saport.square.site
@@ -270,6 +269,8 @@
 0.0.0.0 facebooktechnicalsupportnumber123.blogspot.com
 0.0.0.0 facebookverifyyouraccount.blogspot.com
 0.0.0.0 facebookwebsite9.blogspot.com
+0.0.0.0 fedexasset.co
+0.0.0.0 fedexmx.app
 0.0.0.0 fedexsv.com
 0.0.0.0 fnamazon.com
 0.0.0.0 foroshgahma.com
@@ -298,12 +299,12 @@
 0.0.0.0 google-drive-jp.com
 0.0.0.0 google-k12-alert.com
 0.0.0.0 google-meet-app.com
+0.0.0.0 google-santamaria.pages.dev
 0.0.0.0 google-static-09.com
 0.0.0.0 google1208.com
 0.0.0.0 google1308.com
 0.0.0.0 googleapps.lk
 0.0.0.0 googleappsbr.com
-0.0.0.0 googlebr.com
 0.0.0.0 googlecloudservices.com
 0.0.0.0 googlecontacts.email
 0.0.0.0 googleepkay.com
@@ -422,7 +423,6 @@
 0.0.0.0 ld-icloud.info
 0.0.0.0 ledger-live-download-sso-conect.typedream.app
 0.0.0.0 ledger-live-login-web.square.site
-0.0.0.0 ledgerwallet.support
 0.0.0.0 ledgrr-start-info.gitbook.io
 0.0.0.0 ledgrr-strt-auth-io.square.site
 0.0.0.0 ledzer-live.square.site
@@ -432,6 +432,7 @@
 0.0.0.0 livepackagetracking.com
 0.0.0.0 lobster-cloud.com
 0.0.0.0 log-in-facebook.blogspot.com
+0.0.0.0 login-appleid.info
 0.0.0.0 login-coinbase.net
 0.0.0.0 login-facebookaccount.blogspot.com
 0.0.0.0 login-my-facebook.blogspot.com
@@ -486,7 +487,6 @@
 0.0.0.0 microsoft365businessbasic.com
 0.0.0.0 microsoft365updates.com
 0.0.0.0 microsoftjk.eu.org
-0.0.0.0 microsoftlab.net
 0.0.0.0 microsoftsignin.azurewebsites.net
 0.0.0.0 microsoftwordob.blogspot.com
 0.0.0.0 mirror-google.com
@@ -500,6 +500,7 @@
 0.0.0.0 mydhlapp.com
 0.0.0.0 mylogin-microsoftonline.com
 0.0.0.0 mytemp.website
+0.0.0.0 name-chatgpt.com
 0.0.0.0 neda-facebook.blogspot.com
 0.0.0.0 netflix-catalogue.com
 0.0.0.0 netflix-coral-zeta.vercel.app
@@ -530,7 +531,6 @@
 0.0.0.0 oauthe-xfinity.weebly.com
 0.0.0.0 oauthes-xfinity.weebly.com
 0.0.0.0 office365licensingsupport.com
-0.0.0.0 olashilex.github.io
 0.0.0.0 onedrive-live-shared-folder-attachment-microsoft365.com
 0.0.0.0 onedrive.business
 0.0.0.0 open-instagram.vercel.app
@@ -547,6 +547,7 @@
 0.0.0.0 outlook.microsoftspros.com
 0.0.0.0 outlookmail.social
 0.0.0.0 outlookmails.de
+0.0.0.0 p1.lat
 0.0.0.0 page-instagram.vercel.app
 0.0.0.0 page-kucoin-en-us.typedream.app
 0.0.0.0 pagina-inicial-instagram-anesoledar.vercel.app
@@ -570,6 +571,7 @@
 0.0.0.0 play-amazon.site
 0.0.0.0 playstore-google.click
 0.0.0.0 playstore-google.info
+0.0.0.0 postofferz.top
 0.0.0.0 premio-instagram.com
 0.0.0.0 prestamo-santander-cliente.vercel.app
 0.0.0.0 prodrivers.eu
@@ -615,8 +617,6 @@
 0.0.0.0 smallflyingarts.net
 0.0.0.0 spotify-client-beta.vercel.app
 0.0.0.0 spotify-login-teal.vercel.app
-0.0.0.0 spotify-music-dev.netlify.app
-0.0.0.0 spotify-profile.herokuapp.com
 0.0.0.0 spotifymode.org
 0.0.0.0 spotifypremiumapk.pk
 0.0.0.0 spotifypremiummodapk.com.co
@@ -636,7 +636,6 @@
 0.0.0.0 support-apple.help
 0.0.0.0 support-appleld.info
 0.0.0.0 support-barclays-inc.info
-0.0.0.0 support-google.help
 0.0.0.0 support.zoom.us.on1.d165.dpdns.org
 0.0.0.0 support.zoom.us.trojan.d165.dpdns.org
 0.0.0.0 support.zoom.us.vless.d165.dpdns.org
@@ -651,7 +650,6 @@
 0.0.0.0 teams-google.com
 0.0.0.0 telar.cl
 0.0.0.0 temporary.site
-0.0.0.0 temuvsamazon.com
 0.0.0.0 theamazon.vercel.app
 0.0.0.0 therelayservice.com
 0.0.0.0 tk-binance.cn
@@ -686,7 +684,6 @@
 0.0.0.0 vinted.repair
 0.0.0.0 vodafone-business-berlin.de
 0.0.0.0 vodafone-business-berlin.store
-0.0.0.0 vodafone-dachau.de
 0.0.0.0 vodafoner.top
 0.0.0.0 vpnuse.eu.org
 0.0.0.0 w1-whatsapp.com.cn
@@ -701,7 +698,6 @@
 0.0.0.0 whatsapp-dp-images.in
 0.0.0.0 whatsapp-fast.vercel.app
 0.0.0.0 whatsapp-iamsuyash.vercel.app
-0.0.0.0 whatsapp-main.vercel.app
 0.0.0.0 whatsapp-verify.blogspot.com
 0.0.0.0 whatsapp.blogspot.com
 0.0.0.0 whatsapp11-cnj.pages.dev

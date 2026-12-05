@@ -1,6 +1,6 @@
 ! phishunt.io blocklist - uBlock Origin / AdGuard filter list
-! Entries: 745
-! Updated: 2026-12-05T07:48:07Z
+! Entries: 741
+! Updated: 2026-12-05T20:30:25Z
 ! License: CC0 1.0
 ! Source: https://phishunt.io/blocklist/adblock.txt
 ! https://phishunt.io
@@ -11,6 +11,7 @@
 ||19349144-coinbase.com^
 ||199281-coinbase.com^
 ||2017-facebook.blogspot.com^
+||3-trustwallet.com^
 ||3177550-coinbase.com^
 ||612736.cc^
 ||6710014.cc^
@@ -24,6 +25,7 @@
 ||account.microsoftspros.com^
 ||acct-goog1e.com^
 ||add-tx2-kraken.com^
+||adobe-wgebozsnvizgvlastwljtnvr.pages.dev^
 ||adobefileviewer.dpdns.org^
 ||adobegivesthanks.com^
 ||adobeinstaller-virid.vercel.app^
@@ -72,11 +74,12 @@
 ||bill-account-netflix-dashboard.15-204-230-53.cpanel.site^
 ||bill-account-netflix-dashboard.8-219-97-148.cpanel.site^
 ||bill-netflix-dashboard-account.03-022-22-000.cpanel.site^
+||binance-channel.com^
 ||binance-promo-code.vercel.app^
 ||binance-red-packet.vercel.app^
 ||binance-referral-code-btcbonus.vercel.app^
 ||binance-register.blogspot.com^
-||binance-verif.com^
+||binance-shuttle.com^
 ||binanceii.com^
 ||binancelivetrade.blogspot.com^
 ||binancenn.com^
@@ -107,7 +110,6 @@
 ||centre-google.com^
 ||chatgpt-vwas-us.com^
 ||chatgpt0005.eu.org^
-||chatgptaigt.com^
 ||chatgptown.cn^
 ||ci1.binance-web.com^
 ||click-facebook.blogspot.com^
@@ -117,15 +119,11 @@
 ||coinbase-backup.com^
 ||coinbase-connetct.vercel.app^
 ||coinbase-invest.com^
-||coinbase-login.framer.ai^
 ||coinbase-secured.com^
 ||coinbase-supportdesk.vercel.app^
-||coinbase-vault.firebaseapp.com^
 ||coinbase.am.in^
-||coinbase2017.net^
 ||coinbaseplogininin.gitbook.io^
 ||coinbaseprotect.com^
-||coinbasevip2012.net^
 ||coinbasewalletsupport.vercel.app^
 ||coinbaseweb3wallet.com^
 ||com-chz.vip^
@@ -152,7 +150,6 @@
 ||dow-nload-ledger-live--doc.typedream.app^
 ||dpd-ie-kmr.club^
 ||dpd-packages.club^
-||dpdaudyc.com^
 ||dr.binance-web.com^
 ||drive03.com^
 ||dropboxpdf.com^
@@ -160,6 +157,7 @@
 ||dy.binance-web.com^
 ||e-docssign.net^
 ||ebay-app.com^
+||ebay-globalmall.vip^
 ||ebay-globalstore.com^
 ||ebay-phone-number.blogspot.com^
 ||ebay-seller-center-managedpayments.vercel.app^
@@ -172,6 +170,7 @@
 ||en-whatsapp.com^
 ||ene.binance-web.com^
 ||epicgenetics.com^
+||epicgtx.com^
 ||eu-facebook.blogspot.com^
 ||eventshouse.app^
 ||exodus-web3-saport.square.site^
@@ -270,6 +269,8 @@
 ||facebooktechnicalsupportnumber123.blogspot.com^
 ||facebookverifyyouraccount.blogspot.com^
 ||facebookwebsite9.blogspot.com^
+||fedexasset.co^
+||fedexmx.app^
 ||fedexsv.com^
 ||fnamazon.com^
 ||foroshgahma.com^
@@ -298,12 +299,12 @@
 ||google-drive-jp.com^
 ||google-k12-alert.com^
 ||google-meet-app.com^
+||google-santamaria.pages.dev^
 ||google-static-09.com^
 ||google1208.com^
 ||google1308.com^
 ||googleapps.lk^
 ||googleappsbr.com^
-||googlebr.com^
 ||googlecloudservices.com^
 ||googlecontacts.email^
 ||googleepkay.com^
@@ -422,7 +423,6 @@
 ||ld-icloud.info^
 ||ledger-live-download-sso-conect.typedream.app^
 ||ledger-live-login-web.square.site^
-||ledgerwallet.support^
 ||ledgrr-start-info.gitbook.io^
 ||ledgrr-strt-auth-io.square.site^
 ||ledzer-live.square.site^
@@ -432,6 +432,7 @@
 ||livepackagetracking.com^
 ||lobster-cloud.com^
 ||log-in-facebook.blogspot.com^
+||login-appleid.info^
 ||login-coinbase.net^
 ||login-facebookaccount.blogspot.com^
 ||login-my-facebook.blogspot.com^
@@ -486,7 +487,6 @@
 ||microsoft365businessbasic.com^
 ||microsoft365updates.com^
 ||microsoftjk.eu.org^
-||microsoftlab.net^
 ||microsoftsignin.azurewebsites.net^
 ||microsoftwordob.blogspot.com^
 ||mirror-google.com^
@@ -500,6 +500,7 @@
 ||mydhlapp.com^
 ||mylogin-microsoftonline.com^
 ||mytemp.website^
+||name-chatgpt.com^
 ||neda-facebook.blogspot.com^
 ||netflix-catalogue.com^
 ||netflix-coral-zeta.vercel.app^
@@ -530,7 +531,6 @@
 ||oauthe-xfinity.weebly.com^
 ||oauthes-xfinity.weebly.com^
 ||office365licensingsupport.com^
-||olashilex.github.io^
 ||onedrive-live-shared-folder-attachment-microsoft365.com^
 ||onedrive.business^
 ||open-instagram.vercel.app^
@@ -547,6 +547,7 @@
 ||outlook.microsoftspros.com^
 ||outlookmail.social^
 ||outlookmails.de^
+||p1.lat^
 ||page-instagram.vercel.app^
 ||page-kucoin-en-us.typedream.app^
 ||pagina-inicial-instagram-anesoledar.vercel.app^
@@ -570,6 +571,7 @@
 ||play-amazon.site^
 ||playstore-google.click^
 ||playstore-google.info^
+||postofferz.top^
 ||premio-instagram.com^
 ||prestamo-santander-cliente.vercel.app^
 ||prodrivers.eu^
@@ -615,8 +617,6 @@
 ||smallflyingarts.net^
 ||spotify-client-beta.vercel.app^
 ||spotify-login-teal.vercel.app^
-||spotify-music-dev.netlify.app^
-||spotify-profile.herokuapp.com^
 ||spotifymode.org^
 ||spotifypremiumapk.pk^
 ||spotifypremiummodapk.com.co^
@@ -636,7 +636,6 @@
 ||support-apple.help^
 ||support-appleld.info^
 ||support-barclays-inc.info^
-||support-google.help^
 ||support.zoom.us.on1.d165.dpdns.org^
 ||support.zoom.us.trojan.d165.dpdns.org^
 ||support.zoom.us.vless.d165.dpdns.org^
@@ -651,7 +650,6 @@
 ||teams-google.com^
 ||telar.cl^
 ||temporary.site^
-||temuvsamazon.com^
 ||theamazon.vercel.app^
 ||therelayservice.com^
 ||tk-binance.cn^
@@ -686,7 +684,6 @@
 ||vinted.repair^
 ||vodafone-business-berlin.de^
 ||vodafone-business-berlin.store^
-||vodafone-dachau.de^
 ||vodafoner.top^
 ||vpnuse.eu.org^
 ||w1-whatsapp.com.cn^
@@ -701,7 +698,6 @@
 ||whatsapp-dp-images.in^
 ||whatsapp-fast.vercel.app^
 ||whatsapp-iamsuyash.vercel.app^
-||whatsapp-main.vercel.app^
 ||whatsapp-verify.blogspot.com^
 ||whatsapp.blogspot.com^
 ||whatsapp11-cnj.pages.dev^
