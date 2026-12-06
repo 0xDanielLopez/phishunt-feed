@@ -1,6 +1,6 @@
 # phishunt.io blocklist - plain domain list (Pi-hole compatible)
-# Entries: 752
-# Updated: 2026-12-06T07:30:51Z
+# Entries: 764
+# Updated: 2026-12-06T20:21:10Z
 # License: CC0 1.0
 # Source: https://phishunt.io/blocklist/domains.txt
 # https://phishunt.io
@@ -26,6 +26,7 @@ aadcdn.microsoftspros.com
 account.microsoftspros.com
 acct-goog1e.com
 add-tx2-kraken.com
+adobe-ovxyaajndlplmceaasflofve.pages.dev
 adobefileviewer.dpdns.org
 adobegivesthanks.com
 adobeinstaller-virid.vercel.app
@@ -39,9 +40,11 @@ alibabamobaile.ir
 alibabasauce.com
 alibabatradeonline.com
 all-music-spotify-vnzx.netlify.app
+allegro.works
 amazon-game-online.life
 amazon-harshdeep.vercel.app
 amazon-order-service.us
+amazon-revss.com
 amazon-section-opal.vercel.app
 amazon-slot.bar
 amazon-slots.buzz
@@ -49,7 +52,6 @@ amazon-slots.digital
 amazon-slots.rest
 americanexpresstransportation.com
 amnesiacuracao.com
-antimoney-laundering.org
 apexrecoveryconsulting.com.glovonetwork.com
 app-trezor-starts.pages.dev
 app81-facebook.blogspot.com
@@ -63,9 +65,11 @@ asso-entrautres.fr
 at.binance-web.com
 att-mail-com-110087.square.site
 attmail8566575.weebly.com
+attmailerupdate-108544.square.site
 ausweis-kraken.com
 autoconfig.glovonetwork.com
 avaturefed.net
+b35159-facebookebertlangcom-3133.site.rb-hosting.io
 bankofamerica-tx.com
 bankofamericatreasury.info
 barclaysea.com
@@ -122,14 +126,17 @@ cnw-binance.com.cn
 coinbase-advanced-trial.pages.dev
 coinbase-backup.com
 coinbase-connetct.vercel.app
+coinbase-help.onrender.com
 coinbase-invest.com
 coinbase-rewards.weebly.com
 coinbase-secured.com
 coinbase-supportdesk.vercel.app
 coinbase-vault.onrender.com
 coinbase.am.in
+coinbaseassets.com
 coinbaseplogininin.gitbook.io
 coinbaseprotect.com
+coinbaseupdate.weebly.com
 coinbasevault.onrender.com
 coinbasewalletsupport.vercel.app
 coinbaseweb3wallet.com
@@ -139,10 +146,12 @@ com-microsoft-onedrive.ca
 com-microsoftonline-ondrive.ca
 comcastbhdj.weebly.com
 comcastupdate1b.weebly.com
+connect-metamask.io
 correosncr.cc
 cpanel.glovonetwork.com
 creyt.cl
 ct.ws
+cz-facebook.blogspot.com
 daservglobal.com
 de-paypal-sec.com
 de.binance-web.com
@@ -221,7 +230,6 @@ facebook-login-page.blogspot.com
 facebook-login-pages.blogspot.com
 facebook-login.vercel.app
 facebook-logo.blogspot.com
-facebook-new-security.blogspot.com
 facebook-ng.blogspot.com
 facebook-notification.blogspot.com
 facebook-official-page.blogspot.com
@@ -258,7 +266,6 @@ facebooklogin19.blogspot.com
 facebooklogin21.blogspot.com
 facebooklogin239.blogspot.com
 facebooklogin333.blogspot.com
-facebooklogin9902.blogspot.com
 facebooklogin99999.blogspot.com
 facebookloginapp.blogspot.com
 facebooklogincc.blogspot.com
@@ -279,12 +286,8 @@ facebooksociallink.blogspot.com
 facebooktechnicalsupportnumber123.blogspot.com
 facebookverifyyouraccount.blogspot.com
 facebookwebsite9.blogspot.com
-fedexasset.co
-fedexmx.app
 fedexsv.com
 fnamazon.com
-fontv.cc
-foroshgahma.com
 forsakens-crew-teman-facebook.blogspot.com
 fotos-icloud.info
 freeopenai.me
@@ -294,7 +297,6 @@ fwh.is
 fy.binance-web.com
 gamesec.live
 gar.binance-web.com
-geosolum.com.br
 gestorweb.cl
 get-googlemeet.com
 getdigicore.com
@@ -340,20 +342,20 @@ hellzing.my.id
 hotmail-two.vercel.app
 hotmail666.com
 hsbc-sec.com
+hsbcgivemeoffer.win
 icloud-a-in.com
 icloud-finm.com
 icloud-fotos.app
-icloud-p.com
 icloud.you
 icloud0411.com
 icloudhelp.com
-id-paypalservice.dev
 image-upscaling.net
 info-facebook.blogspot.com
 ingdirect-accesoweb-login.com
 ingdirect-incidencias-app.com
 ingdirect-portal-ingreso.com
 iniciamazon.com.br
+innapreston544306gwtjh64s.workers.dev
 instagram-2-blond.vercel.app
 instagram-baittouts-login.blogspot.com
 instagram-cam.vercel.app
@@ -377,6 +379,8 @@ instagram-register.blogspot.com
 instagram-services.com
 instagram-tip.blogspot.com
 instagram-zeta.vercel.app
+instagram3.vercel.app
+instagram5.vercel.app
 instagram90sedition.vercel.app
 instagramaccount.info
 instagramchatsview999.blogspot.com
@@ -395,12 +399,14 @@ instagramlogin77.blogspot.com
 instagramlogin99.blogspot.com
 instagramloginpage111.blogspot.com
 instagramloginpassword.blogspot.com
+instagramloginsignup.vercel.app
 instagrammalo.blogspot.com
 instagramrecovery.blogspot.com
 instagramsnp.blogspot.com
 instagramsupporte.vercel.app
 instagramsupportverify.blogspot.com
 instagramusicabrasilinstagram.blogspot.com
+interface-instagram.vercel.app
 internal-alerts.com
 io-docs--trezor.gitbook.io
 io-trezostarts.pages.dev
@@ -462,6 +468,7 @@ m.www.znzfgdld.login.microsoftonline-billing-verification-secured-help.51-254-12
 m365cloud-microsoft.com
 m4ntapaset.ink
 ma-amazon.com
+mail-google.pages.dev
 mail.cashapp-account-recovery-verify.165-154-255-254.cpanel.site
 mail.cashapp-account-security-check.165-154-255-254.cpanel.site
 mail.cashapp-secure-account-access.165-154-255-254.cpanel.site
@@ -535,6 +542,7 @@ netflixy-bixy.vercel.app
 netflixzap.com
 network-facebook.blogspot.com
 new-netflix-eight.vercel.app
+nextstepweb.org
 noreply-icloud.app
 ns1.az
 o356.ee
@@ -558,7 +566,6 @@ outlook-notifications.com
 outlook.microsoftspros.com
 outlookmail.social
 outlookmails.de
-p1.lat
 page-instagram.vercel.app
 page-kucoin-en-us.typedream.app
 pagina-inicial-instagram-anesoledar.vercel.app
@@ -568,14 +575,13 @@ paykmc.com
 paypal-com-aspi-dll.us
 paypal-password.blogspot.com
 paypal-verify.vercel.app
-paypalacc.shop
 paypalcorp.blogspot.com
 paypall.shop
 paypalmoneyfree.com
+peoplehello.ru
 perfectgiftchoice.life
 ph-whatsapp.com
 photos-instagram.vercel.app
-pl-7563897653.cfd
 pl-oferta-7308-8038-8038-8397.sbs
 pl-oferta-8208-8028-9028-8039.sbs
 platform-kraken.cc
@@ -597,6 +603,7 @@ remboursement-confirmation-vinted.bolt.host
 res.microsoftspros.com
 reserveringenavonturenboerderij.nl
 rev.it
+rivaldi-21.github.io
 roblox.com.bo
 roblox.com.ee
 roblox.com.et
@@ -653,6 +660,7 @@ support24h.app
 supporte-icloud.com
 swift-hsbc.com
 syracusehousepainters.com
+systeme.io
 t4-kraken.com
 tamil.bid
 tara-facebook.blogspot.com
@@ -676,6 +684,7 @@ trustwallet-ownership.net
 trustwallet-tokentwtowner.vercel.app
 trustwalletindia-beta.vercel.app
 tunishopia.tn
+undian-whatsapp58.blogspot.com
 updata.net.cn
 us27zoom.us
 us30zoom.us
@@ -714,10 +723,12 @@ whatsapp11-cnj.pages.dev
 whatsapp2233.com
 whatsapp724.blogspot.com
 whatsappapk.org
+whatsappbusinesscloud.com
 whatsappcampaign.online
 whatsappfreewhatsapp.blogspot.com
 whatsappjeni.online
 whatsappo-ten.vercel.app
+whatsappwebtop.blogspot.com
 whatsappzen.com
 windows-ledger-live.typedream.app
 winnersvoyagetours.com
@@ -743,6 +754,7 @@ xfinityecure.weebly.com
 xfinityinfoltdorgltd.weebly.com
 xfinityloggingin.weebly.com
 xfinitymailogs.weebly.com
+xfinityser67789.weebly.com
 xfinitysigninpages.weebly.com
 xfinityteamhelper.weebly.com
 xfinityteamlogin.weebly.com
