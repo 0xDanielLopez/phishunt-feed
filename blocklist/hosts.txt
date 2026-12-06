@@ -1,6 +1,6 @@
 # phishunt.io blocklist - hosts file format
-# Entries: 741
-# Updated: 2026-12-05T20:30:24Z
+# Entries: 752
+# Updated: 2026-12-06T07:35:44Z
 # License: CC0 1.0
 # Source: https://phishunt.io/blocklist/hosts.txt
 # https://phishunt.io
@@ -18,6 +18,7 @@
 0.0.0.0 6e960cfc01e049.de
 0.0.0.0 822312-coinbase.com
 0.0.0.0 8331202-coinbase.com
+0.0.0.0 956473coinbase.com
 0.0.0.0 a2zapk.co
 0.0.0.0 a2zapk.dev
 0.0.0.0 a6c.binance-web.com
@@ -25,7 +26,6 @@
 0.0.0.0 account.microsoftspros.com
 0.0.0.0 acct-goog1e.com
 0.0.0.0 add-tx2-kraken.com
-0.0.0.0 adobe-wgebozsnvizgvlastwljtnvr.pages.dev
 0.0.0.0 adobefileviewer.dpdns.org
 0.0.0.0 adobegivesthanks.com
 0.0.0.0 adobeinstaller-virid.vercel.app
@@ -33,6 +33,7 @@
 0.0.0.0 agiletechsolutionsinc.com
 0.0.0.0 ai.binance-web.com
 0.0.0.0 akc.binance-web.com
+0.0.0.0 alibaba889.vip
 0.0.0.0 alibaba99.com
 0.0.0.0 alibabamobaile.ir
 0.0.0.0 alibabasauce.com
@@ -48,12 +49,14 @@
 0.0.0.0 amazon-slots.rest
 0.0.0.0 americanexpresstransportation.com
 0.0.0.0 amnesiacuracao.com
+0.0.0.0 antimoney-laundering.org
 0.0.0.0 apexrecoveryconsulting.com.glovonetwork.com
 0.0.0.0 app-trezor-starts.pages.dev
 0.0.0.0 app81-facebook.blogspot.com
 0.0.0.0 apple-cl0ud.com
 0.0.0.0 appleid-icloudmac.com
 0.0.0.0 appleinc-support.info
+0.0.0.0 appweb-wetransfer-assurances.world
 0.0.0.0 argocts.com
 0.0.0.0 ashy-moss-0bc074f03.5.azurestaticapps.net
 0.0.0.0 asso-entrautres.fr
@@ -107,6 +110,7 @@
 0.0.0.0 cashapp-secures.io
 0.0.0.0 cashappps.com
 0.0.0.0 cdm.binance-web.com
+0.0.0.0 cek-profil-facebook-com1fgv234vdxytr6.blogspot.com
 0.0.0.0 centre-google.com
 0.0.0.0 chatgpt-vwas-us.com
 0.0.0.0 chatgpt0005.eu.org
@@ -119,13 +123,17 @@
 0.0.0.0 coinbase-backup.com
 0.0.0.0 coinbase-connetct.vercel.app
 0.0.0.0 coinbase-invest.com
+0.0.0.0 coinbase-rewards.weebly.com
 0.0.0.0 coinbase-secured.com
 0.0.0.0 coinbase-supportdesk.vercel.app
+0.0.0.0 coinbase-vault.onrender.com
 0.0.0.0 coinbase.am.in
 0.0.0.0 coinbaseplogininin.gitbook.io
 0.0.0.0 coinbaseprotect.com
+0.0.0.0 coinbasevault.onrender.com
 0.0.0.0 coinbasewalletsupport.vercel.app
 0.0.0.0 coinbaseweb3wallet.com
+0.0.0.0 colemancarlo418htj2.workers.dev
 0.0.0.0 com-chz.vip
 0.0.0.0 com-microsoft-onedrive.ca
 0.0.0.0 com-microsoftonline-ondrive.ca
@@ -139,7 +147,6 @@
 0.0.0.0 de-paypal-sec.com
 0.0.0.0 de.binance-web.com
 0.0.0.0 dhl-express-dev.firebaseapp.com
-0.0.0.0 dhlexpressservice.com
 0.0.0.0 discoveryloft.com
 0.0.0.0 do4.binance-web.com
 0.0.0.0 docs--trezr-css.gitbook.io
@@ -150,6 +157,7 @@
 0.0.0.0 dow-nload-ledger-live--doc.typedream.app
 0.0.0.0 dpd-ie-kmr.club
 0.0.0.0 dpd-packages.club
+0.0.0.0 dpdicz.top
 0.0.0.0 dr.binance-web.com
 0.0.0.0 drive03.com
 0.0.0.0 dropboxpdf.com
@@ -250,6 +258,7 @@
 0.0.0.0 facebooklogin21.blogspot.com
 0.0.0.0 facebooklogin239.blogspot.com
 0.0.0.0 facebooklogin333.blogspot.com
+0.0.0.0 facebooklogin9902.blogspot.com
 0.0.0.0 facebooklogin99999.blogspot.com
 0.0.0.0 facebookloginapp.blogspot.com
 0.0.0.0 facebooklogincc.blogspot.com
@@ -260,6 +269,7 @@
 0.0.0.0 facebookloginreview.blogspot.com
 0.0.0.0 facebookloginsignub.blogspot.com
 0.0.0.0 facebookloginss.blogspot.com
+0.0.0.0 facebookmz.blogspot.com
 0.0.0.0 facebookpage-noreplycenter.com
 0.0.0.0 facebookpagemanagement.com
 0.0.0.0 facebookpageslinkk.blogspot.com
@@ -273,6 +283,7 @@
 0.0.0.0 fedexmx.app
 0.0.0.0 fedexsv.com
 0.0.0.0 fnamazon.com
+0.0.0.0 fontv.cc
 0.0.0.0 foroshgahma.com
 0.0.0.0 forsakens-crew-teman-facebook.blogspot.com
 0.0.0.0 fotos-icloud.info
@@ -281,6 +292,7 @@
 0.0.0.0 fw.binance-web.com
 0.0.0.0 fwh.is
 0.0.0.0 fy.binance-web.com
+0.0.0.0 gamesec.live
 0.0.0.0 gar.binance-web.com
 0.0.0.0 geosolum.com.br
 0.0.0.0 gestorweb.cl
@@ -299,12 +311,10 @@
 0.0.0.0 google-drive-jp.com
 0.0.0.0 google-k12-alert.com
 0.0.0.0 google-meet-app.com
-0.0.0.0 google-santamaria.pages.dev
 0.0.0.0 google-static-09.com
 0.0.0.0 google1208.com
 0.0.0.0 google1308.com
 0.0.0.0 googleapps.lk
-0.0.0.0 googleappsbr.com
 0.0.0.0 googlecloudservices.com
 0.0.0.0 googlecontacts.email
 0.0.0.0 googleepkay.com
@@ -338,6 +348,7 @@
 0.0.0.0 icloud0411.com
 0.0.0.0 icloudhelp.com
 0.0.0.0 id-paypalservice.dev
+0.0.0.0 image-upscaling.net
 0.0.0.0 info-facebook.blogspot.com
 0.0.0.0 ingdirect-accesoweb-login.com
 0.0.0.0 ingdirect-incidencias-app.com
@@ -409,6 +420,7 @@
 0.0.0.0 kuc0inlgin2.gitbook.io
 0.0.0.0 kuc0inlgin5.gitbook.io
 0.0.0.0 kucoin-referral-code-pt.vercel.app
+0.0.0.0 kucoin006.com
 0.0.0.0 kucoinapp.pages.dev
 0.0.0.0 kucoinblock.com
 0.0.0.0 kucoindeep.com
@@ -470,7 +482,6 @@
 0.0.0.0 metamask-wallet.vercel.app
 0.0.0.0 metamask-web.vercel.app
 0.0.0.0 metamask173.blogspot.com
-0.0.0.0 metamaskcryptocards.com
 0.0.0.0 metamaskdiuxtension.gitbook.io
 0.0.0.0 metamaskemailverification.com
 0.0.0.0 metamaskextensionnn.gitbook.io
@@ -564,14 +575,13 @@
 0.0.0.0 perfectgiftchoice.life
 0.0.0.0 ph-whatsapp.com
 0.0.0.0 photos-instagram.vercel.app
+0.0.0.0 pl-7563897653.cfd
 0.0.0.0 pl-oferta-7308-8038-8038-8397.sbs
 0.0.0.0 pl-oferta-8208-8028-9028-8039.sbs
-0.0.0.0 pl-oferta19027150.sbs
 0.0.0.0 platform-kraken.cc
 0.0.0.0 play-amazon.site
 0.0.0.0 playstore-google.click
 0.0.0.0 playstore-google.info
-0.0.0.0 postofferz.top
 0.0.0.0 premio-instagram.com
 0.0.0.0 prestamo-santander-cliente.vercel.app
 0.0.0.0 prodrivers.eu
@@ -622,7 +632,6 @@
 0.0.0.0 spotifypremiummodapk.com.co
 0.0.0.0 spotifypremiumz.net
 0.0.0.0 spotifyprimiumapk.com
-0.0.0.0 sscope.sa
 0.0.0.0 sso-site-ledgrr.square.site
 0.0.0.0 steam000.com
 0.0.0.0 steamcommunity.blog
@@ -636,6 +645,7 @@
 0.0.0.0 support-apple.help
 0.0.0.0 support-appleld.info
 0.0.0.0 support-barclays-inc.info
+0.0.0.0 support-coinbase.blogspot.com
 0.0.0.0 support.zoom.us.on1.d165.dpdns.org
 0.0.0.0 support.zoom.us.trojan.d165.dpdns.org
 0.0.0.0 support.zoom.us.vless.d165.dpdns.org
@@ -703,6 +713,7 @@
 0.0.0.0 whatsapp11-cnj.pages.dev
 0.0.0.0 whatsapp2233.com
 0.0.0.0 whatsapp724.blogspot.com
+0.0.0.0 whatsappapk.org
 0.0.0.0 whatsappcampaign.online
 0.0.0.0 whatsappfreewhatsapp.blogspot.com
 0.0.0.0 whatsappjeni.online

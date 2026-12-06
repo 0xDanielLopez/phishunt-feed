@@ -1,6 +1,6 @@
 # phishunt.io blocklist - plain domain list (Pi-hole compatible)
-# Entries: 741
-# Updated: 2026-12-05T20:30:24Z
+# Entries: 752
+# Updated: 2026-12-06T07:30:51Z
 # License: CC0 1.0
 # Source: https://phishunt.io/blocklist/domains.txt
 # https://phishunt.io
@@ -18,6 +18,7 @@
 6e960cfc01e049.de
 822312-coinbase.com
 8331202-coinbase.com
+956473coinbase.com
 a2zapk.co
 a2zapk.dev
 a6c.binance-web.com
@@ -25,7 +26,6 @@ aadcdn.microsoftspros.com
 account.microsoftspros.com
 acct-goog1e.com
 add-tx2-kraken.com
-adobe-wgebozsnvizgvlastwljtnvr.pages.dev
 adobefileviewer.dpdns.org
 adobegivesthanks.com
 adobeinstaller-virid.vercel.app
@@ -33,6 +33,7 @@ agentforce.cc
 agiletechsolutionsinc.com
 ai.binance-web.com
 akc.binance-web.com
+alibaba889.vip
 alibaba99.com
 alibabamobaile.ir
 alibabasauce.com
@@ -48,12 +49,14 @@ amazon-slots.digital
 amazon-slots.rest
 americanexpresstransportation.com
 amnesiacuracao.com
+antimoney-laundering.org
 apexrecoveryconsulting.com.glovonetwork.com
 app-trezor-starts.pages.dev
 app81-facebook.blogspot.com
 apple-cl0ud.com
 appleid-icloudmac.com
 appleinc-support.info
+appweb-wetransfer-assurances.world
 argocts.com
 ashy-moss-0bc074f03.5.azurestaticapps.net
 asso-entrautres.fr
@@ -107,6 +110,7 @@ cashapp-account-security-check.165-154-255-254.cpanel.site
 cashapp-secures.io
 cashappps.com
 cdm.binance-web.com
+cek-profil-facebook-com1fgv234vdxytr6.blogspot.com
 centre-google.com
 chatgpt-vwas-us.com
 chatgpt0005.eu.org
@@ -119,13 +123,17 @@ coinbase-advanced-trial.pages.dev
 coinbase-backup.com
 coinbase-connetct.vercel.app
 coinbase-invest.com
+coinbase-rewards.weebly.com
 coinbase-secured.com
 coinbase-supportdesk.vercel.app
+coinbase-vault.onrender.com
 coinbase.am.in
 coinbaseplogininin.gitbook.io
 coinbaseprotect.com
+coinbasevault.onrender.com
 coinbasewalletsupport.vercel.app
 coinbaseweb3wallet.com
+colemancarlo418htj2.workers.dev
 com-chz.vip
 com-microsoft-onedrive.ca
 com-microsoftonline-ondrive.ca
@@ -139,7 +147,6 @@ daservglobal.com
 de-paypal-sec.com
 de.binance-web.com
 dhl-express-dev.firebaseapp.com
-dhlexpressservice.com
 discoveryloft.com
 do4.binance-web.com
 docs--trezr-css.gitbook.io
@@ -150,6 +157,7 @@ dothome.co.kr
 dow-nload-ledger-live--doc.typedream.app
 dpd-ie-kmr.club
 dpd-packages.club
+dpdicz.top
 dr.binance-web.com
 drive03.com
 dropboxpdf.com
@@ -250,6 +258,7 @@ facebooklogin19.blogspot.com
 facebooklogin21.blogspot.com
 facebooklogin239.blogspot.com
 facebooklogin333.blogspot.com
+facebooklogin9902.blogspot.com
 facebooklogin99999.blogspot.com
 facebookloginapp.blogspot.com
 facebooklogincc.blogspot.com
@@ -260,6 +269,7 @@ facebookloginpage2025.blogspot.com
 facebookloginreview.blogspot.com
 facebookloginsignub.blogspot.com
 facebookloginss.blogspot.com
+facebookmz.blogspot.com
 facebookpage-noreplycenter.com
 facebookpagemanagement.com
 facebookpageslinkk.blogspot.com
@@ -273,6 +283,7 @@ fedexasset.co
 fedexmx.app
 fedexsv.com
 fnamazon.com
+fontv.cc
 foroshgahma.com
 forsakens-crew-teman-facebook.blogspot.com
 fotos-icloud.info
@@ -281,6 +292,7 @@ ft.binance-web.com
 fw.binance-web.com
 fwh.is
 fy.binance-web.com
+gamesec.live
 gar.binance-web.com
 geosolum.com.br
 gestorweb.cl
@@ -299,12 +311,10 @@ google-contacts.email
 google-drive-jp.com
 google-k12-alert.com
 google-meet-app.com
-google-santamaria.pages.dev
 google-static-09.com
 google1208.com
 google1308.com
 googleapps.lk
-googleappsbr.com
 googlecloudservices.com
 googlecontacts.email
 googleepkay.com
@@ -338,6 +348,7 @@ icloud.you
 icloud0411.com
 icloudhelp.com
 id-paypalservice.dev
+image-upscaling.net
 info-facebook.blogspot.com
 ingdirect-accesoweb-login.com
 ingdirect-incidencias-app.com
@@ -409,6 +420,7 @@ kraken-v2tor.info
 kuc0inlgin2.gitbook.io
 kuc0inlgin5.gitbook.io
 kucoin-referral-code-pt.vercel.app
+kucoin006.com
 kucoinapp.pages.dev
 kucoinblock.com
 kucoindeep.com
@@ -470,7 +482,6 @@ metamask-walent.gitbook.io
 metamask-wallet.vercel.app
 metamask-web.vercel.app
 metamask173.blogspot.com
-metamaskcryptocards.com
 metamaskdiuxtension.gitbook.io
 metamaskemailverification.com
 metamaskextensionnn.gitbook.io
@@ -564,14 +575,13 @@ paypalmoneyfree.com
 perfectgiftchoice.life
 ph-whatsapp.com
 photos-instagram.vercel.app
+pl-7563897653.cfd
 pl-oferta-7308-8038-8038-8397.sbs
 pl-oferta-8208-8028-9028-8039.sbs
-pl-oferta19027150.sbs
 platform-kraken.cc
 play-amazon.site
 playstore-google.click
 playstore-google.info
-postofferz.top
 premio-instagram.com
 prestamo-santander-cliente.vercel.app
 prodrivers.eu
@@ -622,7 +632,6 @@ spotifypremiumapk.pk
 spotifypremiummodapk.com.co
 spotifypremiumz.net
 spotifyprimiumapk.com
-sscope.sa
 sso-site-ledgrr.square.site
 steam000.com
 steamcommunity.blog
@@ -636,6 +645,7 @@ suite-trezor-auth-sso.typedream.app
 support-apple.help
 support-appleld.info
 support-barclays-inc.info
+support-coinbase.blogspot.com
 support.zoom.us.on1.d165.dpdns.org
 support.zoom.us.trojan.d165.dpdns.org
 support.zoom.us.vless.d165.dpdns.org
@@ -703,6 +713,7 @@ whatsapp.blogspot.com
 whatsapp11-cnj.pages.dev
 whatsapp2233.com
 whatsapp724.blogspot.com
+whatsappapk.org
 whatsappcampaign.online
 whatsappfreewhatsapp.blogspot.com
 whatsappjeni.online
