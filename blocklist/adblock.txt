@@ -1,6 +1,6 @@
 ! phishunt.io blocklist - uBlock Origin / AdGuard filter list
-! Entries: 764
-! Updated: 2026-12-06T20:32:22Z
+! Entries: 760
+! Updated: 2026-12-07T08:14:56Z
 ! License: CC0 1.0
 ! Source: https://phishunt.io/blocklist/adblock.txt
 ! https://phishunt.io
@@ -9,7 +9,6 @@
 ||1056804.com^
 ||18kraken.cc^
 ||19349144-coinbase.com^
-||199281-coinbase.com^
 ||2017-facebook.blogspot.com^
 ||3-trustwallet.com^
 ||3177550-coinbase.com^
@@ -26,7 +25,6 @@
 ||account.microsoftspros.com^
 ||acct-goog1e.com^
 ||add-tx2-kraken.com^
-||adobe-ovxyaajndlplmceaasflofve.pages.dev^
 ||adobefileviewer.dpdns.org^
 ||adobegivesthanks.com^
 ||adobeinstaller-virid.vercel.app^
@@ -34,7 +32,6 @@
 ||agiletechsolutionsinc.com^
 ||ai.binance-web.com^
 ||akc.binance-web.com^
-||alibaba889.vip^
 ||alibaba99.com^
 ||alibabamobaile.ir^
 ||alibabasauce.com^
@@ -46,13 +43,11 @@
 ||amazon-order-service.us^
 ||amazon-revss.com^
 ||amazon-section-opal.vercel.app^
-||amazon-slot.bar^
 ||amazon-slots.buzz^
 ||amazon-slots.digital^
 ||amazon-slots.rest^
 ||americanexpresstransportation.com^
 ||amnesiacuracao.com^
-||apexrecoveryconsulting.com.glovonetwork.com^
 ||app-trezor-starts.pages.dev^
 ||app81-facebook.blogspot.com^
 ||apple-cl0ud.com^
@@ -67,7 +62,6 @@
 ||attmail8566575.weebly.com^
 ||attmailerupdate-108544.square.site^
 ||ausweis-kraken.com^
-||autoconfig.glovonetwork.com^
 ||avaturefed.net^
 ||b35159-facebookebertlangcom-3133.site.rb-hosting.io^
 ||bankofamerica-tx.com^
@@ -83,10 +77,12 @@
 ||bill-netflix-dashboard-account.03-022-22-000.cpanel.site^
 ||binance-channel.com^
 ||binance-promo-code.vercel.app^
+||binance-psi-eosin.vercel.app^
 ||binance-red-packet.vercel.app^
 ||binance-referral-code-btcbonus.vercel.app^
 ||binance-register.blogspot.com^
 ||binance-shuttle.com^
+||binance-square-portal.vercel.app^
 ||binanceii.com^
 ||binancelivetrade.blogspot.com^
 ||binancenn.com^
@@ -106,6 +102,7 @@
 ||bradesconvitecenturion.com^
 ||bradescoprincipalinvestimentos.com^
 ||brasil-facebook.blogspot.com^
+||bridge-trezo-cdnn.onrender.com^
 ||bridge-trezr-io-sso.square.site^
 ||buscarmi-icloud.app^
 ||bv.binance-web.com^
@@ -129,7 +126,6 @@
 ||coinbase-help.onrender.com^
 ||coinbase-invest.com^
 ||coinbase-rewards.weebly.com^
-||coinbase-secured.com^
 ||coinbase-supportdesk.vercel.app^
 ||coinbase-vault.onrender.com^
 ||coinbase.am.in^
@@ -146,9 +142,7 @@
 ||com-microsoftonline-ondrive.ca^
 ||comcastbhdj.weebly.com^
 ||comcastupdate1b.weebly.com^
-||connect-metamask.io^
 ||correosncr.cc^
-||cpanel.glovonetwork.com^
 ||creyt.cl^
 ||ct.ws^
 ||cz-facebook.blogspot.com^
@@ -167,6 +161,7 @@
 ||dpd-ie-kmr.club^
 ||dpd-packages.club^
 ||dpdicz.top^
+||dpdvipr.click^
 ||dr.binance-web.com^
 ||drive03.com^
 ||dropboxpdf.com^
@@ -175,15 +170,16 @@
 ||e-docssign.net^
 ||ebay-app.com^
 ||ebay-globalmall.vip^
-||ebay-globalstore.com^
 ||ebay-phone-number.blogspot.com^
 ||ebay-seller-center-managedpayments.vercel.app^
+||ebay-vietnam.com^
 ||ebay-wholesalestore.vip^
-||ebayreviewa.com^
 ||ee.binance-web.com^
+||elcorteingles-eucom.sbs^
 ||email-microsoft.com^
 ||emekastudios.co.za^
 ||employmentlawyerlongisland.com^
+||en-bridge-trezo-cdn.onrender.com^
 ||en-whatsapp.com^
 ||ene.binance-web.com^
 ||epicgenetics.com^
@@ -286,6 +282,7 @@
 ||facebooktechnicalsupportnumber123.blogspot.com^
 ||facebookverifyyouraccount.blogspot.com^
 ||facebookwebsite9.blogspot.com^
+||fedex-jp.com^
 ||fedexsv.com^
 ||fnamazon.com^
 ||forsakens-crew-teman-facebook.blogspot.com^
@@ -302,6 +299,7 @@
 ||getdigicore.com^
 ||ggzh-google.com.cn^
 ||glallegro.com^
+||glovonetwork.com^
 ||gls-protect.pro^
 ||goku8.workers.dev^
 ||google-advertising.co.za^
@@ -408,6 +406,7 @@
 ||instagramusicabrasilinstagram.blogspot.com^
 ||interface-instagram.vercel.app^
 ||internal-alerts.com^
+||io--trezorr.pages.dev^
 ||io-docs--trezor.gitbook.io^
 ||io-trezostarts.pages.dev^
 ||isha-dev.com^
@@ -446,6 +445,7 @@
 ||ledzer-live.square.site^
 ||leia-santander.vercel.app^
 ||lgincdn.microsoftspros.com^
+||lhttps-www--roblox.com^
 ||live-ledgre.com^
 ||livepackagetracking.com^
 ||lobster-cloud.com^
@@ -468,12 +468,10 @@
 ||m365cloud-microsoft.com^
 ||m4ntapaset.ink^
 ||ma-amazon.com^
-||mail-google.pages.dev^
 ||mail.cashapp-account-recovery-verify.165-154-255-254.cpanel.site^
 ||mail.cashapp-account-security-check.165-154-255-254.cpanel.site^
 ||mail.cashapp-secure-account-access.165-154-255-254.cpanel.site^
 ||mail.cashapp-verify-payment-info.165-154-255-254.cpanel.site^
-||mail.glovonetwork.com^
 ||mail.manage-cashapp-accountinformation.165-154-255-254.cpanel.site^
 ||manage-cashapp-accountinformation.165-154-255-254.cpanel.site^
 ||mb-facebook.blogspot.com^
@@ -483,6 +481,7 @@
 ||meraksoul.com^
 ||mercadonagpt-pt.fyi^
 ||metamask-connect.vercel.app^
+||metamask-guides.com^
 ||metamask-login.vercel.app^
 ||metamask-six.vercel.app^
 ||metamask-walent.gitbook.io^
@@ -491,6 +490,7 @@
 ||metamask173.blogspot.com^
 ||metamaskdiuxtension.gitbook.io^
 ||metamaskemailverification.com^
+||metamaskeswallet.gitbook.io^
 ||metamaskextensionnn.gitbook.io^
 ||metamaskiologii.gitbook.io^
 ||metamaskrlmxten.gitbook.io^
@@ -514,7 +514,6 @@
 ||my-coinbase.vercel.app^
 ||my-kraken.com^
 ||my-kraken.ru^
-||my-spotify.app^
 ||mydhlapp.com^
 ||mylogin-microsoftonline.com^
 ||mytemp.website^
@@ -577,8 +576,6 @@
 ||paypal-verify.vercel.app^
 ||paypalcorp.blogspot.com^
 ||paypall.shop^
-||paypalmoneyfree.com^
-||peoplehello.ru^
 ||perfectgiftchoice.life^
 ||ph-whatsapp.com^
 ||photos-instagram.vercel.app^
@@ -634,14 +631,12 @@
 ||smallflyingarts.net^
 ||spotify-client-beta.vercel.app^
 ||spotify-login-teal.vercel.app^
-||spotifymode.org^
 ||spotifypremiumapk.pk^
 ||spotifypremiummodapk.com.co^
 ||spotifypremiumz.net^
 ||spotifyprimiumapk.com^
 ||sso-site-ledgrr.square.site^
 ||steam000.com^
-||steamcommunity.blog^
 ||steamcommunity.ing^
 ||steuerquimica.cl^
 ||strutsupportsystems.com^
@@ -676,6 +671,7 @@
 ||trezoorr--thego.gitbook.io^
 ||trezor-eo-startd.pages.dev^
 ||trezorguide.vercel.app^
+||trezorstart.net^
 ||trezorsuite-app.gitbook.io^
 ||trezrhiwanlt.gitbook.io^
 ||truegamefishing.com^
@@ -686,6 +682,7 @@
 ||tunishopia.tn^
 ||undian-whatsapp58.blogspot.com^
 ||updata.net.cn^
+||us-trezr-start.pages.dev^
 ||us27zoom.us^
 ||us30zoom.us^
 ||usps-vmts.azurewebsites.net^
@@ -710,7 +707,6 @@
 ||wasmer.app^
 ||web-trezor-io-start-us.vercel.app^
 ||webaccess-alert.com^
-||webmail.glovonetwork.com^
 ||webpage-edge-start-trezo.pages.dev^
 ||wellsfargobanking.app^
 ||wellsfargochatservices.com^

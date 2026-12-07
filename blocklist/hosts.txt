@@ -1,6 +1,6 @@
 # phishunt.io blocklist - hosts file format
-# Entries: 764
-# Updated: 2026-12-06T20:32:21Z
+# Entries: 760
+# Updated: 2026-12-07T08:14:56Z
 # License: CC0 1.0
 # Source: https://phishunt.io/blocklist/hosts.txt
 # https://phishunt.io
@@ -9,7 +9,6 @@
 0.0.0.0 1056804.com
 0.0.0.0 18kraken.cc
 0.0.0.0 19349144-coinbase.com
-0.0.0.0 199281-coinbase.com
 0.0.0.0 2017-facebook.blogspot.com
 0.0.0.0 3-trustwallet.com
 0.0.0.0 3177550-coinbase.com
@@ -26,7 +25,6 @@
 0.0.0.0 account.microsoftspros.com
 0.0.0.0 acct-goog1e.com
 0.0.0.0 add-tx2-kraken.com
-0.0.0.0 adobe-ovxyaajndlplmceaasflofve.pages.dev
 0.0.0.0 adobefileviewer.dpdns.org
 0.0.0.0 adobegivesthanks.com
 0.0.0.0 adobeinstaller-virid.vercel.app
@@ -34,7 +32,6 @@
 0.0.0.0 agiletechsolutionsinc.com
 0.0.0.0 ai.binance-web.com
 0.0.0.0 akc.binance-web.com
-0.0.0.0 alibaba889.vip
 0.0.0.0 alibaba99.com
 0.0.0.0 alibabamobaile.ir
 0.0.0.0 alibabasauce.com
@@ -46,13 +43,11 @@
 0.0.0.0 amazon-order-service.us
 0.0.0.0 amazon-revss.com
 0.0.0.0 amazon-section-opal.vercel.app
-0.0.0.0 amazon-slot.bar
 0.0.0.0 amazon-slots.buzz
 0.0.0.0 amazon-slots.digital
 0.0.0.0 amazon-slots.rest
 0.0.0.0 americanexpresstransportation.com
 0.0.0.0 amnesiacuracao.com
-0.0.0.0 apexrecoveryconsulting.com.glovonetwork.com
 0.0.0.0 app-trezor-starts.pages.dev
 0.0.0.0 app81-facebook.blogspot.com
 0.0.0.0 apple-cl0ud.com
@@ -67,7 +62,6 @@
 0.0.0.0 attmail8566575.weebly.com
 0.0.0.0 attmailerupdate-108544.square.site
 0.0.0.0 ausweis-kraken.com
-0.0.0.0 autoconfig.glovonetwork.com
 0.0.0.0 avaturefed.net
 0.0.0.0 b35159-facebookebertlangcom-3133.site.rb-hosting.io
 0.0.0.0 bankofamerica-tx.com
@@ -83,10 +77,12 @@
 0.0.0.0 bill-netflix-dashboard-account.03-022-22-000.cpanel.site
 0.0.0.0 binance-channel.com
 0.0.0.0 binance-promo-code.vercel.app
+0.0.0.0 binance-psi-eosin.vercel.app
 0.0.0.0 binance-red-packet.vercel.app
 0.0.0.0 binance-referral-code-btcbonus.vercel.app
 0.0.0.0 binance-register.blogspot.com
 0.0.0.0 binance-shuttle.com
+0.0.0.0 binance-square-portal.vercel.app
 0.0.0.0 binanceii.com
 0.0.0.0 binancelivetrade.blogspot.com
 0.0.0.0 binancenn.com
@@ -106,6 +102,7 @@
 0.0.0.0 bradesconvitecenturion.com
 0.0.0.0 bradescoprincipalinvestimentos.com
 0.0.0.0 brasil-facebook.blogspot.com
+0.0.0.0 bridge-trezo-cdnn.onrender.com
 0.0.0.0 bridge-trezr-io-sso.square.site
 0.0.0.0 buscarmi-icloud.app
 0.0.0.0 bv.binance-web.com
@@ -129,7 +126,6 @@
 0.0.0.0 coinbase-help.onrender.com
 0.0.0.0 coinbase-invest.com
 0.0.0.0 coinbase-rewards.weebly.com
-0.0.0.0 coinbase-secured.com
 0.0.0.0 coinbase-supportdesk.vercel.app
 0.0.0.0 coinbase-vault.onrender.com
 0.0.0.0 coinbase.am.in
@@ -146,9 +142,7 @@
 0.0.0.0 com-microsoftonline-ondrive.ca
 0.0.0.0 comcastbhdj.weebly.com
 0.0.0.0 comcastupdate1b.weebly.com
-0.0.0.0 connect-metamask.io
 0.0.0.0 correosncr.cc
-0.0.0.0 cpanel.glovonetwork.com
 0.0.0.0 creyt.cl
 0.0.0.0 ct.ws
 0.0.0.0 cz-facebook.blogspot.com
@@ -167,6 +161,7 @@
 0.0.0.0 dpd-ie-kmr.club
 0.0.0.0 dpd-packages.club
 0.0.0.0 dpdicz.top
+0.0.0.0 dpdvipr.click
 0.0.0.0 dr.binance-web.com
 0.0.0.0 drive03.com
 0.0.0.0 dropboxpdf.com
@@ -175,15 +170,16 @@
 0.0.0.0 e-docssign.net
 0.0.0.0 ebay-app.com
 0.0.0.0 ebay-globalmall.vip
-0.0.0.0 ebay-globalstore.com
 0.0.0.0 ebay-phone-number.blogspot.com
 0.0.0.0 ebay-seller-center-managedpayments.vercel.app
+0.0.0.0 ebay-vietnam.com
 0.0.0.0 ebay-wholesalestore.vip
-0.0.0.0 ebayreviewa.com
 0.0.0.0 ee.binance-web.com
+0.0.0.0 elcorteingles-eucom.sbs
 0.0.0.0 email-microsoft.com
 0.0.0.0 emekastudios.co.za
 0.0.0.0 employmentlawyerlongisland.com
+0.0.0.0 en-bridge-trezo-cdn.onrender.com
 0.0.0.0 en-whatsapp.com
 0.0.0.0 ene.binance-web.com
 0.0.0.0 epicgenetics.com
@@ -286,6 +282,7 @@
 0.0.0.0 facebooktechnicalsupportnumber123.blogspot.com
 0.0.0.0 facebookverifyyouraccount.blogspot.com
 0.0.0.0 facebookwebsite9.blogspot.com
+0.0.0.0 fedex-jp.com
 0.0.0.0 fedexsv.com
 0.0.0.0 fnamazon.com
 0.0.0.0 forsakens-crew-teman-facebook.blogspot.com
@@ -302,6 +299,7 @@
 0.0.0.0 getdigicore.com
 0.0.0.0 ggzh-google.com.cn
 0.0.0.0 glallegro.com
+0.0.0.0 glovonetwork.com
 0.0.0.0 gls-protect.pro
 0.0.0.0 goku8.workers.dev
 0.0.0.0 google-advertising.co.za
@@ -408,6 +406,7 @@
 0.0.0.0 instagramusicabrasilinstagram.blogspot.com
 0.0.0.0 interface-instagram.vercel.app
 0.0.0.0 internal-alerts.com
+0.0.0.0 io--trezorr.pages.dev
 0.0.0.0 io-docs--trezor.gitbook.io
 0.0.0.0 io-trezostarts.pages.dev
 0.0.0.0 isha-dev.com
@@ -446,6 +445,7 @@
 0.0.0.0 ledzer-live.square.site
 0.0.0.0 leia-santander.vercel.app
 0.0.0.0 lgincdn.microsoftspros.com
+0.0.0.0 lhttps-www--roblox.com
 0.0.0.0 live-ledgre.com
 0.0.0.0 livepackagetracking.com
 0.0.0.0 lobster-cloud.com
@@ -468,12 +468,10 @@
 0.0.0.0 m365cloud-microsoft.com
 0.0.0.0 m4ntapaset.ink
 0.0.0.0 ma-amazon.com
-0.0.0.0 mail-google.pages.dev
 0.0.0.0 mail.cashapp-account-recovery-verify.165-154-255-254.cpanel.site
 0.0.0.0 mail.cashapp-account-security-check.165-154-255-254.cpanel.site
 0.0.0.0 mail.cashapp-secure-account-access.165-154-255-254.cpanel.site
 0.0.0.0 mail.cashapp-verify-payment-info.165-154-255-254.cpanel.site
-0.0.0.0 mail.glovonetwork.com
 0.0.0.0 mail.manage-cashapp-accountinformation.165-154-255-254.cpanel.site
 0.0.0.0 manage-cashapp-accountinformation.165-154-255-254.cpanel.site
 0.0.0.0 mb-facebook.blogspot.com
@@ -483,6 +481,7 @@
 0.0.0.0 meraksoul.com
 0.0.0.0 mercadonagpt-pt.fyi
 0.0.0.0 metamask-connect.vercel.app
+0.0.0.0 metamask-guides.com
 0.0.0.0 metamask-login.vercel.app
 0.0.0.0 metamask-six.vercel.app
 0.0.0.0 metamask-walent.gitbook.io
@@ -491,6 +490,7 @@
 0.0.0.0 metamask173.blogspot.com
 0.0.0.0 metamaskdiuxtension.gitbook.io
 0.0.0.0 metamaskemailverification.com
+0.0.0.0 metamaskeswallet.gitbook.io
 0.0.0.0 metamaskextensionnn.gitbook.io
 0.0.0.0 metamaskiologii.gitbook.io
 0.0.0.0 metamaskrlmxten.gitbook.io
@@ -514,7 +514,6 @@
 0.0.0.0 my-coinbase.vercel.app
 0.0.0.0 my-kraken.com
 0.0.0.0 my-kraken.ru
-0.0.0.0 my-spotify.app
 0.0.0.0 mydhlapp.com
 0.0.0.0 mylogin-microsoftonline.com
 0.0.0.0 mytemp.website
@@ -577,8 +576,6 @@
 0.0.0.0 paypal-verify.vercel.app
 0.0.0.0 paypalcorp.blogspot.com
 0.0.0.0 paypall.shop
-0.0.0.0 paypalmoneyfree.com
-0.0.0.0 peoplehello.ru
 0.0.0.0 perfectgiftchoice.life
 0.0.0.0 ph-whatsapp.com
 0.0.0.0 photos-instagram.vercel.app
@@ -634,14 +631,12 @@
 0.0.0.0 smallflyingarts.net
 0.0.0.0 spotify-client-beta.vercel.app
 0.0.0.0 spotify-login-teal.vercel.app
-0.0.0.0 spotifymode.org
 0.0.0.0 spotifypremiumapk.pk
 0.0.0.0 spotifypremiummodapk.com.co
 0.0.0.0 spotifypremiumz.net
 0.0.0.0 spotifyprimiumapk.com
 0.0.0.0 sso-site-ledgrr.square.site
 0.0.0.0 steam000.com
-0.0.0.0 steamcommunity.blog
 0.0.0.0 steamcommunity.ing
 0.0.0.0 steuerquimica.cl
 0.0.0.0 strutsupportsystems.com
@@ -676,6 +671,7 @@
 0.0.0.0 trezoorr--thego.gitbook.io
 0.0.0.0 trezor-eo-startd.pages.dev
 0.0.0.0 trezorguide.vercel.app
+0.0.0.0 trezorstart.net
 0.0.0.0 trezorsuite-app.gitbook.io
 0.0.0.0 trezrhiwanlt.gitbook.io
 0.0.0.0 truegamefishing.com
@@ -686,6 +682,7 @@
 0.0.0.0 tunishopia.tn
 0.0.0.0 undian-whatsapp58.blogspot.com
 0.0.0.0 updata.net.cn
+0.0.0.0 us-trezr-start.pages.dev
 0.0.0.0 us27zoom.us
 0.0.0.0 us30zoom.us
 0.0.0.0 usps-vmts.azurewebsites.net
@@ -710,7 +707,6 @@
 0.0.0.0 wasmer.app
 0.0.0.0 web-trezor-io-start-us.vercel.app
 0.0.0.0 webaccess-alert.com
-0.0.0.0 webmail.glovonetwork.com
 0.0.0.0 webpage-edge-start-trezo.pages.dev
 0.0.0.0 wellsfargobanking.app
 0.0.0.0 wellsfargochatservices.com
