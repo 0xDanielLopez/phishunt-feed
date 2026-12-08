@@ -1,6 +1,6 @@
 # phishunt.io blocklist - plain domain list (Pi-hole compatible)
-# Entries: 767
-# Updated: 2026-12-08T02:00:34Z
+# Entries: 754
+# Updated: 2026-12-08T18:17:41Z
 # License: CC0 1.0
 # Source: https://phishunt.io/blocklist/domains.txt
 # https://phishunt.io
@@ -9,11 +9,12 @@
 1056804.com
 19349144-coinbase.com
 2017-facebook.blogspot.com
+267-65.top
 3-trustwallet.com
 3177550-coinbase.com
 6710014.cc
-6e960cfc01e049.de
 8331202-coinbase.com
+838328-coinbase.com
 956473coinbase.com
 a2zapk.co
 a2zapk.dev
@@ -34,6 +35,7 @@ alibabasauce.com
 alibabatradeonline.com
 all-music-spotify-vnzx.netlify.app
 allegro.works
+allegrolokalnie.xyz
 amazon-game-online.life
 amazon-harshdeep.vercel.app
 amazon-order-service.us
@@ -47,6 +49,7 @@ amnesiacuracao.com
 app-trezor-starts.pages.dev
 app81-facebook.blogspot.com
 apple-cl0ud.com
+apple-w.top
 appleid-icloudmac.com
 appleinc-support.info
 apps-trezor-io.pages.dev
@@ -84,8 +87,6 @@ binance-shuttle.com
 binance-square-portal.vercel.app
 binanceii.com
 binancelivetrade.blogspot.com
-binancenn.com
-binanceokc.com
 binancereferralid.github.io
 binanceuz.co
 binancewallett.blogspot.com
@@ -104,10 +105,12 @@ brasil-facebook.blogspot.com
 bridge-trezo-cdnn.onrender.com
 bridge-trezr-io-sso.square.site
 buscarmi-icloud.app
+business-bm.com
 bv.binance-web.com
 cashapp-account-recovery-verify.165-154-255-254.cpanel.site
 cashapp-account-security-check.165-154-255-254.cpanel.site
 cashapp-secures.io
+cashapp-svip.win
 cashappps.com
 cdm.binance-web.com
 cek-profil-facebook-com1fgv234vdxytr6.blogspot.com
@@ -136,7 +139,6 @@ coinbasevault.onrender.com
 coinbasewalletsupport.vercel.app
 coinbaseweb3wallet.com
 colemancarlo418htj2.workers.dev
-com-chz.vip
 com-microsoft-onedrive.ca
 com-microsoftonline-ondrive.ca
 comcastbhdj.weebly.com
@@ -144,16 +146,15 @@ comcastupdate1b.weebly.com
 correosncr.cc
 creyt.cl
 ct.ws
-cz-facebook.blogspot.com
 daily-reward.com
 daservglobal.com
 de-paypal-sec.com
 de.binance-web.com
 delacion.com
 dhl-express-dev.firebaseapp.com
+dhlexpresstrack.com
 discoveryloft.com
 do4.binance-web.com
-docs--trezr-css.gitbook.io
 docs-google.com
 docs-ledgrr-eng.square.site
 dogsitters.ie
@@ -173,12 +174,10 @@ ebay-app.com
 ebay-globalmall.vip
 ebay-phone-number.blogspot.com
 ebay-seller-center-managedpayments.vercel.app
-ebay-wholesalestore.vip
 ebaybroadway.com
 ee.binance-web.com
 elcorteingles-eucom.sbs
 email-microsoft.com
-emekastudios.co.za
 employmentlawyerlongisland.com
 en-bridge-trezo-cdn.onrender.com
 en-whatsapp.com
@@ -273,16 +272,15 @@ facebookloginpage2025.blogspot.com
 facebookloginreview.blogspot.com
 facebookloginsignub.blogspot.com
 facebookloginss.blogspot.com
-facebookmz.blogspot.com
 facebookpage-noreplycenter.com
 facebookpagemanagement.com
 facebookpageslinkk.blogspot.com
 facebooksecurityhelp.blogspot.com
 facebookshops.best
 facebooksociallink.blogspot.com
-facebooktechnicalsupportnumber123.blogspot.com
 facebookverifyyouraccount.blogspot.com
 facebookwebsite9.blogspot.com
+fedexairline.shop
 fedexsv.com
 fnamazon.com
 forsakens-crew-teman-facebook.blogspot.com
@@ -343,6 +341,7 @@ hotmail-two.vercel.app
 hotmail666.com
 hsbc-sec.com
 hsbcgivemeoffer.win
+hw-whatsapp.com
 icloud-a-in.com
 icloud-finm.com
 icloud-fotos.app
@@ -372,7 +371,6 @@ instagram-frontpage.vercel.app
 instagram-groupe-invite.vercel.app
 instagram-inky.vercel.app
 instagram-jennifer.blogspot.com
-instagram-login-page-two.vercel.app
 instagram-login-pi-seven.vercel.app
 instagram-new-version.vercel.app
 instagram-one-alpha.vercel.app
@@ -387,7 +385,6 @@ instagram90sedition.vercel.app
 instagramaccount.info
 instagramchatsview999.blogspot.com
 instagramcoverrbrasilinstagram.blogspot.com
-instagramdefrancisco.blogspot.com
 instagramfollowers146.blogspot.com
 instagramfollowers7894.blogspot.com
 instagramfollowersfake.blogspot.com
@@ -404,7 +401,6 @@ instagramloginpassword.blogspot.com
 instagramloginsignup.vercel.app
 instagrammalo.blogspot.com
 instagramrecovery.blogspot.com
-instagramsignin0.vercel.app
 instagramsnp.blogspot.com
 instagramsupporte.vercel.app
 instagramsupportverify.blogspot.com
@@ -412,7 +408,6 @@ instagramusicabrasilinstagram.blogspot.com
 interface-instagram.vercel.app
 internal-alerts.com
 io--trezorr.pages.dev
-io-docs--trezor.gitbook.io
 io-trezostarts.pages.dev
 isha-dev.com
 itau-cassino.com
@@ -424,13 +419,11 @@ klarnaplayes.shop
 kora-office365.com
 kraken--17att.net
 kraken-cc.com
-kraken-onion.cc
 kraken-tor.co.com
 kraken-v2tor.info
 kuc0inlgin2.gitbook.io
 kuc0inlgin5.gitbook.io
 kucoin-referral-code-pt.vercel.app
-kucoin006.com
 kucoinapp.pages.dev
 kucoinblock.com
 kucoindeep.com
@@ -445,13 +438,10 @@ ld-icloud.com
 ld-icloud.info
 ledger-live-download-sso-conect.typedream.app
 ledger-live-login-web.square.site
-ledgrr-start-info.gitbook.io
 ledgrr-strt-auth-io.square.site
 ledzer-live.square.site
 leia-santander.vercel.app
 lgincdn.microsoftspros.com
-lhttps-www--roblox.com
-live-ledgre.com
 livepackagetracking.com
 lobster-cloud.com
 log-in-facebook.blogspot.com
@@ -519,13 +509,13 @@ moonstream-instagram-com.vercel.app
 movistar-recaudo-epayc.com
 my-coinbase.vercel.app
 my-kraken.com
-my-kraken.ru
 mydhlapp.com
 mylogin-microsoftonline.com
 mytemp.website
 name-chatgpt.com
 neda-facebook.blogspot.com
 netflix-app-u4o2.vercel.app
+netflix-azerbaycan.vercel.app
 netflix-catalogue.com
 netflix-clown-blush.vercel.app
 netflix-coral-zeta.vercel.app
@@ -550,11 +540,12 @@ netflixy-bixy.vercel.app
 netflixzap.com
 network-facebook.blogspot.com
 new-netflix-eight.vercel.app
-nextstepweb.org
 noreply-icloud.app
+notice-video7876.info
 ns1.az
 o356.ee
 oauthe-xfinity-comm.weebly.com
+oauthe-xfinity-coms.weebly.com
 oauthe-xfinity.weebly.com
 oauthes-xfinity.weebly.com
 office365licensingsupport.com
@@ -574,6 +565,7 @@ outlook-notifications.com
 outlook.microsoftspros.com
 outlookmail.social
 outlookmails.de
+outlooksmnail.top
 page-instagram.vercel.app
 page-kucoin-en-us.typedream.app
 pagina-inicial-instagram-anesoledar.vercel.app
@@ -588,13 +580,14 @@ paypall.shop
 perfectgiftchoice.life
 ph-whatsapp.com
 photos-instagram.vercel.app
+pl-team.top
 platform-kraken.cc
 play-amazon.site
 playstore-google.click
 playstore-google.info
-postlots.top
 premio-instagram.com
 prestamo-santander-cliente.vercel.app
+prodev-whatsapp.com
 prodrivers.eu
 products.microsoftspros.com
 profil-facebook-saya.blogspot.com
@@ -603,7 +596,6 @@ r-facebook.blogspot.com
 railway.app
 recover-paypal-p73809.com
 recreate-instagrampage.vercel.app
-reg-kraken.ru
 remboursement-confirmation-vinted.bolt.host
 res.microsoftspros.com
 reserveringenavonturenboerderij.nl
@@ -612,6 +604,7 @@ rivaldi-21.github.io
 roblox.com.bo
 roblox.com.ee
 roblox.com.et
+roblox.com.gr
 roblox.com.kz
 roblox.com.pt
 roblox.com.ss
@@ -643,14 +636,12 @@ spotifypremiummodapk.com.co
 spotifypremiumz.net
 spotifyprimiumapk.com
 sso-site-ledgrr.square.site
-steam000.com
 steamcommunity.ing
 steuerquimica.cl
 strutsupportsystems.com
 sue-wellsfargo.com
 sugar-outlook.com
 suite-app-docs-trezr.typedream.app
-suite-trezor-auth-sso.typedream.app
 support-apple.help
 support-appleld.info
 support-barclays-inc.info
@@ -661,7 +652,6 @@ support.zoom.us.vless.d165.dpdns.org
 support24h.app
 supporte-icloud.com
 swift-hsbc.com
-syracusehousepainters.com
 systeme.io
 t4-kraken.com
 tamil.bid
@@ -691,6 +681,7 @@ tunishopia.tn
 undian-whatsapp58.blogspot.com
 updata.net.cn
 us-trezr-start.pages.dev
+us35zoom.us
 usps-vmts.azurewebsites.net
 uspsaunitedworkforce.com
 uspssmartparcellocker.tech
@@ -703,10 +694,8 @@ verify-google-app.netlify.app
 verifytoken.com
 viewclass.com
 viewpackagetracking.com
-vinted.repair
 vodafone-business-berlin.de
 vodafone-business-berlin.store
-vodafoner.top
 vpnuse.eu.org
 w1-whatsapp.com.cn
 waplusapks.net
@@ -727,7 +716,6 @@ whatsapp724.blogspot.com
 whatsappapk.org
 whatsappbusinesscloud.com
 whatsappcampaign.online
-whatsappfacebook.com
 whatsappfreewhatsapp.blogspot.com
 whatsappjeni.online
 whatsappo-ten.vercel.app
@@ -737,7 +725,6 @@ windows-ledger-live.typedream.app
 winnersvoyagetours.com
 wise-transfer.com
 worldtk-whatsapp.com.cn
-wvvw--roblox.com
 ww-facebook.blogspot.com
 www-binance-us.com
 www-uspstracking.com
