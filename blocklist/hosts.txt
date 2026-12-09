@@ -1,6 +1,6 @@
 # phishunt.io blocklist - hosts file format
-# Entries: 754
-# Updated: 2026-12-08T18:28:57Z
+# Entries: 757
+# Updated: 2026-12-09T11:24:21Z
 # License: CC0 1.0
 # Source: https://phishunt.io/blocklist/hosts.txt
 # https://phishunt.io
@@ -8,11 +8,13 @@
 
 0.0.0.0 1056804.com
 0.0.0.0 19349144-coinbase.com
+0.0.0.0 1n8-cw0.com
 0.0.0.0 2017-facebook.blogspot.com
 0.0.0.0 267-65.top
 0.0.0.0 3-trustwallet.com
 0.0.0.0 3177550-coinbase.com
 0.0.0.0 6710014.cc
+0.0.0.0 7-trustwallet.com
 0.0.0.0 8331202-coinbase.com
 0.0.0.0 838328-coinbase.com
 0.0.0.0 956473coinbase.com
@@ -35,7 +37,7 @@
 0.0.0.0 alibabatradeonline.com
 0.0.0.0 all-music-spotify-vnzx.netlify.app
 0.0.0.0 allegro.works
-0.0.0.0 allegrolokalnie.xyz
+0.0.0.0 amazon-finance-ai.com
 0.0.0.0 amazon-game-online.life
 0.0.0.0 amazon-harshdeep.vercel.app
 0.0.0.0 amazon-order-service.us
@@ -46,15 +48,15 @@
 0.0.0.0 amazon-slots.rest
 0.0.0.0 americanexpresstransportation.com
 0.0.0.0 amnesiacuracao.com
+0.0.0.0 anthropic-console.com
 0.0.0.0 app-trezor-starts.pages.dev
 0.0.0.0 app81-facebook.blogspot.com
 0.0.0.0 apple-cl0ud.com
-0.0.0.0 apple-w.top
 0.0.0.0 appleid-icloudmac.com
 0.0.0.0 appleinc-support.info
-0.0.0.0 apps-trezor-io.pages.dev
 0.0.0.0 appweb-wetransfer-assurances.world
 0.0.0.0 argocts.com
+0.0.0.0 arroz.site
 0.0.0.0 ashy-moss-0bc074f03.5.azurestaticapps.net
 0.0.0.0 asso-entrautres.fr
 0.0.0.0 at.binance-web.com
@@ -67,17 +69,18 @@
 0.0.0.0 bankofamerica-tx.com
 0.0.0.0 bankofamericatreasury.info
 0.0.0.0 barclaysea.com
-0.0.0.0 bau-sv.org
 0.0.0.0 bbvaexperiences.com
 0.0.0.0 bbvalues.uk
 0.0.0.0 berbagi-facebook.blogspot.com
 0.0.0.0 beritanasional.eu.org
 0.0.0.0 beta-instagram.vercel.app
 0.0.0.0 beti2018.github.io
+0.0.0.0 bian-binance.cn
 0.0.0.0 bill-account-netflix-dashboard.15-204-230-53.cpanel.site
 0.0.0.0 bill-account-netflix-dashboard.8-219-97-148.cpanel.site
 0.0.0.0 bill-netflix-dashboard-account.03-022-22-000.cpanel.site
 0.0.0.0 binance-channel.com
+0.0.0.0 binance-pnl.vercel.app
 0.0.0.0 binance-promo-code.vercel.app
 0.0.0.0 binance-psi-eosin.vercel.app
 0.0.0.0 binance-red-packet.vercel.app
@@ -103,7 +106,6 @@
 0.0.0.0 bradescoprincipalinvestimentos.com
 0.0.0.0 brasil-facebook.blogspot.com
 0.0.0.0 bridge-trezo-cdnn.onrender.com
-0.0.0.0 bridge-trezr-io-sso.square.site
 0.0.0.0 buscarmi-icloud.app
 0.0.0.0 business-bm.com
 0.0.0.0 bv.binance-web.com
@@ -141,7 +143,6 @@
 0.0.0.0 colemancarlo418htj2.workers.dev
 0.0.0.0 com-microsoft-onedrive.ca
 0.0.0.0 com-microsoftonline-ondrive.ca
-0.0.0.0 comcastbhdj.weebly.com
 0.0.0.0 comcastupdate1b.weebly.com
 0.0.0.0 correosncr.cc
 0.0.0.0 creyt.cl
@@ -204,7 +205,6 @@
 0.0.0.0 facebook-carol.blogspot.com
 0.0.0.0 facebook-cdn.blogspot.com
 0.0.0.0 facebook-channel.blogspot.com
-0.0.0.0 facebook-coin.xyz
 0.0.0.0 facebook-community.blogspot.com
 0.0.0.0 facebook-developers.blogspot.com
 0.0.0.0 facebook-do.blogspot.com
@@ -324,13 +324,16 @@
 0.0.0.0 googlelogos.com
 0.0.0.0 googlemapp.com
 0.0.0.0 googleme-cc.duckdns.org
+0.0.0.0 googlemeets.live
 0.0.0.0 googleoa.com
 0.0.0.0 googleplaiby.com
 0.0.0.0 googleplaydown.com
+0.0.0.0 googleplaymarket.com
 0.0.0.0 googleplsky.com
 0.0.0.0 googlerecovery.email
 0.0.0.0 googlerelayinbox.blogspot.com
 0.0.0.0 googlesupportt.netlify.app
+0.0.0.0 googleyahooaol.com
 0.0.0.0 granometrics.io
 0.0.0.0 grupodns.com.br
 0.0.0.0 gruposuplidores.com
@@ -411,7 +414,6 @@
 0.0.0.0 io-trezostarts.pages.dev
 0.0.0.0 isha-dev.com
 0.0.0.0 itau-cassino.com
-0.0.0.0 itau-portabilidade.pro
 0.0.0.0 itau-snowy.vercel.app
 0.0.0.0 itcserv.net
 0.0.0.0 jayaram0550.github.io
@@ -438,7 +440,6 @@
 0.0.0.0 ld-icloud.info
 0.0.0.0 ledger-live-download-sso-conect.typedream.app
 0.0.0.0 ledger-live-login-web.square.site
-0.0.0.0 ledgrr-strt-auth-io.square.site
 0.0.0.0 ledzer-live.square.site
 0.0.0.0 leia-santander.vercel.app
 0.0.0.0 lgincdn.microsoftspros.com
@@ -541,7 +542,6 @@
 0.0.0.0 network-facebook.blogspot.com
 0.0.0.0 new-netflix-eight.vercel.app
 0.0.0.0 noreply-icloud.app
-0.0.0.0 notice-video7876.info
 0.0.0.0 ns1.az
 0.0.0.0 o356.ee
 0.0.0.0 oauthe-xfinity-comm.weebly.com
@@ -549,6 +549,7 @@
 0.0.0.0 oauthe-xfinity.weebly.com
 0.0.0.0 oauthes-xfinity.weebly.com
 0.0.0.0 office365licensingsupport.com
+0.0.0.0 oficjalnie.sbs
 0.0.0.0 onedrive-live-shared-folder-attachment-microsoft365.com
 0.0.0.0 onedrive.business
 0.0.0.0 open-instagram.vercel.app
@@ -577,10 +578,10 @@
 0.0.0.0 paypal-verify.vercel.app
 0.0.0.0 paypalcorp.blogspot.com
 0.0.0.0 paypall.shop
+0.0.0.0 perfamoria1847.world
 0.0.0.0 perfectgiftchoice.life
 0.0.0.0 ph-whatsapp.com
 0.0.0.0 photos-instagram.vercel.app
-0.0.0.0 pl-team.top
 0.0.0.0 platform-kraken.cc
 0.0.0.0 play-amazon.site
 0.0.0.0 playstore-google.click
@@ -620,6 +621,7 @@
 0.0.0.0 santandercitas.com
 0.0.0.0 saque-instagram.com
 0.0.0.0 schubert-kamphausen.de
+0.0.0.0 scotiabank-uas6-cams.com
 0.0.0.0 search.er.in
 0.0.0.0 securedsupport-coinbase.com
 0.0.0.0 securelinkvault.com
@@ -635,13 +637,13 @@
 0.0.0.0 spotifypremiummodapk.com.co
 0.0.0.0 spotifypremiumz.net
 0.0.0.0 spotifyprimiumapk.com
-0.0.0.0 sso-site-ledgrr.square.site
 0.0.0.0 steamcommunity.ing
 0.0.0.0 steuerquimica.cl
 0.0.0.0 strutsupportsystems.com
 0.0.0.0 sue-wellsfargo.com
 0.0.0.0 sugar-outlook.com
 0.0.0.0 suite-app-docs-trezr.typedream.app
+0.0.0.0 suite-trezr-hub.onrender.com
 0.0.0.0 support-apple.help
 0.0.0.0 support-appleld.info
 0.0.0.0 support-barclays-inc.info
@@ -667,6 +669,8 @@
 0.0.0.0 trezo.shop
 0.0.0.0 trezoorr--thego.gitbook.io
 0.0.0.0 trezor-eo-startd.pages.dev
+0.0.0.0 trezor-wallets-json-loading.vercel.app
+0.0.0.0 trezor-wallets-json-patch.vercel.app
 0.0.0.0 trezorguide.vercel.app
 0.0.0.0 trezorstart.net
 0.0.0.0 trezorsuite-app.gitbook.io
@@ -698,6 +702,7 @@
 0.0.0.0 vodafone-business-berlin.store
 0.0.0.0 vpnuse.eu.org
 0.0.0.0 w1-whatsapp.com.cn
+0.0.0.0 wallets-trezor-cloud-topology.vercel.app
 0.0.0.0 waplusapks.net
 0.0.0.0 wasmer.app
 0.0.0.0 web-trezor-io-start-us.vercel.app
@@ -740,13 +745,11 @@
 0.0.0.0 www.www.www.www.www.appleid-support-security-verify.8-219-97-148.cpanel.site
 0.0.0.0 www.www.znzfgdld.login.microsoftonline-billing-verification-secured-help.51-254-125-38.cpanel.site
 0.0.0.0 xfinity-106534.square.site
-0.0.0.0 xfinity-account-access.weebly.com
 0.0.0.0 xfinityecure.weebly.com
 0.0.0.0 xfinityinfoltdorgltd.weebly.com
 0.0.0.0 xfinityloggingin.weebly.com
 0.0.0.0 xfinitymailogs.weebly.com
 0.0.0.0 xfinityser67789.weebly.com
-0.0.0.0 xfinitysigninpages.weebly.com
 0.0.0.0 xfinityteamhelper.weebly.com
 0.0.0.0 xfinityteamlogin.weebly.com
 0.0.0.0 xfinitywebslogin.weebly.com
