@@ -1,6 +1,6 @@
 # phishunt.io blocklist - hosts file format
-# Entries: 749
-# Updated: 2026-12-10T03:03:13Z
+# Entries: 756
+# Updated: 2026-12-10T22:46:18Z
 # License: CC0 1.0
 # Source: https://phishunt.io/blocklist/hosts.txt
 # https://phishunt.io
@@ -11,17 +11,19 @@
 0.0.0.0 19349144-coinbase.com
 0.0.0.0 2017-facebook.blogspot.com
 0.0.0.0 267-65.top
+0.0.0.0 284795-google.com
 0.0.0.0 3-trustwallet.com
 0.0.0.0 6710014.cc
 0.0.0.0 8245x129n9.top
 0.0.0.0 8331202-coinbase.com
 0.0.0.0 838328-coinbase.com
-0.0.0.0 9825x212v1.top
 0.0.0.0 a2zapk.co
 0.0.0.0 a2zapk.dev
 0.0.0.0 a6c.binance-web.com
 0.0.0.0 acct-goog1e.com
 0.0.0.0 add-tx2-kraken.com
+0.0.0.0 adobe-ddnuieicvameppcnsfycodqc.pages.dev
+0.0.0.0 adobe45-document-folder455.blogspot.com
 0.0.0.0 adobegivesthanks.com
 0.0.0.0 adobeinstaller-virid.vercel.app
 0.0.0.0 agentforce.cc
@@ -33,7 +35,6 @@
 0.0.0.0 alibabatradeonline.com
 0.0.0.0 all-music-spotify-vnzx.netlify.app
 0.0.0.0 allegro.works
-0.0.0.0 amazon-consumer-survey.com
 0.0.0.0 amazon-game-online.life
 0.0.0.0 amazon-harshdeep.vercel.app
 0.0.0.0 amazon-order-service.us
@@ -52,7 +53,6 @@
 0.0.0.0 apple-account-check.com
 0.0.0.0 apple-cl0ud.com
 0.0.0.0 appleid-icloudmac.com
-0.0.0.0 appleid-verify.cloud
 0.0.0.0 appleinc-support.info
 0.0.0.0 appweb-wetransfer-assurances.world
 0.0.0.0 argocts.com
@@ -68,7 +68,6 @@
 0.0.0.0 bankofamerica-tx.com
 0.0.0.0 bankofamericatreasury.info
 0.0.0.0 barclaysea.com
-0.0.0.0 bbvaexperiences.com
 0.0.0.0 bbvalues.uk
 0.0.0.0 berbagi-facebook.blogspot.com
 0.0.0.0 beritanasional.eu.org
@@ -120,6 +119,7 @@
 0.0.0.0 chatgpt0005.eu.org
 0.0.0.0 chatgptown.cn
 0.0.0.0 ci1.binance-web.com
+0.0.0.0 citigroup-cap.com
 0.0.0.0 click-facebook.blogspot.com
 0.0.0.0 cnw-binance.com.cn
 0.0.0.0 coinbase-109015.square.site
@@ -140,7 +140,6 @@
 0.0.0.0 coinbasewalletsupport.vercel.app
 0.0.0.0 coinbaseweb3wallet.com
 0.0.0.0 colemancarlo418htj2.workers.dev
-0.0.0.0 columtech.online
 0.0.0.0 com-microsoft-onedrive.ca
 0.0.0.0 com-microsoftonline-ondrive.ca
 0.0.0.0 comcastupdate1b.weebly.com
@@ -162,12 +161,12 @@
 0.0.0.0 dow-nload-ledger-live--doc.typedream.app
 0.0.0.0 dpd-packages.club
 0.0.0.0 dpdicz.top
-0.0.0.0 dpdvipr.click
 0.0.0.0 dr.binance-web.com
 0.0.0.0 drive03.com
 0.0.0.0 dropboxpdf.com
 0.0.0.0 dwp.binance-web.com
 0.0.0.0 dy.binance-web.com
+0.0.0.0 e-a-d-s.github.io
 0.0.0.0 e-docssign.net
 0.0.0.0 ebay-app.com
 0.0.0.0 ebay-globalmall.vip
@@ -289,7 +288,6 @@
 0.0.0.0 fw.binance-web.com
 0.0.0.0 fwh.is
 0.0.0.0 fy.binance-web.com
-0.0.0.0 gamesec.live
 0.0.0.0 gar.binance-web.com
 0.0.0.0 gestorweb.cl
 0.0.0.0 get-googlemeet.com
@@ -312,6 +310,7 @@
 0.0.0.0 googleapps.lk
 0.0.0.0 googlecloudservices.com
 0.0.0.0 googlecontacts.email
+0.0.0.0 googledatalogin.github.io
 0.0.0.0 googleepkay.com
 0.0.0.0 googleeppay.com
 0.0.0.0 googleeptay.com
@@ -335,11 +334,12 @@
 0.0.0.0 gruposuplidores.com
 0.0.0.0 hashnode.dev
 0.0.0.0 hellzing.my.id
+0.0.0.0 home-suite-trezor-io.pages.dev
 0.0.0.0 hotmail-two.vercel.app
 0.0.0.0 hotmail666.com
 0.0.0.0 hsbc-sec.com
 0.0.0.0 hsbcgivemeoffer.win
-0.0.0.0 hw-whatsapp.com
+0.0.0.0 hsbcukswift.net
 0.0.0.0 icloud-a-in.com
 0.0.0.0 icloud-finm.com
 0.0.0.0 icloud-fotos.app
@@ -370,6 +370,7 @@
 0.0.0.0 instagram-groupe-invite.vercel.app
 0.0.0.0 instagram-inky.vercel.app
 0.0.0.0 instagram-jennifer.blogspot.com
+0.0.0.0 instagram-login-account.vercel.app
 0.0.0.0 instagram-login-pi-seven.vercel.app
 0.0.0.0 instagram-new-version.vercel.app
 0.0.0.0 instagram-one-alpha.vercel.app
@@ -409,6 +410,7 @@
 0.0.0.0 internal-alerts.com
 0.0.0.0 io--trezorr.pages.dev
 0.0.0.0 io-trezostarts.pages.dev
+0.0.0.0 ionoscloud.com
 0.0.0.0 isha-dev.com
 0.0.0.0 itau-cassino.com
 0.0.0.0 itau-snowy.vercel.app
@@ -475,6 +477,7 @@
 0.0.0.0 metamask-walent.gitbook.io
 0.0.0.0 metamask-wallet.vercel.app
 0.0.0.0 metamask-web.vercel.app
+0.0.0.0 metamask.ro
 0.0.0.0 metamask173.blogspot.com
 0.0.0.0 metamaskdiuxtension.gitbook.io
 0.0.0.0 metamaskemailverification.com
@@ -540,6 +543,7 @@
 0.0.0.0 oauthe-xfinity-coms.weebly.com
 0.0.0.0 oauthe-xfinity.weebly.com
 0.0.0.0 oauthes-xfinity.weebly.com
+0.0.0.0 oferta39237.click
 0.0.0.0 office365licensingsupport.com
 0.0.0.0 onedrive-live-shared-folder-attachment-microsoft365.com
 0.0.0.0 onedrive.business
@@ -557,7 +561,6 @@
 0.0.0.0 outlook1.cc
 0.0.0.0 outlookmail.social
 0.0.0.0 outlookmails.de
-0.0.0.0 outlooksmnail.top
 0.0.0.0 page-instagram.vercel.app
 0.0.0.0 page-kucoin-en-us.typedream.app
 0.0.0.0 pagina-inicial-instagram-anesoledar.vercel.app
@@ -566,6 +569,7 @@
 0.0.0.0 paykmc.com
 0.0.0.0 paypal-com-aspi-dll.us
 0.0.0.0 paypal-password.blogspot.com
+0.0.0.0 paypal-signin.netlify.app
 0.0.0.0 paypal-verify.vercel.app
 0.0.0.0 paypalcorp.blogspot.com
 0.0.0.0 paypall.shop
@@ -574,16 +578,18 @@
 0.0.0.0 ph-whatsapp.com
 0.0.0.0 photos-instagram.vercel.app
 0.0.0.0 pl-6435523432.shop
+0.0.0.0 pl-qq.top
 0.0.0.0 platform-kraken.cc
 0.0.0.0 play-amazon.site
 0.0.0.0 playstore-google.click
 0.0.0.0 playstore-google.info
-0.0.0.0 postdrop.cyou
+0.0.0.0 posthost.top
+0.0.0.0 postoffer32.top
 0.0.0.0 premio-instagram.com
 0.0.0.0 prestamo-santander-cliente.vercel.app
-0.0.0.0 prodev-whatsapp.com
 0.0.0.0 prodrivers.eu
 0.0.0.0 profil-facebook-saya.blogspot.com
+0.0.0.0 pub-0cfebde8c0e84b7c8d3ca8168e9e7217.r2.dev
 0.0.0.0 qubetracker.com
 0.0.0.0 r-facebook.blogspot.com
 0.0.0.0 railway.app
@@ -625,6 +631,7 @@
 0.0.0.0 smallflyingarts.net
 0.0.0.0 spotify-client-beta.vercel.app
 0.0.0.0 spotify-login-teal.vercel.app
+0.0.0.0 spotifycareerswebsite.com
 0.0.0.0 spotifypremiumapk.pk
 0.0.0.0 spotifypremiummodapk.com.co
 0.0.0.0 spotifypremiumz.net
@@ -677,13 +684,11 @@
 0.0.0.0 updata.net.cn
 0.0.0.0 us-trezr-start.pages.dev
 0.0.0.0 us35zoom.us
-0.0.0.0 us36zoom.us
-0.0.0.0 us37zoom.us
 0.0.0.0 usps-vmts.azurewebsites.net
 0.0.0.0 uspsaunitedworkforce.com
 0.0.0.0 uspssmartparcellocker.tech
 0.0.0.0 uspsstampcollectors.com
-0.0.0.0 v0-exodus-wallet-app.vercel.app
+0.0.0.0 uspstamps.top
 0.0.0.0 v0-rebrand-to-coinbase.vercel.app
 0.0.0.0 v0-trezor-suite-website.vercel.app
 0.0.0.0 v1-coinbase.com
@@ -691,16 +696,17 @@
 0.0.0.0 verifytoken.com
 0.0.0.0 viewclass.com
 0.0.0.0 viewpackagetracking.com
+0.0.0.0 vodafone-ar.netlify.app
 0.0.0.0 vodafone-business-berlin.store
 0.0.0.0 vpnuse.eu.org
 0.0.0.0 w1-whatsapp.com.cn
+0.0.0.0 wap--whatsapp.com
 0.0.0.0 waplusapks.net
 0.0.0.0 wasmer.app
 0.0.0.0 web-trezor-io-start-us.vercel.app
 0.0.0.0 webaccess-alert.com
 0.0.0.0 webpage-edge-start-trezo.pages.dev
 0.0.0.0 wellsfargobanking.app
-0.0.0.0 wellsfargochatservices.com
 0.0.0.0 whatsapp-dp-images.in
 0.0.0.0 whatsapp-fast.vercel.app
 0.0.0.0 whatsapp-iamsuyash.vercel.app
@@ -715,6 +721,7 @@
 0.0.0.0 whatsappfreewhatsapp.blogspot.com
 0.0.0.0 whatsappjeni.online
 0.0.0.0 whatsappo-ten.vercel.app
+0.0.0.0 whatsappsd.com
 0.0.0.0 whatsappwebtop.blogspot.com
 0.0.0.0 whatsappzen.com
 0.0.0.0 windows-ledger-live.typedream.app
