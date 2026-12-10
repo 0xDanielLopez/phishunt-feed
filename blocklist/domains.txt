@@ -1,28 +1,25 @@
 # phishunt.io blocklist - plain domain list (Pi-hole compatible)
-# Entries: 757
-# Updated: 2026-12-09T11:23:02Z
+# Entries: 749
+# Updated: 2026-12-10T03:00:10Z
 # License: CC0 1.0
 # Source: https://phishunt.io/blocklist/domains.txt
 # https://phishunt.io
 # Community-reported phishing domains. Use at your own risk.
 
 1056804.com
+139.155.15.230
 19349144-coinbase.com
-1n8-cw0.com
 2017-facebook.blogspot.com
 267-65.top
 3-trustwallet.com
-3177550-coinbase.com
 6710014.cc
-7-trustwallet.com
+8245x129n9.top
 8331202-coinbase.com
 838328-coinbase.com
-956473coinbase.com
+9825x212v1.top
 a2zapk.co
 a2zapk.dev
 a6c.binance-web.com
-aadcdn.microsoftspros.com
-account.microsoftspros.com
 acct-goog1e.com
 add-tx2-kraken.com
 adobegivesthanks.com
@@ -31,13 +28,12 @@ agentforce.cc
 agiletechsolutionsinc.com
 ai.binance-web.com
 akc.binance-web.com
-alibaba99.com
 alibabamobaile.ir
 alibabasauce.com
 alibabatradeonline.com
 all-music-spotify-vnzx.netlify.app
 allegro.works
-amazon-finance-ai.com
+amazon-consumer-survey.com
 amazon-game-online.life
 amazon-harshdeep.vercel.app
 amazon-order-service.us
@@ -49,14 +45,17 @@ amazon-slots.rest
 americanexpresstransportation.com
 amnesiacuracao.com
 anthropic-console.com
+anthropic-globals.com
+anthropic-hub.com
 app-trezor-starts.pages.dev
 app81-facebook.blogspot.com
+apple-account-check.com
 apple-cl0ud.com
 appleid-icloudmac.com
+appleid-verify.cloud
 appleinc-support.info
 appweb-wetransfer-assurances.world
 argocts.com
-arroz.site
 ashy-moss-0bc074f03.5.azurestaticapps.net
 asso-entrautres.fr
 at.binance-web.com
@@ -112,11 +111,11 @@ bv.binance-web.com
 cashapp-account-recovery-verify.165-154-255-254.cpanel.site
 cashapp-account-security-check.165-154-255-254.cpanel.site
 cashapp-secures.io
-cashapp-svip.win
 cashappps.com
 cdm.binance-web.com
 cek-profil-facebook-com1fgv234vdxytr6.blogspot.com
 centre-google.com
+chat-whatsapp-phi.vercel.app
 chatgpt-vwas-us.com
 chatgpt0005.eu.org
 chatgptown.cn
@@ -141,6 +140,7 @@ coinbasevault.onrender.com
 coinbasewalletsupport.vercel.app
 coinbaseweb3wallet.com
 colemancarlo418htj2.workers.dev
+columtech.online
 com-microsoft-onedrive.ca
 com-microsoftonline-ondrive.ca
 comcastupdate1b.weebly.com
@@ -153,7 +153,6 @@ de-paypal-sec.com
 de.binance-web.com
 delacion.com
 dhl-express-dev.firebaseapp.com
-dhlexpresstrack.com
 discoveryloft.com
 do4.binance-web.com
 docs-google.com
@@ -161,7 +160,6 @@ docs-ledgrr-eng.square.site
 dogsitters.ie
 dothome.co.kr
 dow-nload-ledger-live--doc.typedream.app
-dpd-ie-kmr.club
 dpd-packages.club
 dpdicz.top
 dpdvipr.click
@@ -247,6 +245,7 @@ facebook-xi-coral.vercel.app
 facebook1019key.blogspot.com
 facebook24-facebook.blogspot.com
 facebookaccountsmanager.blogspot.com
+facebookahla.blogspot.com
 facebookbfacebook.blogspot.com
 facebookbusiines.github.io
 facebookctf.vercel.app
@@ -296,7 +295,6 @@ gestorweb.cl
 get-googlemeet.com
 getdigicore.com
 ggzh-google.com.cn
-glallegro.com
 glovonetwork.com
 gls-protect.pro
 goku8.workers.dev
@@ -309,7 +307,6 @@ google-contacts.email
 google-drive-jp.com
 google-k12-alert.com
 google-meet-app.com
-google-static-09.com
 google1208.com
 google1308.com
 googleapps.lk
@@ -328,7 +325,6 @@ googlemeets.live
 googleoa.com
 googleplaiby.com
 googleplaydown.com
-googleplaymarket.com
 googleplsky.com
 googlerecovery.email
 googlerelayinbox.blogspot.com
@@ -339,7 +335,6 @@ grupodns.com.br
 gruposuplidores.com
 hashnode.dev
 hellzing.my.id
-help-en----trezor.gitbook.io
 hotmail-two.vercel.app
 hotmail666.com
 hsbc-sec.com
@@ -348,6 +343,7 @@ hw-whatsapp.com
 icloud-a-in.com
 icloud-finm.com
 icloud-fotos.app
+icloud-io.com
 icloud.you
 icloud0411.com
 icloudhelp.com
@@ -393,6 +389,7 @@ instagramfollowers7894.blogspot.com
 instagramfollowersfake.blogspot.com
 instagramlikescheap.blogspot.com
 instagramlogin-k.blogspot.com
+instagramlogin08.blogspot.com
 instagramlogin124.blogspot.com
 instagramlogin24.blogspot.com
 instagramlogin68.blogspot.com
@@ -442,7 +439,6 @@ ledger-live-download-sso-conect.typedream.app
 ledger-live-login-web.square.site
 ledzer-live.square.site
 leia-santander.vercel.app
-lgincdn.microsoftspros.com
 livepackagetracking.com
 lobster-cloud.com
 log-in-facebook.blogspot.com
@@ -452,9 +448,6 @@ login-facebookaccount.blogspot.com
 login-my-facebook.blogspot.com
 login-page-instagram.blogspot.com
 login-page-instagram.vercel.app
-login.microsoftspros.com
-loginlive.microsoftspros.com
-loginw.microsoftspros.com
 lovefive-facebook.blogspot.com
 lulitagood544305gw10tr7g.workers.dev
 ly-facebook.blogspot.com
@@ -536,7 +529,6 @@ netflixgpt-sigma.vercel.app
 netflixmedia.com
 netflixquebec.blogspot.com
 netflixsupport.help
-netflixvoid.org
 netflixy-bixy.vercel.app
 netflixzap.com
 network-facebook.blogspot.com
@@ -549,7 +541,6 @@ oauthe-xfinity-coms.weebly.com
 oauthe-xfinity.weebly.com
 oauthes-xfinity.weebly.com
 office365licensingsupport.com
-oficjalnie.sbs
 onedrive-live-shared-folder-attachment-microsoft365.com
 onedrive.business
 open-instagram.vercel.app
@@ -563,7 +554,7 @@ ouegw.org.cn
 outlook-8.onrender.com
 outlook-mailer.com
 outlook-notifications.com
-outlook.microsoftspros.com
+outlook1.cc
 outlookmail.social
 outlookmails.de
 outlooksmnail.top
@@ -582,15 +573,16 @@ perfamoria1847.world
 perfectgiftchoice.life
 ph-whatsapp.com
 photos-instagram.vercel.app
+pl-6435523432.shop
 platform-kraken.cc
 play-amazon.site
 playstore-google.click
 playstore-google.info
+postdrop.cyou
 premio-instagram.com
 prestamo-santander-cliente.vercel.app
 prodev-whatsapp.com
 prodrivers.eu
-products.microsoftspros.com
 profil-facebook-saya.blogspot.com
 qubetracker.com
 r-facebook.blogspot.com
@@ -598,7 +590,6 @@ railway.app
 recover-paypal-p73809.com
 recreate-instagrampage.vercel.app
 remboursement-confirmation-vinted.bolt.host
-res.microsoftspros.com
 reserveringenavonturenboerderij.nl
 rev.it
 rivaldi-21.github.io
@@ -612,6 +603,7 @@ roblox.com.ss
 roblox.com.sy
 rodjagalli.com
 rricrosoft-offices.org
+rubrique-souscription-chatgpt.com
 ruddycruzc.github.io
 sa-onedrive.com
 sagers.com
@@ -625,10 +617,10 @@ scotiabank-uas6-cams.com
 search.er.in
 securedsupport-coinbase.com
 securelinkvault.com
-security-server-stat-kng4.bolt.host
 send-secure-trustwallet-usdt-bip20.vercel.app
 seurexpress.wpenginepowered.com
 sexy-whatsapp.blogspot.com
+signin-myspace.com
 sk-facebook.blogspot.com
 smallflyingarts.net
 spotify-client-beta.vercel.app
@@ -672,7 +664,6 @@ trezor-eo-startd.pages.dev
 trezor-wallets-json-loading.vercel.app
 trezor-wallets-json-patch.vercel.app
 trezorguide.vercel.app
-trezorstart.net
 trezorsuite-app.gitbook.io
 trezrhiwanlt.gitbook.io
 truegamefishing.com
@@ -686,6 +677,8 @@ undian-whatsapp58.blogspot.com
 updata.net.cn
 us-trezr-start.pages.dev
 us35zoom.us
+us36zoom.us
+us37zoom.us
 usps-vmts.azurewebsites.net
 uspsaunitedworkforce.com
 uspssmartparcellocker.tech
@@ -698,11 +691,9 @@ verify-google-app.netlify.app
 verifytoken.com
 viewclass.com
 viewpackagetracking.com
-vodafone-business-berlin.de
 vodafone-business-berlin.store
 vpnuse.eu.org
 w1-whatsapp.com.cn
-wallets-trezor-cloud-topology.vercel.app
 waplusapks.net
 wasmer.app
 web-trezor-io-start-us.vercel.app
@@ -744,6 +735,7 @@ www.www.www.www.appleid-support-security-verify.8-219-97-148.cpanel.site
 www.www.www.www.netflix-dashboard-login.8-219-97-148.cpanel.site
 www.www.www.www.www.appleid-support-security-verify.8-219-97-148.cpanel.site
 www.www.znzfgdld.login.microsoftonline-billing-verification-secured-help.51-254-125-38.cpanel.site
+xfinity-106064.square.site
 xfinity-106534.square.site
 xfinityecure.weebly.com
 xfinityinfoltdorgltd.weebly.com
