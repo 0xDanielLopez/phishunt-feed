@@ -1,13 +1,12 @@
 ! phishunt.io blocklist - uBlock Origin / AdGuard filter list
-! Entries: 778
-! Updated: 2026-12-12T09:35:53Z
+! Entries: 770
+! Updated: 2026-12-13T04:27:35Z
 ! License: CC0 1.0
 ! Source: https://phishunt.io/blocklist/adblock.txt
 ! https://phishunt.io
 ! Community-reported phishing domains. Use at your own risk.
 
-||0236-2f74-coinbase-listing-evm.pages.dev^
-||0d29-8808-coinbase-listing-evm.pages.dev^
+||0691323-coinbase.com^
 ||1056804.com^
 ||139.155.15.230^
 ||19349144-coinbase.com^
@@ -15,13 +14,13 @@
 ||267-65.top^
 ||284795-google.com^
 ||3-trustwallet.com^
-||58e6-c466-coinbase-listing-evm.pages.dev^
 ||6710014.cc^
 ||838328-coinbase.com^
-||9726-2f74-coinbase-listing-evm.pages.dev^
+||974b-91e9-coinbase-listing-evm.pages.dev^
 ||a2zapk.co^
 ||a2zapk.dev^
 ||a6c.binance-web.com^
+||accounts-appleid.com^
 ||acct-goog1e.com^
 ||add-tx2-kraken.com^
 ||adobe-secure-37344.vercel.app^
@@ -47,6 +46,8 @@
 ||anthropic-console.com^
 ||anthropic-globals.com^
 ||anthropic-hub.com^
+||apkpure.co.in^
+||app-facebook.vercel.app^
 ||app81-facebook.blogspot.com^
 ||apple-account-check.com^
 ||apple-cl0ud.com^
@@ -71,19 +72,16 @@
 ||beritanasional.eu.org^
 ||bet-facebook.blogspot.com^
 ||beta-instagram.vercel.app^
-||beti2018.github.io^
 ||bill-account-netflix-dashboard.15-204-230-53.cpanel.site^
 ||bill-account-netflix-dashboard.8-219-97-148.cpanel.site^
 ||bill-netflix-dashboard-account.03-022-22-000.cpanel.site^
 ||binance-channel.com^
 ||binance-pnl.vercel.app^
 ||binance-promo-code.vercel.app^
-||binance-psi-eosin.vercel.app^
 ||binance-red-packet.vercel.app^
 ||binance-referral-code-btcbonus.vercel.app^
 ||binance-register.blogspot.com^
 ||binance-shuttle.com^
-||binance-square-portal.vercel.app^
 ||binance-trends.com^
 ||binanceii.com^
 ||binancelivetrade.blogspot.com^
@@ -92,6 +90,7 @@
 ||binancewallett.blogspot.com^
 ||binancezhongwenguanwangdd.org.cn^
 ||bnext.es^
+||boost-coinbase-verify.firebaseapp.com^
 ||boost-coinbase-verify.web.app^
 ||bradesco-conviteprincipal.com^
 ||bradesco-principalconvite.world^
@@ -105,15 +104,14 @@
 ||bv.binance-web.com^
 ||cashapp-account-recovery-verify.165-154-255-254.cpanel.site^
 ||cashapp-account-security-check.165-154-255-254.cpanel.site^
-||cashapp-secures.io^
 ||cashappps.com^
-||cb56-c466-coinbase-listing-evm.pages.dev^
 ||cdm.binance-web.com^
 ||cek-profil-facebook-com1fgv234vdxytr6.blogspot.com^
+||celalnuriakgun.com^
 ||centre-google.com^
+||cff9-9cc6-coinbase-listing-evm.pages.dev^
 ||chat-whatsapp-phi.vercel.app^
 ||chatgpt-vwas-us.com^
-||chatgpt0005.eu.org^
 ||chatgptown.cn^
 ||chatgptuser.cloud^
 ||ci1.binance-web.com^
@@ -143,6 +141,7 @@
 ||com-microsoftonline-ondrive.ca^
 ||com-onedrive-folder.com^
 ||comcastupdate1b.weebly.com^
+||connect-trezorr-io-start-us.pages.dev^
 ||correosncr.cc^
 ||creyt.cl^
 ||ct.ws^
@@ -152,7 +151,6 @@
 ||de.binance-web.com^
 ||delacion.com^
 ||dhl-express-dev.firebaseapp.com^
-||dhlexpress.hu^
 ||discoveryloft.com^
 ||do4.binance-web.com^
 ||docs-google.com^
@@ -162,11 +160,11 @@
 ||dpd-packages.club^
 ||dpdicz.top^
 ||dr.binance-web.com^
+||drive-google.org^
 ||drive03.com^
 ||dropboxpdf.com^
 ||dwp.binance-web.com^
 ||dy.binance-web.com^
-||e-a-d-s.github.io^
 ||e-docssign.net^
 ||ebay-app.com^
 ||ebay-globalmall.vip^
@@ -189,7 +187,6 @@
 ||facebook--br.blogspot.com^
 ||facebook-2-0-dun.vercel.app^
 ||facebook-2025.blogspot.com^
-||facebook-259.pages.dev^
 ||facebook-5645464.blogspot.com^
 ||facebook-9.blogspot.com^
 ||facebook-account-login-page.blogspot.com^
@@ -233,6 +230,7 @@
 ||facebook-rus.blogspot.com^
 ||facebook-services-login.blogspot.com^
 ||facebook-seven-xi.vercel.app^
+||facebook-six-delta.vercel.app^
 ||facebook-space.blogspot.com^
 ||facebook-support-secure.vercel.app^
 ||facebook-system.blogspot.com^
@@ -283,7 +281,6 @@
 ||facebookuseraccount.blogspot.com^
 ||facebookverifyyouraccount.blogspot.com^
 ||facebookwebsite9.blogspot.com^
-||fedex1.rest^
 ||fedexairline.shop^
 ||fedexsv.com^
 ||fedexvia.click^
@@ -299,7 +296,6 @@
 ||fy.binance-web.com^
 ||gar.binance-web.com^
 ||gestorweb.cl^
-||get-googlemeet.com^
 ||ggzh-google.com.cn^
 ||glovonetwork.com^
 ||gls-protect.pro^
@@ -312,7 +308,6 @@
 ||google-contacts.email^
 ||google-drive-jp.com^
 ||google-k12-alert.com^
-||google-meet-app.com^
 ||google1208.com^
 ||google1308.com^
 ||googleapps.lk^
@@ -341,15 +336,15 @@
 ||grupodns.com.br^
 ||gruposuplidores.com^
 ||hashnode.dev^
-||hbizz.com^
 ||hellzing.my.id^
 ||hk-whatsapp-live.com^
 ||hk-whatsapp-now.com^
+||hk-whatsapp-talk.com^
+||hoferta.shop^
 ||home-suite-trezor-io.pages.dev^
 ||hotmail-two.vercel.app^
 ||hotmail666.com^
 ||hsbc-sec.com^
-||hsbcgivemeoffer.win^
 ||hsbcnetlivechathelp.com^
 ||hsbcukswift.net^
 ||ic1oud-id.click^
@@ -360,7 +355,6 @@
 ||icloud.you^
 ||icloud0411.com^
 ||icloudhelp.com^
-||image-upscaling.net^
 ||info-facebook.blogspot.com^
 ||ingdirect-accesoweb-login.com^
 ||ingdirect-incidencias-app.com^
@@ -368,7 +362,6 @@
 ||ingdirect-portal-ingreso.com^
 ||iniciamazon.com.br^
 ||innapreston544306gwtjh64s.workers.dev^
-||instagram-2-0-chibokaxavier.vercel.app^
 ||instagram-2-blond.vercel.app^
 ||instagram-account-verify.vercel.app^
 ||instagram-baittouts-login.blogspot.com^
@@ -394,7 +387,6 @@
 ||instagram-three-xi.vercel.app^
 ||instagram-tip.blogspot.com^
 ||instagram-zeta.vercel.app^
-||instagram3.vercel.app^
 ||instagram5.vercel.app^
 ||instagram90sedition.vercel.app^
 ||instagramaccount.info^
@@ -421,7 +413,6 @@
 ||instagramsupporte.vercel.app^
 ||instagramsupportverify.blogspot.com^
 ||instagramusicabrasilinstagram.blogspot.com^
-||interface-instagram.vercel.app^
 ||internal-alerts.com^
 ||io--trezorr.pages.dev^
 ||io-trezostarts.pages.dev^
@@ -442,7 +433,6 @@
 ||kuc0inlgin5.gitbook.io^
 ||kucoin-referral-code-pt.vercel.app^
 ||kucoinapp.pages.dev^
-||kucoinblock.com^
 ||kucoindeep.com^
 ||kucoinlogin.blogspot.com^
 ||kucoinloginii-1.gitbook.io^
@@ -487,6 +477,7 @@
 ||meet-googlee46347975696.pages.dev^
 ||meet-googlee7563454656.pages.dev^
 ||meet-googlee7823629056.pages.dev^
+||meets-google.app^
 ||meraksoul.com^
 ||mercadonagpt-pt.fyi^
 ||metamask-connect.vercel.app^
@@ -507,7 +498,9 @@
 ||metamaskuxlogen.gitbook.io^
 ||mi-santander.com^
 ||microsoft-alerts.org^
+||microsoft-cloudplatform.com^
 ||microsoft-online.gr^
+||microsoft-serverinfra.com^
 ||microsoft-ssl.com^
 ||microsoft-telemetry.at^
 ||microsoft0117.vercel.app^
@@ -528,7 +521,6 @@
 ||name-chatgpt.com^
 ||neda-facebook.blogspot.com^
 ||netflix-app-u4o2.vercel.app^
-||netflix-azerbaycan.vercel.app^
 ||netflix-catalogue.com^
 ||netflix-clown-blush.vercel.app^
 ||netflix-coral-zeta.vercel.app^
@@ -551,7 +543,6 @@
 ||netflixzap.com^
 ||network-facebook.blogspot.com^
 ||new-netflix-eight.vercel.app^
-||nolig.com^
 ||noreply-icloud.app^
 ||ns1.az^
 ||oauthe-xfinity-comm.weebly.com^
@@ -568,6 +559,7 @@
 ||openseadeals.shop^
 ||opensealogin1.blogspot.com^
 ||openseavxr.vercel.app^
+||orientethanol.com^
 ||ossama-instagram.vercel.app^
 ||ouegw.org.cn^
 ||outlook-mailer.com^
@@ -599,12 +591,13 @@
 ||play-amazon.site^
 ||playstore-google.click^
 ||playstore-google.info^
-||postdot.top^
+||posthost.cyou^
 ||premio-instagram.com^
 ||prestamo-santander-cliente.vercel.app^
 ||prodrivers.eu^
 ||profil-facebook-saya.blogspot.com^
 ||pstmrk.it^
+||pt-instagram.blogspot.com^
 ||pub-0cfebde8c0e84b7c8d3ca8168e9e7217.r2.dev^
 ||qubetracker.com^
 ||r-facebook.blogspot.com^
@@ -614,8 +607,6 @@
 ||remboursement-confirmation-vinted.bolt.host^
 ||reserveringenavonturenboerderij.nl^
 ||rev.it^
-||rid-binance.com.cn^
-||rivaldi-21.github.io^
 ||roblox-account.com^
 ||roblox.com.bo^
 ||roblox.com.ee^
@@ -691,7 +682,6 @@
 ||trezor-wallets-json-patch.vercel.app^
 ||trezorguide.vercel.app^
 ||trezorsuite-app.gitbook.io^
-||trezrhiwanlt.gitbook.io^
 ||truegamefishing.com^
 ||trust-wallet-omega.vercel.app^
 ||trustwallet-lime.vercel.app^
@@ -712,6 +702,7 @@
 ||v0-trezor-suite-website.vercel.app^
 ||venmola.cfd^
 ||verify-google-app.netlify.app^
+||verify-instagram-account.vercel.app^
 ||verifytoken.com^
 ||viewclass.com^
 ||viewpackagetracking.com^
@@ -742,6 +733,7 @@
 ||whatsappjeni.online^
 ||whatsappo-ten.vercel.app^
 ||whatsappsd.com^
+||whatsappwebred.blogspot.com^
 ||whatsappwebtop.blogspot.com^
 ||whatsappzen.com^
 ||windows-ledger-live.typedream.app^
