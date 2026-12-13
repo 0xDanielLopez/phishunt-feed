@@ -1,6 +1,6 @@
 # phishunt.io blocklist - hosts file format
-# Entries: 770
-# Updated: 2026-12-13T04:27:34Z
+# Entries: 766
+# Updated: 2026-12-13T21:38:48Z
 # License: CC0 1.0
 # Source: https://phishunt.io/blocklist/hosts.txt
 # https://phishunt.io
@@ -8,15 +8,13 @@
 
 0.0.0.0 0691323-coinbase.com
 0.0.0.0 1056804.com
-0.0.0.0 139.155.15.230
 0.0.0.0 19349144-coinbase.com
 0.0.0.0 2017-facebook.blogspot.com
 0.0.0.0 267-65.top
-0.0.0.0 284795-google.com
 0.0.0.0 3-trustwallet.com
 0.0.0.0 6710014.cc
+0.0.0.0 8331202-coinbase.com
 0.0.0.0 838328-coinbase.com
-0.0.0.0 974b-91e9-coinbase-listing-evm.pages.dev
 0.0.0.0 a2zapk.co
 0.0.0.0 a2zapk.dev
 0.0.0.0 a6c.binance-web.com
@@ -29,12 +27,12 @@
 0.0.0.0 ai.binance-web.com
 0.0.0.0 akc.binance-web.com
 0.0.0.0 alibabamobaile.ir
-0.0.0.0 alibabasauce.com
 0.0.0.0 alibabatradeonline.com
 0.0.0.0 all-music-spotify-vnzx.netlify.app
 0.0.0.0 allegro.works
 0.0.0.0 amazon-game-online.life
 0.0.0.0 amazon-harshdeep.vercel.app
+0.0.0.0 amazon-listing-deduper.pages.dev
 0.0.0.0 amazon-order-service.us
 0.0.0.0 amazon-revss.com
 0.0.0.0 amazon-section-opal.vercel.app
@@ -43,7 +41,6 @@
 0.0.0.0 amazon-slots.rest
 0.0.0.0 americanexpresstransportation.com
 0.0.0.0 amnesiacuracao.com
-0.0.0.0 anthropic-console.com
 0.0.0.0 anthropic-globals.com
 0.0.0.0 anthropic-hub.com
 0.0.0.0 apkpure.co.in
@@ -109,7 +106,7 @@
 0.0.0.0 cek-profil-facebook-com1fgv234vdxytr6.blogspot.com
 0.0.0.0 celalnuriakgun.com
 0.0.0.0 centre-google.com
-0.0.0.0 cff9-9cc6-coinbase-listing-evm.pages.dev
+0.0.0.0 ch-chatgpt-strategie.site
 0.0.0.0 chat-whatsapp-phi.vercel.app
 0.0.0.0 chatgpt-vwas-us.com
 0.0.0.0 chatgptown.cn
@@ -132,6 +129,7 @@
 0.0.0.0 coinbaseplogininin.gitbook.io
 0.0.0.0 coinbaseprotect.com
 0.0.0.0 coinbases-support.vercel.app
+0.0.0.0 coinbasesking.vip
 0.0.0.0 coinbaseupdate.weebly.com
 0.0.0.0 coinbasevault.onrender.com
 0.0.0.0 coinbasewalletsupport.vercel.app
@@ -158,7 +156,6 @@
 0.0.0.0 dothome.co.kr
 0.0.0.0 dow-nload-ledger-live--doc.typedream.app
 0.0.0.0 dpd-packages.club
-0.0.0.0 dpdicz.top
 0.0.0.0 dr.binance-web.com
 0.0.0.0 drive-google.org
 0.0.0.0 drive03.com
@@ -173,13 +170,13 @@
 0.0.0.0 ebaybroadway.com
 0.0.0.0 ee.binance-web.com
 0.0.0.0 email-microsoft.com
-0.0.0.0 en-whatsapp.com
 0.0.0.0 ene.binance-web.com
 0.0.0.0 epicgenetics.com
 0.0.0.0 epicgtx.com
 0.0.0.0 eu-facebook.blogspot.com
 0.0.0.0 eventshouse.app
 0.0.0.0 exodus-web3-saport.square.site
+0.0.0.0 f1b8-4522-coinbase-listing-evm.pages.dev
 0.0.0.0 f1r.binance-web.com
 0.0.0.0 f8.binance-web.com
 0.0.0.0 faceb0okk.blogspot.com
@@ -241,7 +238,6 @@
 0.0.0.0 facebook-verification-system5.blogspot.com
 0.0.0.0 facebook-visitantes.blogspot.com
 0.0.0.0 facebook-vn-com.blogspot.com
-0.0.0.0 facebook-www.blogspot.com
 0.0.0.0 facebook-xi-coral.vercel.app
 0.0.0.0 facebook1019key.blogspot.com
 0.0.0.0 facebook24-facebook.blogspot.com
@@ -264,7 +260,6 @@
 0.0.0.0 facebooklogin99999.blogspot.com
 0.0.0.0 facebookloginapp.blogspot.com
 0.0.0.0 facebooklogincc.blogspot.com
-0.0.0.0 facebookloginconfirm.blogspot.com
 0.0.0.0 facebookloginf.blogspot.com
 0.0.0.0 facebookloginid.blogspot.com
 0.0.0.0 facebookloginpage2.blogspot.com
@@ -284,7 +279,6 @@
 0.0.0.0 fedexairline.shop
 0.0.0.0 fedexsv.com
 0.0.0.0 fedexvia.click
-0.0.0.0 fifa-careerhub.com
 0.0.0.0 fifa-careerpath.com
 0.0.0.0 fnamazon.com
 0.0.0.0 forsakens-crew-teman-facebook.blogspot.com
@@ -422,6 +416,7 @@
 0.0.0.0 itau-snowy.vercel.app
 0.0.0.0 itcserv.net
 0.0.0.0 jayaram0550.github.io
+0.0.0.0 jj-facebook.blogspot.com
 0.0.0.0 jqxzeo.sbs
 0.0.0.0 klarnaplayes.shop
 0.0.0.0 kora-office365.com
@@ -533,6 +528,7 @@
 0.0.0.0 netflix.surf
 0.0.0.0 netflix6.com
 0.0.0.0 netflixa.shop
+0.0.0.0 netflixapp.com.cn
 0.0.0.0 netflixbymanoj.vercel.app
 0.0.0.0 netflixcasa.vercel.app
 0.0.0.0 netflixfeitoaqui.com.br
@@ -583,15 +579,17 @@
 0.0.0.0 perfectgiftchoice.life
 0.0.0.0 ph-whatsapp.com
 0.0.0.0 photos-instagram.vercel.app
+0.0.0.0 pivotino.com
 0.0.0.0 pl-6435523432.shop
 0.0.0.0 pl-oferta748294820.shop
 0.0.0.0 pl-ogloszenie697382133.shop
-0.0.0.0 pl111226.shop
 0.0.0.0 platform-kraken.cc
 0.0.0.0 play-amazon.site
 0.0.0.0 playstore-google.click
 0.0.0.0 playstore-google.info
 0.0.0.0 posthost.cyou
+0.0.0.0 postoffer24.top
+0.0.0.0 postop.top
 0.0.0.0 premio-instagram.com
 0.0.0.0 prestamo-santander-cliente.vercel.app
 0.0.0.0 prodrivers.eu
@@ -655,7 +653,6 @@
 0.0.0.0 support-apple.help
 0.0.0.0 support-appleld.info
 0.0.0.0 support-barclays-inc.info
-0.0.0.0 support-coinbase.blogspot.com
 0.0.0.0 support-wallet-ledger-live-login-cd-lyart.vercel.app
 0.0.0.0 support.zoom.us.on1.d165.dpdns.org
 0.0.0.0 support.zoom.us.trojan.d165.dpdns.org
@@ -724,7 +721,6 @@
 0.0.0.0 whatsapp-verify.blogspot.com
 0.0.0.0 whatsapp.blogspot.com
 0.0.0.0 whatsapp11-cnj.pages.dev
-0.0.0.0 whatsapp2233.com
 0.0.0.0 whatsapp724.blogspot.com
 0.0.0.0 whatsappapk.org
 0.0.0.0 whatsappbusinesscloud.com

@@ -1,6 +1,6 @@
 ! phishunt.io blocklist - uBlock Origin / AdGuard filter list
-! Entries: 770
-! Updated: 2026-12-13T04:27:35Z
+! Entries: 766
+! Updated: 2026-12-13T21:38:49Z
 ! License: CC0 1.0
 ! Source: https://phishunt.io/blocklist/adblock.txt
 ! https://phishunt.io
@@ -8,15 +8,13 @@
 
 ||0691323-coinbase.com^
 ||1056804.com^
-||139.155.15.230^
 ||19349144-coinbase.com^
 ||2017-facebook.blogspot.com^
 ||267-65.top^
-||284795-google.com^
 ||3-trustwallet.com^
 ||6710014.cc^
+||8331202-coinbase.com^
 ||838328-coinbase.com^
-||974b-91e9-coinbase-listing-evm.pages.dev^
 ||a2zapk.co^
 ||a2zapk.dev^
 ||a6c.binance-web.com^
@@ -29,12 +27,12 @@
 ||ai.binance-web.com^
 ||akc.binance-web.com^
 ||alibabamobaile.ir^
-||alibabasauce.com^
 ||alibabatradeonline.com^
 ||all-music-spotify-vnzx.netlify.app^
 ||allegro.works^
 ||amazon-game-online.life^
 ||amazon-harshdeep.vercel.app^
+||amazon-listing-deduper.pages.dev^
 ||amazon-order-service.us^
 ||amazon-revss.com^
 ||amazon-section-opal.vercel.app^
@@ -43,7 +41,6 @@
 ||amazon-slots.rest^
 ||americanexpresstransportation.com^
 ||amnesiacuracao.com^
-||anthropic-console.com^
 ||anthropic-globals.com^
 ||anthropic-hub.com^
 ||apkpure.co.in^
@@ -109,7 +106,7 @@
 ||cek-profil-facebook-com1fgv234vdxytr6.blogspot.com^
 ||celalnuriakgun.com^
 ||centre-google.com^
-||cff9-9cc6-coinbase-listing-evm.pages.dev^
+||ch-chatgpt-strategie.site^
 ||chat-whatsapp-phi.vercel.app^
 ||chatgpt-vwas-us.com^
 ||chatgptown.cn^
@@ -132,6 +129,7 @@
 ||coinbaseplogininin.gitbook.io^
 ||coinbaseprotect.com^
 ||coinbases-support.vercel.app^
+||coinbasesking.vip^
 ||coinbaseupdate.weebly.com^
 ||coinbasevault.onrender.com^
 ||coinbasewalletsupport.vercel.app^
@@ -158,7 +156,6 @@
 ||dothome.co.kr^
 ||dow-nload-ledger-live--doc.typedream.app^
 ||dpd-packages.club^
-||dpdicz.top^
 ||dr.binance-web.com^
 ||drive-google.org^
 ||drive03.com^
@@ -173,13 +170,13 @@
 ||ebaybroadway.com^
 ||ee.binance-web.com^
 ||email-microsoft.com^
-||en-whatsapp.com^
 ||ene.binance-web.com^
 ||epicgenetics.com^
 ||epicgtx.com^
 ||eu-facebook.blogspot.com^
 ||eventshouse.app^
 ||exodus-web3-saport.square.site^
+||f1b8-4522-coinbase-listing-evm.pages.dev^
 ||f1r.binance-web.com^
 ||f8.binance-web.com^
 ||faceb0okk.blogspot.com^
@@ -241,7 +238,6 @@
 ||facebook-verification-system5.blogspot.com^
 ||facebook-visitantes.blogspot.com^
 ||facebook-vn-com.blogspot.com^
-||facebook-www.blogspot.com^
 ||facebook-xi-coral.vercel.app^
 ||facebook1019key.blogspot.com^
 ||facebook24-facebook.blogspot.com^
@@ -264,7 +260,6 @@
 ||facebooklogin99999.blogspot.com^
 ||facebookloginapp.blogspot.com^
 ||facebooklogincc.blogspot.com^
-||facebookloginconfirm.blogspot.com^
 ||facebookloginf.blogspot.com^
 ||facebookloginid.blogspot.com^
 ||facebookloginpage2.blogspot.com^
@@ -284,7 +279,6 @@
 ||fedexairline.shop^
 ||fedexsv.com^
 ||fedexvia.click^
-||fifa-careerhub.com^
 ||fifa-careerpath.com^
 ||fnamazon.com^
 ||forsakens-crew-teman-facebook.blogspot.com^
@@ -422,6 +416,7 @@
 ||itau-snowy.vercel.app^
 ||itcserv.net^
 ||jayaram0550.github.io^
+||jj-facebook.blogspot.com^
 ||jqxzeo.sbs^
 ||klarnaplayes.shop^
 ||kora-office365.com^
@@ -533,6 +528,7 @@
 ||netflix.surf^
 ||netflix6.com^
 ||netflixa.shop^
+||netflixapp.com.cn^
 ||netflixbymanoj.vercel.app^
 ||netflixcasa.vercel.app^
 ||netflixfeitoaqui.com.br^
@@ -583,15 +579,17 @@
 ||perfectgiftchoice.life^
 ||ph-whatsapp.com^
 ||photos-instagram.vercel.app^
+||pivotino.com^
 ||pl-6435523432.shop^
 ||pl-oferta748294820.shop^
 ||pl-ogloszenie697382133.shop^
-||pl111226.shop^
 ||platform-kraken.cc^
 ||play-amazon.site^
 ||playstore-google.click^
 ||playstore-google.info^
 ||posthost.cyou^
+||postoffer24.top^
+||postop.top^
 ||premio-instagram.com^
 ||prestamo-santander-cliente.vercel.app^
 ||prodrivers.eu^
@@ -655,7 +653,6 @@
 ||support-apple.help^
 ||support-appleld.info^
 ||support-barclays-inc.info^
-||support-coinbase.blogspot.com^
 ||support-wallet-ledger-live-login-cd-lyart.vercel.app^
 ||support.zoom.us.on1.d165.dpdns.org^
 ||support.zoom.us.trojan.d165.dpdns.org^
@@ -724,7 +721,6 @@
 ||whatsapp-verify.blogspot.com^
 ||whatsapp.blogspot.com^
 ||whatsapp11-cnj.pages.dev^
-||whatsapp2233.com^
 ||whatsapp724.blogspot.com^
 ||whatsappapk.org^
 ||whatsappbusinesscloud.com^
