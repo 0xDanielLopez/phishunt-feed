@@ -1,13 +1,15 @@
 # phishunt.io blocklist - hosts file format
-# Entries: 766
-# Updated: 2026-12-13T21:38:48Z
+# Entries: 760
+# Updated: 2026-12-14T14:07:55Z
 # License: CC0 1.0
 # Source: https://phishunt.io/blocklist/hosts.txt
 # https://phishunt.io
 # Community-reported phishing domains. Use at your own risk.
 
 0.0.0.0 0691323-coinbase.com
+0.0.0.0 09d4-4522-coinbase-listing-evm.pages.dev
 0.0.0.0 1056804.com
+0.0.0.0 180k-citi-anthropic-20261214.pages.dev
 0.0.0.0 19349144-coinbase.com
 0.0.0.0 2017-facebook.blogspot.com
 0.0.0.0 267-65.top
@@ -18,10 +20,9 @@
 0.0.0.0 a2zapk.co
 0.0.0.0 a2zapk.dev
 0.0.0.0 a6c.binance-web.com
-0.0.0.0 accounts-appleid.com
 0.0.0.0 acct-goog1e.com
+0.0.0.0 ad46-4522-coinbase-listing-evm.pages.dev
 0.0.0.0 add-tx2-kraken.com
-0.0.0.0 adobe-secure-37344.vercel.app
 0.0.0.0 adobegivesthanks.com
 0.0.0.0 agentforce.cc
 0.0.0.0 ai.binance-web.com
@@ -32,9 +33,7 @@
 0.0.0.0 allegro.works
 0.0.0.0 amazon-game-online.life
 0.0.0.0 amazon-harshdeep.vercel.app
-0.0.0.0 amazon-listing-deduper.pages.dev
 0.0.0.0 amazon-order-service.us
-0.0.0.0 amazon-revss.com
 0.0.0.0 amazon-section-opal.vercel.app
 0.0.0.0 amazon-slots.buzz
 0.0.0.0 amazon-slots.digital
@@ -60,6 +59,7 @@
 0.0.0.0 attmail8566575.weebly.com
 0.0.0.0 attmailerupdate-108544.square.site
 0.0.0.0 avaturefed.net
+0.0.0.0 b0ee-4522-coinbase-listing-evm.pages.dev
 0.0.0.0 b35159-facebookebertlangcom-3133.site.rb-hosting.io
 0.0.0.0 bankofamerica-tx.com
 0.0.0.0 bankofamericatreasury.info
@@ -67,7 +67,6 @@
 0.0.0.0 bbvalues.uk
 0.0.0.0 berbagi-facebook.blogspot.com
 0.0.0.0 beritanasional.eu.org
-0.0.0.0 bet-facebook.blogspot.com
 0.0.0.0 beta-instagram.vercel.app
 0.0.0.0 bill-account-netflix-dashboard.15-204-230-53.cpanel.site
 0.0.0.0 bill-account-netflix-dashboard.8-219-97-148.cpanel.site
@@ -99,6 +98,7 @@
 0.0.0.0 brasil-facebook.blogspot.com
 0.0.0.0 buscarmi-icloud.app
 0.0.0.0 bv.binance-web.com
+0.0.0.0 c406-4522-coinbase-listing-evm.pages.dev
 0.0.0.0 cashapp-account-recovery-verify.165-154-255-254.cpanel.site
 0.0.0.0 cashapp-account-security-check.165-154-255-254.cpanel.site
 0.0.0.0 cashappps.com
@@ -106,7 +106,6 @@
 0.0.0.0 cek-profil-facebook-com1fgv234vdxytr6.blogspot.com
 0.0.0.0 celalnuriakgun.com
 0.0.0.0 centre-google.com
-0.0.0.0 ch-chatgpt-strategie.site
 0.0.0.0 chat-whatsapp-phi.vercel.app
 0.0.0.0 chatgpt-vwas-us.com
 0.0.0.0 chatgptown.cn
@@ -129,7 +128,6 @@
 0.0.0.0 coinbaseplogininin.gitbook.io
 0.0.0.0 coinbaseprotect.com
 0.0.0.0 coinbases-support.vercel.app
-0.0.0.0 coinbasesking.vip
 0.0.0.0 coinbaseupdate.weebly.com
 0.0.0.0 coinbasevault.onrender.com
 0.0.0.0 coinbasewalletsupport.vercel.app
@@ -163,6 +161,7 @@
 0.0.0.0 dwp.binance-web.com
 0.0.0.0 dy.binance-web.com
 0.0.0.0 e-docssign.net
+0.0.0.0 e03c-4522-coinbase-listing-evm.pages.dev
 0.0.0.0 ebay-app.com
 0.0.0.0 ebay-globalmall.vip
 0.0.0.0 ebay-phone-number.blogspot.com
@@ -176,7 +175,6 @@
 0.0.0.0 eu-facebook.blogspot.com
 0.0.0.0 eventshouse.app
 0.0.0.0 exodus-web3-saport.square.site
-0.0.0.0 f1b8-4522-coinbase-listing-evm.pages.dev
 0.0.0.0 f1r.binance-web.com
 0.0.0.0 f8.binance-web.com
 0.0.0.0 faceb0okk.blogspot.com
@@ -217,7 +215,6 @@
 0.0.0.0 facebook-login.vercel.app
 0.0.0.0 facebook-login0.blogspot.com
 0.0.0.0 facebook-logo.blogspot.com
-0.0.0.0 facebook-mx.blogspot.com
 0.0.0.0 facebook-ng.blogspot.com
 0.0.0.0 facebook-notification.blogspot.com
 0.0.0.0 facebook-official-page.blogspot.com
@@ -226,10 +223,10 @@
 0.0.0.0 facebook-pt.blogspot.com
 0.0.0.0 facebook-rus.blogspot.com
 0.0.0.0 facebook-services-login.blogspot.com
+0.0.0.0 facebook-seven-lovat.vercel.app
 0.0.0.0 facebook-seven-xi.vercel.app
 0.0.0.0 facebook-six-delta.vercel.app
 0.0.0.0 facebook-space.blogspot.com
-0.0.0.0 facebook-support-secure.vercel.app
 0.0.0.0 facebook-system.blogspot.com
 0.0.0.0 facebook-theta.vercel.app
 0.0.0.0 facebook-three-xi.vercel.app
@@ -243,7 +240,6 @@
 0.0.0.0 facebook24-facebook.blogspot.com
 0.0.0.0 facebookaccountsmanager.blogspot.com
 0.0.0.0 facebookbfacebook.blogspot.com
-0.0.0.0 facebookbusiines.github.io
 0.0.0.0 facebookctf.vercel.app
 0.0.0.0 facebookfakelogin.blogspot.com
 0.0.0.0 facebookhints.blogspot.com
@@ -273,7 +269,6 @@
 0.0.0.0 facebooksecurityhelp.blogspot.com
 0.0.0.0 facebookshops.best
 0.0.0.0 facebooksociallink.blogspot.com
-0.0.0.0 facebookuseraccount.blogspot.com
 0.0.0.0 facebookverifyyouraccount.blogspot.com
 0.0.0.0 facebookwebsite9.blogspot.com
 0.0.0.0 fedexairline.shop
@@ -307,11 +302,11 @@
 0.0.0.0 googleapps.lk
 0.0.0.0 googlecloudservices.com
 0.0.0.0 googlecontacts.email
-0.0.0.0 googledatalogin.github.io
 0.0.0.0 googleepkay.com
 0.0.0.0 googleeppay.com
 0.0.0.0 googleeptay.com
 0.0.0.0 googleepway.com
+0.0.0.0 googleinboxablerelay.blogspot.com
 0.0.0.0 googlel0gin.netlify.app
 0.0.0.0 googlelikenadav.com
 0.0.0.0 googlelogos.com
@@ -334,7 +329,6 @@
 0.0.0.0 hk-whatsapp-live.com
 0.0.0.0 hk-whatsapp-now.com
 0.0.0.0 hk-whatsapp-talk.com
-0.0.0.0 hoferta.shop
 0.0.0.0 home-suite-trezor-io.pages.dev
 0.0.0.0 hotmail-two.vercel.app
 0.0.0.0 hotmail666.com
@@ -362,7 +356,6 @@
 0.0.0.0 instagram-change-password.blogspot.com
 0.0.0.0 instagram-chi.vercel.app
 0.0.0.0 instagram-cloud.blogspot.com
-0.0.0.0 instagram-coin.org
 0.0.0.0 instagram-copy.vercel.app
 0.0.0.0 instagram-fe.vercel.app
 0.0.0.0 instagram-five-gamma.vercel.app
@@ -493,9 +486,7 @@
 0.0.0.0 metamaskuxlogen.gitbook.io
 0.0.0.0 mi-santander.com
 0.0.0.0 microsoft-alerts.org
-0.0.0.0 microsoft-cloudplatform.com
 0.0.0.0 microsoft-online.gr
-0.0.0.0 microsoft-serverinfra.com
 0.0.0.0 microsoft-ssl.com
 0.0.0.0 microsoft-telemetry.at
 0.0.0.0 microsoft0117.vercel.app
@@ -503,6 +494,7 @@
 0.0.0.0 microsoft365updates.com
 0.0.0.0 microsoftjk.eu.org
 0.0.0.0 microsoftonline-sharepoint.online
+0.0.0.0 microsoftonlne.com
 0.0.0.0 microsoftsignin.azurewebsites.net
 0.0.0.0 microsoftwordob.blogspot.com
 0.0.0.0 mirror-google.com
@@ -574,7 +566,6 @@
 0.0.0.0 paypal-verify.vercel.app
 0.0.0.0 paypalcorp.blogspot.com
 0.0.0.0 paypall.shop
-0.0.0.0 pe-facebook.blogspot.com
 0.0.0.0 perfamoria1847.world
 0.0.0.0 perfectgiftchoice.life
 0.0.0.0 ph-whatsapp.com
@@ -587,19 +578,18 @@
 0.0.0.0 play-amazon.site
 0.0.0.0 playstore-google.click
 0.0.0.0 playstore-google.info
-0.0.0.0 posthost.cyou
 0.0.0.0 postoffer24.top
 0.0.0.0 postop.top
 0.0.0.0 premio-instagram.com
 0.0.0.0 prestamo-santander-cliente.vercel.app
 0.0.0.0 prodrivers.eu
 0.0.0.0 profil-facebook-saya.blogspot.com
-0.0.0.0 pstmrk.it
 0.0.0.0 pt-instagram.blogspot.com
 0.0.0.0 pub-0cfebde8c0e84b7c8d3ca8168e9e7217.r2.dev
 0.0.0.0 qubetracker.com
 0.0.0.0 r-facebook.blogspot.com
 0.0.0.0 railway.app
+0.0.0.0 rbxprime.vip
 0.0.0.0 recover-paypal-p73809.com
 0.0.0.0 recreate-instagrampage.vercel.app
 0.0.0.0 remboursement-confirmation-vinted.bolt.host
@@ -618,6 +608,7 @@
 0.0.0.0 rricrosoft-offices.org
 0.0.0.0 rubrique-souscription-chatgpt.com
 0.0.0.0 ruddycruzc.github.io
+0.0.0.0 s02920f0f988fffffffff.skin
 0.0.0.0 sa-onedrive.com
 0.0.0.0 sagers.com
 0.0.0.0 samplel-ks6yxvur5-instagramm.vercel.app
@@ -644,6 +635,7 @@
 0.0.0.0 spotifypremiummodapk.com.co
 0.0.0.0 spotifypremiumz.net
 0.0.0.0 spotifyprimiumapk.com
+0.0.0.0 sslip.io
 0.0.0.0 steamcommunity.ing
 0.0.0.0 steuerquimica.cl
 0.0.0.0 strutsupportsystems.com
@@ -653,6 +645,7 @@
 0.0.0.0 support-apple.help
 0.0.0.0 support-appleld.info
 0.0.0.0 support-barclays-inc.info
+0.0.0.0 support-coinbase-help.vercel.app
 0.0.0.0 support-wallet-ledger-live-login-cd-lyart.vercel.app
 0.0.0.0 support.zoom.us.on1.d165.dpdns.org
 0.0.0.0 support.zoom.us.trojan.d165.dpdns.org
@@ -675,20 +668,19 @@
 0.0.0.0 trezoorr--thego.gitbook.io
 0.0.0.0 trezor-eo-startd.pages.dev
 0.0.0.0 trezor-io--guide-us.pages.dev
-0.0.0.0 trezor-wallets-json-loading.vercel.app
-0.0.0.0 trezor-wallets-json-patch.vercel.app
 0.0.0.0 trezorguide.vercel.app
 0.0.0.0 trezorsuite-app.gitbook.io
 0.0.0.0 truegamefishing.com
 0.0.0.0 trust-wallet-omega.vercel.app
 0.0.0.0 trustwallet-lime.vercel.app
-0.0.0.0 trustwallet-ownership.net
 0.0.0.0 trustwallet-tokentwtowner.vercel.app
 0.0.0.0 trustwalletindia-beta.vercel.app
 0.0.0.0 tunishopia.tn
+0.0.0.0 twitterkk.com
 0.0.0.0 undian-whatsapp58.blogspot.com
 0.0.0.0 updata.net.cn
 0.0.0.0 us-trezr-start.pages.dev
+0.0.0.0 us.cc
 0.0.0.0 us35zoom.us
 0.0.0.0 usps-vmts.azurewebsites.net
 0.0.0.0 uspsaunitedworkforce.com
@@ -709,10 +701,10 @@
 0.0.0.0 wap--whatsapp.com
 0.0.0.0 waplusapks.net
 0.0.0.0 wasmer.app
+0.0.0.0 web-portal.sbs
 0.0.0.0 web-trezor-io-start-us.vercel.app
 0.0.0.0 webaccess-alert.com
 0.0.0.0 webpage-edge-start-trezo.pages.dev
-0.0.0.0 wed3-coinbase.com
 0.0.0.0 weeblysite.com
 0.0.0.0 wellsfargobanking.app
 0.0.0.0 whatsapp-dp-images.in
@@ -756,6 +748,7 @@
 0.0.0.0 xfinityinfoltdorgltd.weebly.com
 0.0.0.0 xfinityloggingin.weebly.com
 0.0.0.0 xfinitymailogs.weebly.com
+0.0.0.0 xfinitysee.weebly.com
 0.0.0.0 xfinityser67789.weebly.com
 0.0.0.0 xfinityteamhelper.weebly.com
 0.0.0.0 xfinityteamlogin.weebly.com
@@ -770,5 +763,6 @@
 0.0.0.0 zda.com
 0.0.0.0 zeta-facebook.blogspot.com
 0.0.0.0 zh-google-chrome.com
+0.0.0.0 zoorm-lives.info
 0.0.0.0 zsoon.eu
 0.0.0.0 zya.me
