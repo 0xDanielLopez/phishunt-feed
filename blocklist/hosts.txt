@@ -1,6 +1,6 @@
 # phishunt.io blocklist - hosts file format
-# Entries: 774
-# Updated: 2026-12-16T08:34:38Z
+# Entries: 778
+# Updated: 2026-12-16T21:04:42Z
 # License: CC0 1.0
 # Source: https://phishunt.io/blocklist/hosts.txt
 # https://phishunt.io
@@ -12,16 +12,17 @@
 0.0.0.0 2017-facebook.blogspot.com
 0.0.0.0 267-65.top
 0.0.0.0 3-trustwallet.com
-0.0.0.0 4cb3-4522-coinbase-listing-evm.pages.dev
+0.0.0.0 3d1e-4522-coinbase-listing-evm.pages.dev
 0.0.0.0 6710014.cc
 0.0.0.0 838328-coinbase.com
 0.0.0.0 a.trezorbackend.com
 0.0.0.0 a2zapk.co
 0.0.0.0 a2zapk.dev
+0.0.0.0 a670-4522-coinbase-listing-evm.pages.dev
 0.0.0.0 a6c.binance-web.com
+0.0.0.0 a893-4522-coinbase-listing-evm.pages.dev
 0.0.0.0 acct-goog1e.com
 0.0.0.0 add-tx2-kraken.com
-0.0.0.0 adobe-gpgmbhknreimlzydykhrugad.pages.dev
 0.0.0.0 adobegivesthanks.com
 0.0.0.0 agentforce.cc
 0.0.0.0 ai.binance-web.com
@@ -53,6 +54,7 @@
 0.0.0.0 appleid-icloudmac.com
 0.0.0.0 appleinc-support.info
 0.0.0.0 appweb-wetransfer-assurances.world
+0.0.0.0 arbisoft.pk
 0.0.0.0 argocts.com
 0.0.0.0 ashy-moss-0bc074f03.5.azurestaticapps.net
 0.0.0.0 asso-entrautres.fr
@@ -61,9 +63,9 @@
 0.0.0.0 att-mail-com-110087.square.site
 0.0.0.0 attmail8566575.weebly.com
 0.0.0.0 attmailerupdate-108544.square.site
+0.0.0.0 auth-scotiabank.com
 0.0.0.0 avaturefed.net
 0.0.0.0 b35159-facebookebertlangcom-3133.site.rb-hosting.io
-0.0.0.0 b366-4522-coinbase-listing-evm.pages.dev
 0.0.0.0 bankofamerica-tx.com
 0.0.0.0 bankofamericatreasury.info
 0.0.0.0 barclaysea.com
@@ -72,6 +74,7 @@
 0.0.0.0 berbagi-facebook.blogspot.com
 0.0.0.0 beritanasional.eu.org
 0.0.0.0 beta-instagram.vercel.app
+0.0.0.0 bidimensionalstudios.com
 0.0.0.0 bill-account-netflix-dashboard.15-204-230-53.cpanel.site
 0.0.0.0 bill-account-netflix-dashboard.8-219-97-148.cpanel.site
 0.0.0.0 bill-netflix-dashboard-account.03-022-22-000.cpanel.site
@@ -85,7 +88,6 @@
 0.0.0.0 binancelivetrade.blogspot.com
 0.0.0.0 binancereferralid.github.io
 0.0.0.0 binanceuz.co
-0.0.0.0 binanceviplevel.com
 0.0.0.0 binancewallett.blogspot.com
 0.0.0.0 binancezhongwenguanwangdd.org.cn
 0.0.0.0 bnext.es
@@ -101,6 +103,7 @@
 0.0.0.0 brasil-facebook.blogspot.com
 0.0.0.0 buscarmi-icloud.app
 0.0.0.0 bv.binance-web.com
+0.0.0.0 canadadaddadadadaa.github.io
 0.0.0.0 cashapp-account-recovery-verify.165-154-255-254.cpanel.site
 0.0.0.0 cashapp-account-security-check.165-154-255-254.cpanel.site
 0.0.0.0 cashappps.com
@@ -152,7 +155,6 @@
 0.0.0.0 de-paypal-sec.com
 0.0.0.0 de.binance-web.com
 0.0.0.0 delacion.com
-0.0.0.0 df2e-4522-coinbase-listing-evm.pages.dev
 0.0.0.0 dhl-express-dev.firebaseapp.com
 0.0.0.0 discoveryloft.com
 0.0.0.0 do4.binance-web.com
@@ -162,6 +164,7 @@
 0.0.0.0 downloads-outlook.com
 0.0.0.0 dpd-lalnira.click
 0.0.0.0 dpd-packages.club
+0.0.0.0 dpd-polnexa.com
 0.0.0.0 dr.binance-web.com
 0.0.0.0 drive-google.org
 0.0.0.0 drive03.com
@@ -170,7 +173,6 @@
 0.0.0.0 dy.binance-web.com
 0.0.0.0 e-docssign.net
 0.0.0.0 ebay-app.com
-0.0.0.0 ebay-globalmall.vip
 0.0.0.0 ebay-phone-number.blogspot.com
 0.0.0.0 ebay-seller-center-managedpayments.vercel.app
 0.0.0.0 ebaybroadway.com
@@ -414,11 +416,11 @@
 0.0.0.0 isha-dev.com
 0.0.0.0 itau-cassino.com
 0.0.0.0 itau-snowy.vercel.app
+0.0.0.0 itauuruguay.netlify.app
 0.0.0.0 jayaram0550.github.io
 0.0.0.0 klarna-suprt.zapto.org
 0.0.0.0 klarnaplayes.shop
 0.0.0.0 kodexglobal.com
-0.0.0.0 kora-office365.com
 0.0.0.0 kraken--17att.net
 0.0.0.0 kraken-cc.com
 0.0.0.0 kraken-tor.co.com
@@ -515,6 +517,7 @@
 0.0.0.0 mydhlapp.com
 0.0.0.0 mylogin-microsoftonline.com
 0.0.0.0 name-chatgpt.com
+0.0.0.0 nasfilms.com
 0.0.0.0 neda-facebook.blogspot.com
 0.0.0.0 netflix-app-u4o2.vercel.app
 0.0.0.0 netflix-catalogue.com
@@ -584,7 +587,6 @@
 0.0.0.0 pl-6435523432.shop
 0.0.0.0 pl-oferta-zakupteraz56125.shop
 0.0.0.0 pl-oferta748294820.shop
-0.0.0.0 pl-ogloszenie318702982.sbs
 0.0.0.0 pl-ogloszenie697382133.shop
 0.0.0.0 platform-kraken.cc
 0.0.0.0 play-amazon.site
@@ -625,10 +627,10 @@
 0.0.0.0 santandercitas.com
 0.0.0.0 saque-instagram.com
 0.0.0.0 schubert-kamphausen.de
-0.0.0.0 scotiabankverify.com
 0.0.0.0 search.er.in
 0.0.0.0 securedsupport-coinbase.com
 0.0.0.0 securelinkvault.com
+0.0.0.0 seo-stepen-google-jang-nam.pages.dev
 0.0.0.0 setrak.com.tr
 0.0.0.0 seur-paquete.zapto.org
 0.0.0.0 seurexpress.wpenginepowered.com
@@ -694,7 +696,7 @@
 0.0.0.0 updata.net.cn
 0.0.0.0 us-trezr-start.pages.dev
 0.0.0.0 us35zoom.us
-0.0.0.0 us48zoom.us
+0.0.0.0 us50zoom.us
 0.0.0.0 usps-vmts.azurewebsites.net
 0.0.0.0 uspsaunitedworkforce.com
 0.0.0.0 uspssmartparcellocker.tech
@@ -712,12 +714,14 @@
 0.0.0.0 vpnuse.eu.org
 0.0.0.0 wap--whatsapp.com
 0.0.0.0 waplusapks.net
+0.0.0.0 wapstatic--whatsapp.com
 0.0.0.0 wasmer.app
 0.0.0.0 web-trezor-io-start-us.vercel.app
 0.0.0.0 webaccess-alert.com
 0.0.0.0 webpage-edge-start-trezo.pages.dev
 0.0.0.0 weeblysite.com
 0.0.0.0 wellsfargobanking.app
+0.0.0.0 whats-web-whatsapp.com
 0.0.0.0 whatsapp-ccd.top
 0.0.0.0 whatsapp-dp-images.in
 0.0.0.0 whatsapp-fast.vercel.app
