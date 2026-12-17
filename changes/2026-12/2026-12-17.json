@@ -1,17 +1,22 @@
 {
  "date": "2026-12-17",
- "updated": "2026-12-17T05:53:40Z",
+ "updated": "2026-12-17T13:07:26Z",
  "source": "https://phishunt.io/feed.txt",
  "license": "CC0-1.0",
  "counts": {
-  "added": 21,
-  "removed": 8
+  "added": 24,
+  "removed": 18
  },
  "added": [
   "http://allegro.oferta37291.click",
+  "http://amazon.162574-ledger.com",
+  "http://spotify.162574-ledger.com",
+  "http://vinted.oferta37291.click",
   "https://58w0vv12fp.trezorbackend.com",
   "https://7aujo55uvg.trezorbackend.com",
   "https://akalabar.com.br/securedocs/open.adobe.html",
+  "https://allegrolokalnie.pl-oferta91063360.icu/oferta/wahoo-kickr-core-2-ze-zwift-cog-click/77036",
+  "https://aramazon.yachts",
   "https://case-1346247-coinbase.com",
   "https://chatgpt.secure-inbox.com",
   "https://dpd-norvexa.com",
@@ -20,14 +25,12 @@
   "https://gb5uemmmjg.trezorbackend.com",
   "https://gerencia.bradesco-netempresa.digital",
   "https://j3n08irmd9.trezorbackend.com",
-  "https://m.fbjs.netflix-suspenso.com",
   "https://o7srw0mwfm.trezorbackend.com",
   "https://oq3bsn3p59.trezorbackend.com",
   "https://qjou7fghqi.trezorbackend.com",
   "https://roblox.com.kg/games/5780210072/Meet-neko?privateServerLinkCode=54488095683126158497358385909252",
-  "https://s0062.paypal-update.antimoney-laundering.org",
-  "https://verify-coinbase.us.com",
-  "https://wgvnrzod.netflix-suspenso.com",
+  "https://syncm.eu.cc/Microsoft-account-locked-ja.html",
+  "https://web5.outlook1.cc",
   "https://wscg45tvro.trezorbackend.com"
  ],
  "removed": [
@@ -35,9 +38,19 @@
   "https://3d1e-4522-coinbase-listing-evm.pages.dev",
   "https://a670-4522-coinbase-listing-evm.pages.dev",
   "https://a893-4522-coinbase-listing-evm.pages.dev",
+  "https://adobe-express.apkpure.co.in",
+  "https://allegro-lokalni383247288.sbs",
   "https://app.kodexglobal.com/binance/signup",
+  "https://claim-metamask-airdrop.com",
+  "https://ebaybroadway.com",
+  "https://g.nasfilms.com/v3/signin/identifier?continue=https://accounts.google.com/&followup=https://accounts.google.com/&passive=1209600&flowName=GlifWebSignIn&flowEntry=ServiceLogin&dsh=S1714237748:1797415027005536",
   "https://metamask173.blogspot.com/?m=1",
   "https://netflix-lab.vercel.app",
-  "https://seo-stepen-google-jang-nam.pages.dev"
+  "https://roblox.com.gr/users/428624559948/profile",
+  "https://roblox.com.pt/users/898385753150/profile",
+  "https://seo-stepen-google-jang-nam.pages.dev",
+  "https://us50zoom.us",
+  "https://whatsapp-ccd.top",
+  "https://whatsapp-mdd.top"
  ]
 }

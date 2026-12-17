@@ -1,6 +1,6 @@
 # phishunt.io blocklist - hosts file format
-# Entries: 790
-# Updated: 2026-12-17T05:53:39Z
+# Entries: 783
+# Updated: 2026-12-17T13:07:26Z
 # License: CC0 1.0
 # Source: https://phishunt.io/blocklist/hosts.txt
 # https://phishunt.io
@@ -8,6 +8,7 @@
 
 0.0.0.0 0691323-coinbase.com
 0.0.0.0 1056804.com
+0.0.0.0 162574-ledger.com
 0.0.0.0 19349144-coinbase.com
 0.0.0.0 2017-facebook.blogspot.com
 0.0.0.0 267-65.top
@@ -30,7 +31,6 @@
 0.0.0.0 alibabamobaile.ir
 0.0.0.0 alibabatradeonline.com
 0.0.0.0 all-music-spotify-vnzx.netlify.app
-0.0.0.0 allegro-lokalni383247288.sbs
 0.0.0.0 allegro-lokalni3843734831.sbs
 0.0.0.0 allegro.works
 0.0.0.0 amazon-game-online.life
@@ -44,8 +44,6 @@
 0.0.0.0 amnesiacuracao.com
 0.0.0.0 anthropic-globals.com
 0.0.0.0 anthropic-hub.com
-0.0.0.0 antimoney-laundering.org
-0.0.0.0 apkpure.co.in
 0.0.0.0 app-facebook.vercel.app
 0.0.0.0 app-whatsapp-hl.com
 0.0.0.0 app.trezorbackend.com
@@ -55,6 +53,7 @@
 0.0.0.0 appleid-icloudmac.com
 0.0.0.0 appleinc-support.info
 0.0.0.0 appweb-wetransfer-assurances.world
+0.0.0.0 aramazon.yachts
 0.0.0.0 arbisoft.pk
 0.0.0.0 argocts.com
 0.0.0.0 ashy-moss-0bc074f03.5.azurestaticapps.net
@@ -119,7 +118,6 @@
 0.0.0.0 chatgpt-vwas-us.com
 0.0.0.0 chatgptown.cn
 0.0.0.0 chatgptuser.cloud
-0.0.0.0 claim-metamask-airdrop.com
 0.0.0.0 click-facebook.blogspot.com
 0.0.0.0 cnw-binance.com.cn
 0.0.0.0 coinbase-109015.square.site
@@ -179,7 +177,6 @@
 0.0.0.0 ebay-app.com
 0.0.0.0 ebay-phone-number.blogspot.com
 0.0.0.0 ebay-seller-center-managedpayments.vercel.app
-0.0.0.0 ebaybroadway.com
 0.0.0.0 ee.binance-web.com
 0.0.0.0 email-microsoft.com
 0.0.0.0 ene.binance-web.com
@@ -188,6 +185,7 @@
 0.0.0.0 epicgenetics.com
 0.0.0.0 epicgtx.com
 0.0.0.0 eu-facebook.blogspot.com
+0.0.0.0 eu.cc
 0.0.0.0 eventshouse.app
 0.0.0.0 exodus-web3-saport.square.site
 0.0.0.0 ext-openai.com
@@ -446,6 +444,7 @@
 0.0.0.0 kucoinspro.com
 0.0.0.0 ld-icloud.com
 0.0.0.0 ld-icloud.info
+0.0.0.0 ledger-live-desktop.square.site
 0.0.0.0 ledger-live-download-sso-conect.typedream.app
 0.0.0.0 ledger-live-login-web.square.site
 0.0.0.0 ledgerlivehelpdesk.com
@@ -523,7 +522,6 @@
 0.0.0.0 mydhlapp.com
 0.0.0.0 mylogin-microsoftonline.com
 0.0.0.0 name-chatgpt.com
-0.0.0.0 nasfilms.com
 0.0.0.0 neda-facebook.blogspot.com
 0.0.0.0 netflix-app-u4o2.vercel.app
 0.0.0.0 netflix-catalogue.com
@@ -532,7 +530,6 @@
 0.0.0.0 netflix-dashboard-login.8-219-97-148.cpanel.site
 0.0.0.0 netflix-homepage-pi.vercel.app
 0.0.0.0 netflix-signin-update-payment-secured-billing-mainapp.8-219-97-148.cpanel.site
-0.0.0.0 netflix-suspenso.com
 0.0.0.0 netflix-updateinfo.com
 0.0.0.0 netflix-updatepayment.com
 0.0.0.0 netflix-web-site-three.vercel.app
@@ -595,6 +592,7 @@
 0.0.0.0 pivotino.com
 0.0.0.0 pl-6435523432.shop
 0.0.0.0 pl-oferta-zakupteraz56125.shop
+0.0.0.0 pl-oferta91063360.icu
 0.0.0.0 pl-ogloszenie697382133.shop
 0.0.0.0 platform-kraken.cc
 0.0.0.0 play-amazon.site
@@ -620,10 +618,8 @@
 0.0.0.0 roblox.com.bo
 0.0.0.0 roblox.com.ee
 0.0.0.0 roblox.com.et
-0.0.0.0 roblox.com.gr
 0.0.0.0 roblox.com.kg
 0.0.0.0 roblox.com.kz
-0.0.0.0 roblox.com.pt
 0.0.0.0 roblox.com.ss
 0.0.0.0 roblox.com.sy
 0.0.0.0 rodjagalli.com
@@ -706,7 +702,6 @@
 0.0.0.0 updata.net.cn
 0.0.0.0 us-trezr-start.pages.dev
 0.0.0.0 us35zoom.us
-0.0.0.0 us50zoom.us
 0.0.0.0 usps-vmts.azurewebsites.net
 0.0.0.0 uspsaunitedworkforce.com
 0.0.0.0 uspssmartparcellocker.tech
@@ -714,7 +709,6 @@
 0.0.0.0 uspstamps.top
 0.0.0.0 v0-rebrand-to-coinbase.vercel.app
 0.0.0.0 v0-trezor-suite-website.vercel.app
-0.0.0.0 verify-coinbase.us.com
 0.0.0.0 verify-google-app.netlify.app
 0.0.0.0 verify-instagram-account.vercel.app
 0.0.0.0 verifytoken.com
@@ -733,13 +727,12 @@
 0.0.0.0 weeblysite.com
 0.0.0.0 wellsfargobanking.app
 0.0.0.0 whats-web-whatsapp.com
-0.0.0.0 whatsapp-ccd.top
 0.0.0.0 whatsapp-dp-images.in
 0.0.0.0 whatsapp-fast.vercel.app
 0.0.0.0 whatsapp-iamsuyash.vercel.app
-0.0.0.0 whatsapp-mdd.top
 0.0.0.0 whatsapp-verify.blogspot.com
 0.0.0.0 whatsapp.blogspot.com
+0.0.0.0 whatsapp.my.canvasite.cn
 0.0.0.0 whatsapp11-cnj.pages.dev
 0.0.0.0 whatsapp724.blogspot.com
 0.0.0.0 whatsappapk.org

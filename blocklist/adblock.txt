@@ -1,6 +1,6 @@
 ! phishunt.io blocklist - uBlock Origin / AdGuard filter list
-! Entries: 790
-! Updated: 2026-12-17T05:53:40Z
+! Entries: 781
+! Updated: 2026-12-17T12:57:05Z
 ! License: CC0 1.0
 ! Source: https://phishunt.io/blocklist/adblock.txt
 ! https://phishunt.io
@@ -8,6 +8,7 @@
 
 ||0691323-coinbase.com^
 ||1056804.com^
+||162574-ledger.com^
 ||19349144-coinbase.com^
 ||2017-facebook.blogspot.com^
 ||267-65.top^
@@ -30,7 +31,6 @@
 ||alibabamobaile.ir^
 ||alibabatradeonline.com^
 ||all-music-spotify-vnzx.netlify.app^
-||allegro-lokalni383247288.sbs^
 ||allegro-lokalni3843734831.sbs^
 ||allegro.works^
 ||amazon-game-online.life^
@@ -44,8 +44,6 @@
 ||amnesiacuracao.com^
 ||anthropic-globals.com^
 ||anthropic-hub.com^
-||antimoney-laundering.org^
-||apkpure.co.in^
 ||app-facebook.vercel.app^
 ||app-whatsapp-hl.com^
 ||app.trezorbackend.com^
@@ -55,6 +53,7 @@
 ||appleid-icloudmac.com^
 ||appleinc-support.info^
 ||appweb-wetransfer-assurances.world^
+||aramazon.yachts^
 ||arbisoft.pk^
 ||argocts.com^
 ||ashy-moss-0bc074f03.5.azurestaticapps.net^
@@ -119,7 +118,6 @@
 ||chatgpt-vwas-us.com^
 ||chatgptown.cn^
 ||chatgptuser.cloud^
-||claim-metamask-airdrop.com^
 ||click-facebook.blogspot.com^
 ||cnw-binance.com.cn^
 ||coinbase-109015.square.site^
@@ -179,7 +177,6 @@
 ||ebay-app.com^
 ||ebay-phone-number.blogspot.com^
 ||ebay-seller-center-managedpayments.vercel.app^
-||ebaybroadway.com^
 ||ee.binance-web.com^
 ||email-microsoft.com^
 ||ene.binance-web.com^
@@ -188,6 +185,7 @@
 ||epicgenetics.com^
 ||epicgtx.com^
 ||eu-facebook.blogspot.com^
+||eu.cc^
 ||eventshouse.app^
 ||exodus-web3-saport.square.site^
 ||ext-openai.com^
@@ -523,7 +521,6 @@
 ||mydhlapp.com^
 ||mylogin-microsoftonline.com^
 ||name-chatgpt.com^
-||nasfilms.com^
 ||neda-facebook.blogspot.com^
 ||netflix-app-u4o2.vercel.app^
 ||netflix-catalogue.com^
@@ -532,7 +529,6 @@
 ||netflix-dashboard-login.8-219-97-148.cpanel.site^
 ||netflix-homepage-pi.vercel.app^
 ||netflix-signin-update-payment-secured-billing-mainapp.8-219-97-148.cpanel.site^
-||netflix-suspenso.com^
 ||netflix-updateinfo.com^
 ||netflix-updatepayment.com^
 ||netflix-web-site-three.vercel.app^
@@ -595,6 +591,7 @@
 ||pivotino.com^
 ||pl-6435523432.shop^
 ||pl-oferta-zakupteraz56125.shop^
+||pl-oferta91063360.icu^
 ||pl-ogloszenie697382133.shop^
 ||platform-kraken.cc^
 ||play-amazon.site^
@@ -620,10 +617,8 @@
 ||roblox.com.bo^
 ||roblox.com.ee^
 ||roblox.com.et^
-||roblox.com.gr^
 ||roblox.com.kg^
 ||roblox.com.kz^
-||roblox.com.pt^
 ||roblox.com.ss^
 ||roblox.com.sy^
 ||rodjagalli.com^
@@ -706,7 +701,6 @@
 ||updata.net.cn^
 ||us-trezr-start.pages.dev^
 ||us35zoom.us^
-||us50zoom.us^
 ||usps-vmts.azurewebsites.net^
 ||uspsaunitedworkforce.com^
 ||uspssmartparcellocker.tech^
@@ -714,7 +708,6 @@
 ||uspstamps.top^
 ||v0-rebrand-to-coinbase.vercel.app^
 ||v0-trezor-suite-website.vercel.app^
-||verify-coinbase.us.com^
 ||verify-google-app.netlify.app^
 ||verify-instagram-account.vercel.app^
 ||verifytoken.com^
@@ -733,11 +726,9 @@
 ||weeblysite.com^
 ||wellsfargobanking.app^
 ||whats-web-whatsapp.com^
-||whatsapp-ccd.top^
 ||whatsapp-dp-images.in^
 ||whatsapp-fast.vercel.app^
 ||whatsapp-iamsuyash.vercel.app^
-||whatsapp-mdd.top^
 ||whatsapp-verify.blogspot.com^
 ||whatsapp.blogspot.com^
 ||whatsapp11-cnj.pages.dev^
