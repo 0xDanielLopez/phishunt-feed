@@ -1,6 +1,6 @@
 ! phishunt.io blocklist - uBlock Origin / AdGuard filter list
-! Entries: 781
-! Updated: 2026-12-17T12:57:05Z
+! Entries: 789
+! Updated: 2026-12-17T22:06:18Z
 ! License: CC0 1.0
 ! Source: https://phishunt.io/blocklist/adblock.txt
 ! https://phishunt.io
@@ -13,6 +13,7 @@
 ||2017-facebook.blogspot.com^
 ||267-65.top^
 ||3-trustwallet.com^
+||3t3n2qscv2.trezorbackend.com^
 ||58w0vv12fp.trezorbackend.com^
 ||6710014.cc^
 ||7aujo55uvg.trezorbackend.com^
@@ -26,12 +27,12 @@
 ||adobegivesthanks.com^
 ||agentforce.cc^
 ||ai.binance-web.com^
+||airbnbb.de^
 ||akalabar.com.br^
 ||akc.binance-web.com^
 ||alibabamobaile.ir^
 ||alibabatradeonline.com^
 ||all-music-spotify-vnzx.netlify.app^
-||allegro-lokalni3843734831.sbs^
 ||allegro.works^
 ||amazon-game-online.life^
 ||amazon-harshdeep.vercel.app^
@@ -69,7 +70,6 @@
 ||bankofamerica-tx.com^
 ||bankofamericatreasury.info^
 ||barclaysea.com^
-||baroihamachi1-dev.github.io^
 ||bbvalues.uk^
 ||berbagi-facebook.blogspot.com^
 ||beritanasional.eu.org^
@@ -118,6 +118,7 @@
 ||chatgpt-vwas-us.com^
 ||chatgptown.cn^
 ||chatgptuser.cloud^
+||christchapel.org.ng^
 ||click-facebook.blogspot.com^
 ||cnw-binance.com.cn^
 ||coinbase-109015.square.site^
@@ -185,7 +186,6 @@
 ||epicgenetics.com^
 ||epicgtx.com^
 ||eu-facebook.blogspot.com^
-||eu.cc^
 ||eventshouse.app^
 ||exodus-web3-saport.square.site^
 ||ext-openai.com^
@@ -348,6 +348,7 @@
 ||hk-whatsapp-talk.com^
 ||home-suite-trezor-io.pages.dev^
 ||hopkinstrusted-onedrive.com^
+||hopkintrusted-onedrive.com^
 ||hotmail-two.vercel.app^
 ||hotmail666.com^
 ||hsbc-sec.com^
@@ -444,6 +445,7 @@
 ||kucoinspro.com^
 ||ld-icloud.com^
 ||ld-icloud.info^
+||ledger-live-desktop.square.site^
 ||ledger-live-download-sso-conect.typedream.app^
 ||ledger-live-login-web.square.site^
 ||ledgerlivehelpdesk.com^
@@ -473,6 +475,7 @@
 ||mail.cashapp-verify-payment-info.165-154-255-254.cpanel.site^
 ||mail.manage-cashapp-accountinformation.165-154-255-254.cpanel.site^
 ||manage-cashapp-accountinformation.165-154-255-254.cpanel.site^
+||map-findmy-signin.live^
 ||mb-facebook.blogspot.com^
 ||mdkamran623.github.io^
 ||meet-googlee46347975696.pages.dev^
@@ -565,6 +568,7 @@
 ||opensealogin1.blogspot.com^
 ||openseavxr.vercel.app^
 ||oq3bsn3p59.trezorbackend.com^
+||oreon.sbs^
 ||orientethanol.com^
 ||ossama-instagram.vercel.app^
 ||ouegw.org.cn^
@@ -651,6 +655,7 @@
 ||spotifypremiumz.net^
 ||spotifyprimiumapk.com^
 ||sslip.io^
+||sso-auth-login.net^
 ||steamcommunity.ing^
 ||steuerquimica.cl^
 ||strutsupportsystems.com^
@@ -706,6 +711,7 @@
 ||uspssmartparcellocker.tech^
 ||uspsstampcollectors.com^
 ||uspstamps.top^
+||uswhjasri7.trezorbackend.com^
 ||v0-rebrand-to-coinbase.vercel.app^
 ||v0-trezor-suite-website.vercel.app^
 ||verify-google-app.netlify.app^
@@ -725,12 +731,14 @@
 ||webpage-edge-start-trezo.pages.dev^
 ||weeblysite.com^
 ||wellsfargobanking.app^
+||wellsfargopayments.com^
 ||whats-web-whatsapp.com^
 ||whatsapp-dp-images.in^
 ||whatsapp-fast.vercel.app^
 ||whatsapp-iamsuyash.vercel.app^
 ||whatsapp-verify.blogspot.com^
 ||whatsapp.blogspot.com^
+||whatsapp.my.canvasite.cn^
 ||whatsapp11-cnj.pages.dev^
 ||whatsapp724.blogspot.com^
 ||whatsappapk.org^

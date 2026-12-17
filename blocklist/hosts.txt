@@ -1,6 +1,6 @@
 # phishunt.io blocklist - hosts file format
-# Entries: 783
-# Updated: 2026-12-17T13:07:26Z
+# Entries: 789
+# Updated: 2026-12-17T22:06:17Z
 # License: CC0 1.0
 # Source: https://phishunt.io/blocklist/hosts.txt
 # https://phishunt.io
@@ -13,6 +13,7 @@
 0.0.0.0 2017-facebook.blogspot.com
 0.0.0.0 267-65.top
 0.0.0.0 3-trustwallet.com
+0.0.0.0 3t3n2qscv2.trezorbackend.com
 0.0.0.0 58w0vv12fp.trezorbackend.com
 0.0.0.0 6710014.cc
 0.0.0.0 7aujo55uvg.trezorbackend.com
@@ -26,12 +27,12 @@
 0.0.0.0 adobegivesthanks.com
 0.0.0.0 agentforce.cc
 0.0.0.0 ai.binance-web.com
+0.0.0.0 airbnbb.de
 0.0.0.0 akalabar.com.br
 0.0.0.0 akc.binance-web.com
 0.0.0.0 alibabamobaile.ir
 0.0.0.0 alibabatradeonline.com
 0.0.0.0 all-music-spotify-vnzx.netlify.app
-0.0.0.0 allegro-lokalni3843734831.sbs
 0.0.0.0 allegro.works
 0.0.0.0 amazon-game-online.life
 0.0.0.0 amazon-harshdeep.vercel.app
@@ -69,7 +70,6 @@
 0.0.0.0 bankofamerica-tx.com
 0.0.0.0 bankofamericatreasury.info
 0.0.0.0 barclaysea.com
-0.0.0.0 baroihamachi1-dev.github.io
 0.0.0.0 bbvalues.uk
 0.0.0.0 berbagi-facebook.blogspot.com
 0.0.0.0 beritanasional.eu.org
@@ -118,6 +118,7 @@
 0.0.0.0 chatgpt-vwas-us.com
 0.0.0.0 chatgptown.cn
 0.0.0.0 chatgptuser.cloud
+0.0.0.0 christchapel.org.ng
 0.0.0.0 click-facebook.blogspot.com
 0.0.0.0 cnw-binance.com.cn
 0.0.0.0 coinbase-109015.square.site
@@ -185,7 +186,6 @@
 0.0.0.0 epicgenetics.com
 0.0.0.0 epicgtx.com
 0.0.0.0 eu-facebook.blogspot.com
-0.0.0.0 eu.cc
 0.0.0.0 eventshouse.app
 0.0.0.0 exodus-web3-saport.square.site
 0.0.0.0 ext-openai.com
@@ -348,6 +348,7 @@
 0.0.0.0 hk-whatsapp-talk.com
 0.0.0.0 home-suite-trezor-io.pages.dev
 0.0.0.0 hopkinstrusted-onedrive.com
+0.0.0.0 hopkintrusted-onedrive.com
 0.0.0.0 hotmail-two.vercel.app
 0.0.0.0 hotmail666.com
 0.0.0.0 hsbc-sec.com
@@ -474,6 +475,7 @@
 0.0.0.0 mail.cashapp-verify-payment-info.165-154-255-254.cpanel.site
 0.0.0.0 mail.manage-cashapp-accountinformation.165-154-255-254.cpanel.site
 0.0.0.0 manage-cashapp-accountinformation.165-154-255-254.cpanel.site
+0.0.0.0 map-findmy-signin.live
 0.0.0.0 mb-facebook.blogspot.com
 0.0.0.0 mdkamran623.github.io
 0.0.0.0 meet-googlee46347975696.pages.dev
@@ -566,6 +568,7 @@
 0.0.0.0 opensealogin1.blogspot.com
 0.0.0.0 openseavxr.vercel.app
 0.0.0.0 oq3bsn3p59.trezorbackend.com
+0.0.0.0 oreon.sbs
 0.0.0.0 orientethanol.com
 0.0.0.0 ossama-instagram.vercel.app
 0.0.0.0 ouegw.org.cn
@@ -652,6 +655,7 @@
 0.0.0.0 spotifypremiumz.net
 0.0.0.0 spotifyprimiumapk.com
 0.0.0.0 sslip.io
+0.0.0.0 sso-auth-login.net
 0.0.0.0 steamcommunity.ing
 0.0.0.0 steuerquimica.cl
 0.0.0.0 strutsupportsystems.com
@@ -707,6 +711,7 @@
 0.0.0.0 uspssmartparcellocker.tech
 0.0.0.0 uspsstampcollectors.com
 0.0.0.0 uspstamps.top
+0.0.0.0 uswhjasri7.trezorbackend.com
 0.0.0.0 v0-rebrand-to-coinbase.vercel.app
 0.0.0.0 v0-trezor-suite-website.vercel.app
 0.0.0.0 verify-google-app.netlify.app
@@ -726,6 +731,7 @@
 0.0.0.0 webpage-edge-start-trezo.pages.dev
 0.0.0.0 weeblysite.com
 0.0.0.0 wellsfargobanking.app
+0.0.0.0 wellsfargopayments.com
 0.0.0.0 whats-web-whatsapp.com
 0.0.0.0 whatsapp-dp-images.in
 0.0.0.0 whatsapp-fast.vercel.app
