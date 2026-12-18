@@ -1,6 +1,6 @@
 # phishunt.io blocklist - hosts file format
-# Entries: 805
-# Updated: 2026-12-18T05:25:02Z
+# Entries: 794
+# Updated: 2026-12-18T12:34:57Z
 # License: CC0 1.0
 # Source: https://phishunt.io/blocklist/hosts.txt
 # https://phishunt.io
@@ -13,7 +13,6 @@
 0.0.0.0 19349144-coinbase.com
 0.0.0.0 2017-facebook.blogspot.com
 0.0.0.0 267-65.top
-0.0.0.0 3-trustwallet.com
 0.0.0.0 3t3n2qscv2.trezorbackend.com
 0.0.0.0 58w0vv12fp.trezorbackend.com
 0.0.0.0 6710014.cc
@@ -28,10 +27,8 @@
 0.0.0.0 acct-goog1e.com
 0.0.0.0 add-tx2-kraken.com
 0.0.0.0 adobegivesthanks.com
-0.0.0.0 adobepdfronline.lat
 0.0.0.0 agentforce.cc
 0.0.0.0 ai.binance-web.com
-0.0.0.0 airbnbb.de
 0.0.0.0 akalabar.com.br
 0.0.0.0 akc.binance-web.com
 0.0.0.0 alibabamobaile.ir
@@ -68,7 +65,6 @@
 0.0.0.0 att-mail-com-110087.square.site
 0.0.0.0 attmail8566575.weebly.com
 0.0.0.0 attmailerupdate-108544.square.site
-0.0.0.0 aukcja-74526142.cfd
 0.0.0.0 auth-scotiabank.com
 0.0.0.0 avaturefed.net
 0.0.0.0 b35159-facebookebertlangcom-3133.site.rb-hosting.io
@@ -380,7 +376,6 @@
 0.0.0.0 instagram-baittouts-login.blogspot.com
 0.0.0.0 instagram-change-password.blogspot.com
 0.0.0.0 instagram-chi.vercel.app
-0.0.0.0 instagram-cloud.blogspot.com
 0.0.0.0 instagram-copy.vercel.app
 0.0.0.0 instagram-fe.vercel.app
 0.0.0.0 instagram-five-gamma.vercel.app
@@ -548,7 +543,6 @@
 0.0.0.0 netflix.surf
 0.0.0.0 netflix6.com
 0.0.0.0 netflixa.shop
-0.0.0.0 netflixapp.com.cn
 0.0.0.0 netflixbymanoj.vercel.app
 0.0.0.0 netflixcasa.vercel.app
 0.0.0.0 netflixfeitoaqui.com.br
@@ -571,7 +565,6 @@
 0.0.0.0 onedrive-live-shared-folder-attachment-microsoft365.com
 0.0.0.0 onedrive.business
 0.0.0.0 open-instagram.vercel.app
-0.0.0.0 openai.qpon
 0.0.0.0 openanthropic.com
 0.0.0.0 opensea-six.vercel.app
 0.0.0.0 openseadeals.shop
@@ -599,7 +592,6 @@
 0.0.0.0 paypalcorp.blogspot.com
 0.0.0.0 paypall.shop
 0.0.0.0 paypallpaymentlinks-oss.github.io
-0.0.0.0 paypalmail.us
 0.0.0.0 perfamoria1847.world
 0.0.0.0 perfectgiftchoice.life
 0.0.0.0 ph-whatsapp.com
@@ -625,10 +617,10 @@
 0.0.0.0 rbxprime.vip
 0.0.0.0 recover-paypal-p73809.com
 0.0.0.0 recreate-instagrampage.vercel.app
+0.0.0.0 referencement-google-gratuit.com
 0.0.0.0 remboursement-confirmation-vinted.bolt.host
 0.0.0.0 reserveringenavonturenboerderij.nl
 0.0.0.0 rev.it
-0.0.0.0 rev0lut-pt.com
 0.0.0.0 roblox-account.com
 0.0.0.0 roblox.com.bo
 0.0.0.0 roblox.com.ee
@@ -697,7 +689,6 @@
 0.0.0.0 tara-facebook.blogspot.com
 0.0.0.0 tb-facebook.blogspot.com
 0.0.0.0 teams-google.com
-0.0.0.0 telar.cl
 0.0.0.0 temporary.site
 0.0.0.0 theamazon.vercel.app
 0.0.0.0 therelayservice.com
@@ -750,7 +741,6 @@
 0.0.0.0 whatsapp-dp-images.in
 0.0.0.0 whatsapp-fast.vercel.app
 0.0.0.0 whatsapp-iamsuyash.vercel.app
-0.0.0.0 whatsapp-india.com
 0.0.0.0 whatsapp-verify.blogspot.com
 0.0.0.0 whatsapp.blogspot.com
 0.0.0.0 whatsapp.my.canvasite.cn
@@ -769,7 +759,6 @@
 0.0.0.0 windows-ledger-live.typedream.app
 0.0.0.0 winnersvoyagetours.com
 0.0.0.0 wise-transfer.com
-0.0.0.0 work.gd
 0.0.0.0 wscg45tvro.trezorbackend.com
 0.0.0.0 ww-facebook.blogspot.com
 0.0.0.0 www-uspstracking.com
