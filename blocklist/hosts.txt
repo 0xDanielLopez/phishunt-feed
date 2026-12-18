@@ -1,12 +1,13 @@
 # phishunt.io blocklist - hosts file format
-# Entries: 789
-# Updated: 2026-12-17T22:06:17Z
+# Entries: 805
+# Updated: 2026-12-18T05:25:02Z
 # License: CC0 1.0
 # Source: https://phishunt.io/blocklist/hosts.txt
 # https://phishunt.io
 # Community-reported phishing domains. Use at your own risk.
 
 0.0.0.0 0691323-coinbase.com
+0.0.0.0 07srw0mwfm.trezorbackend.com
 0.0.0.0 1056804.com
 0.0.0.0 162574-ledger.com
 0.0.0.0 19349144-coinbase.com
@@ -18,13 +19,16 @@
 0.0.0.0 6710014.cc
 0.0.0.0 7aujo55uvg.trezorbackend.com
 0.0.0.0 838328-coinbase.com
+0.0.0.0 8zk31smwmh.trezorbackend.com
 0.0.0.0 a.trezorbackend.com
+0.0.0.0 a0auth.com
 0.0.0.0 a2zapk.co
 0.0.0.0 a2zapk.dev
 0.0.0.0 a6c.binance-web.com
 0.0.0.0 acct-goog1e.com
 0.0.0.0 add-tx2-kraken.com
 0.0.0.0 adobegivesthanks.com
+0.0.0.0 adobepdfronline.lat
 0.0.0.0 agentforce.cc
 0.0.0.0 ai.binance-web.com
 0.0.0.0 airbnbb.de
@@ -64,6 +68,7 @@
 0.0.0.0 att-mail-com-110087.square.site
 0.0.0.0 attmail8566575.weebly.com
 0.0.0.0 attmailerupdate-108544.square.site
+0.0.0.0 aukcja-74526142.cfd
 0.0.0.0 auth-scotiabank.com
 0.0.0.0 avaturefed.net
 0.0.0.0 b35159-facebookebertlangcom-3133.site.rb-hosting.io
@@ -74,6 +79,7 @@
 0.0.0.0 berbagi-facebook.blogspot.com
 0.0.0.0 beritanasional.eu.org
 0.0.0.0 beta-instagram.vercel.app
+0.0.0.0 betterhomeorganization.com
 0.0.0.0 bidimensionalstudios.com
 0.0.0.0 bill-account-netflix-dashboard.15-204-230-53.cpanel.site
 0.0.0.0 bill-account-netflix-dashboard.8-219-97-148.cpanel.site
@@ -90,6 +96,7 @@
 0.0.0.0 binanceuz.co
 0.0.0.0 binancewallett.blogspot.com
 0.0.0.0 binancezhongwenguanwangdd.org.cn
+0.0.0.0 bncs.co.mz
 0.0.0.0 bnext.es
 0.0.0.0 boost-coinbase-verify.firebaseapp.com
 0.0.0.0 boost-coinbase-verify.web.app
@@ -164,6 +171,7 @@
 0.0.0.0 docs-ledgrr-eng.square.site
 0.0.0.0 dow-nload-ledger-live--doc.typedream.app
 0.0.0.0 downloads-outlook.com
+0.0.0.0 dpbhe6zypq.trezorbackend.com
 0.0.0.0 dpd-lalnira.click
 0.0.0.0 dpd-norvexa.com
 0.0.0.0 dpd-packages.club
@@ -178,6 +186,7 @@
 0.0.0.0 ebay-app.com
 0.0.0.0 ebay-phone-number.blogspot.com
 0.0.0.0 ebay-seller-center-managedpayments.vercel.app
+0.0.0.0 ec-apple.com
 0.0.0.0 ee.binance-web.com
 0.0.0.0 email-microsoft.com
 0.0.0.0 ene.binance-web.com
@@ -256,6 +265,7 @@
 0.0.0.0 facebookaccountsmanager.blogspot.com
 0.0.0.0 facebookbfacebook.blogspot.com
 0.0.0.0 facebookctf.vercel.app
+0.0.0.0 facebookcustomersupportnumber25.blogspot.com
 0.0.0.0 facebookfakelogin.blogspot.com
 0.0.0.0 facebookhints.blogspot.com
 0.0.0.0 facebookk.blogspot.com
@@ -425,8 +435,8 @@
 0.0.0.0 itauuruguay.netlify.app
 0.0.0.0 j3n08irmd9.trezorbackend.com
 0.0.0.0 jayaram0550.github.io
+0.0.0.0 kcucoin-login.gitbook.io
 0.0.0.0 klarna-suprt.zapto.org
-0.0.0.0 klarnaplayes.shop
 0.0.0.0 kraken--17att.net
 0.0.0.0 kraken-cc.com
 0.0.0.0 kraken-tor.co.com
@@ -588,6 +598,8 @@
 0.0.0.0 paypal-verify.vercel.app
 0.0.0.0 paypalcorp.blogspot.com
 0.0.0.0 paypall.shop
+0.0.0.0 paypallpaymentlinks-oss.github.io
+0.0.0.0 paypalmail.us
 0.0.0.0 perfamoria1847.world
 0.0.0.0 perfectgiftchoice.life
 0.0.0.0 ph-whatsapp.com
@@ -595,7 +607,6 @@
 0.0.0.0 pivotino.com
 0.0.0.0 pl-6435523432.shop
 0.0.0.0 pl-oferta-zakupteraz56125.shop
-0.0.0.0 pl-oferta91063360.icu
 0.0.0.0 pl-ogloszenie697382133.shop
 0.0.0.0 platform-kraken.cc
 0.0.0.0 play-amazon.site
@@ -617,6 +628,7 @@
 0.0.0.0 remboursement-confirmation-vinted.bolt.host
 0.0.0.0 reserveringenavonturenboerderij.nl
 0.0.0.0 rev.it
+0.0.0.0 rev0lut-pt.com
 0.0.0.0 roblox-account.com
 0.0.0.0 roblox.com.bo
 0.0.0.0 roblox.com.ee
@@ -640,10 +652,10 @@
 0.0.0.0 secure-inbox.com
 0.0.0.0 securedsupport-coinbase.com
 0.0.0.0 securelinkvault.com
-0.0.0.0 setrak.com.tr
 0.0.0.0 seur-paquete.zapto.org
 0.0.0.0 seurexpress.wpenginepowered.com
 0.0.0.0 sexy-whatsapp.blogspot.com
+0.0.0.0 sign-in-to-xfinity-7653.weebly.com
 0.0.0.0 signin-myspace.com
 0.0.0.0 sk-facebook.blogspot.com
 0.0.0.0 smallflyingarts.net
@@ -669,6 +681,7 @@
 0.0.0.0 support-konto-netflix.com
 0.0.0.0 support-netflix-konto.com
 0.0.0.0 support-wallet-ledger-live-login-cd-lyart.vercel.app
+0.0.0.0 support-wallet-ledger-live-logincdn.vercel.app
 0.0.0.0 support.trezorbackend.com
 0.0.0.0 support.zoom.us.on1.d165.dpdns.org
 0.0.0.0 support.zoom.us.trojan.d165.dpdns.org
@@ -706,6 +719,7 @@
 0.0.0.0 updata.net.cn
 0.0.0.0 us-trezr-start.pages.dev
 0.0.0.0 us35zoom.us
+0.0.0.0 us54zoom.us
 0.0.0.0 usps-vmts.azurewebsites.net
 0.0.0.0 uspsaunitedworkforce.com
 0.0.0.0 uspssmartparcellocker.tech
@@ -736,6 +750,7 @@
 0.0.0.0 whatsapp-dp-images.in
 0.0.0.0 whatsapp-fast.vercel.app
 0.0.0.0 whatsapp-iamsuyash.vercel.app
+0.0.0.0 whatsapp-india.com
 0.0.0.0 whatsapp-verify.blogspot.com
 0.0.0.0 whatsapp.blogspot.com
 0.0.0.0 whatsapp.my.canvasite.cn
@@ -754,6 +769,7 @@
 0.0.0.0 windows-ledger-live.typedream.app
 0.0.0.0 winnersvoyagetours.com
 0.0.0.0 wise-transfer.com
+0.0.0.0 work.gd
 0.0.0.0 wscg45tvro.trezorbackend.com
 0.0.0.0 ww-facebook.blogspot.com
 0.0.0.0 www-uspstracking.com
