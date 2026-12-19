@@ -1,6 +1,6 @@
 # phishunt.io blocklist - hosts file format
-# Entries: 807
-# Updated: 2026-12-18T21:59:40Z
+# Entries: 822
+# Updated: 2026-12-19T05:14:30Z
 # License: CC0 1.0
 # Source: https://phishunt.io/blocklist/hosts.txt
 # https://phishunt.io
@@ -13,6 +13,7 @@
 0.0.0.0 19349144-coinbase.com
 0.0.0.0 2017-facebook.blogspot.com
 0.0.0.0 267-65.top
+0.0.0.0 346234-google.com
 0.0.0.0 3t3n2qscv2.trezorbackend.com
 0.0.0.0 58w0vv12fp.trezorbackend.com
 0.0.0.0 6710014.cc
@@ -24,9 +25,11 @@
 0.0.0.0 a2zapk.co
 0.0.0.0 a2zapk.dev
 0.0.0.0 a6c.binance-web.com
+0.0.0.0 accounts-recovery.workers.dev
 0.0.0.0 acct-goog1e.com
 0.0.0.0 add-tx2-kraken.com
 0.0.0.0 adobegivesthanks.com
+0.0.0.0 adobeinthepalms.com
 0.0.0.0 agentforce.cc
 0.0.0.0 ai.binance-web.com
 0.0.0.0 akalabar.com.br
@@ -37,6 +40,7 @@
 0.0.0.0 allegro.works
 0.0.0.0 amazon-game-online.life
 0.0.0.0 amazon-harshdeep.vercel.app
+0.0.0.0 amazon-order-827b23.netlify.app
 0.0.0.0 amazon-order-service.us
 0.0.0.0 amazon-publishers.co
 0.0.0.0 amazon-section-opal.vercel.app
@@ -114,7 +118,6 @@
 0.0.0.0 celalnuriakgun.com
 0.0.0.0 centre-google.com
 0.0.0.0 chat-whatsapp-phi.vercel.app
-0.0.0.0 chatgpt-app.pages.dev
 0.0.0.0 chatgpt-breaf.com
 0.0.0.0 chatgpt-vwas-us.com
 0.0.0.0 chatgptown.cn
@@ -146,7 +149,9 @@
 0.0.0.0 com-microsoft-onedrive.ca
 0.0.0.0 com-microsoftonline-ondrive.ca
 0.0.0.0 com-onedrive-folder.com
+0.0.0.0 comcast-one.weebly.com
 0.0.0.0 comcastupdate1b.weebly.com
+0.0.0.0 comcastxfinity6467.weebly.com
 0.0.0.0 connect-trezorr-io-start-us.pages.dev
 0.0.0.0 correosncr.cc
 0.0.0.0 cr.trezorbackend.com
@@ -171,6 +176,8 @@
 0.0.0.0 dpd-norvexa.com
 0.0.0.0 dpd-packages.club
 0.0.0.0 dpd-polnexa.com
+0.0.0.0 dpdteamac.click
+0.0.0.0 dpdteamat.click
 0.0.0.0 dr.binance-web.com
 0.0.0.0 drive-google.org
 0.0.0.0 drive03.com
@@ -181,11 +188,12 @@
 0.0.0.0 ebay-app.com
 0.0.0.0 ebay-phone-number.blogspot.com
 0.0.0.0 ebay-seller-center-managedpayments.vercel.app
+0.0.0.0 ebayoverseaonline.shop
 0.0.0.0 ec-apple.com
 0.0.0.0 ee.binance-web.com
 0.0.0.0 email-microsoft.com
+0.0.0.0 en-trezor-hardware-wallets.pages.dev
 0.0.0.0 ene.binance-web.com
-0.0.0.0 enterprisesupportcenter.com
 0.0.0.0 ep4ynxjw6j.trezorbackend.com
 0.0.0.0 epicgenetics.com
 0.0.0.0 epicgtx.com
@@ -200,6 +208,7 @@
 0.0.0.0 facebook--br.blogspot.com
 0.0.0.0 facebook-2-0-dun.vercel.app
 0.0.0.0 facebook-2025.blogspot.com
+0.0.0.0 facebook-3-em3.pages.dev
 0.0.0.0 facebook-5645464.blogspot.com
 0.0.0.0 facebook-9.blogspot.com
 0.0.0.0 facebook-account-login-page.blogspot.com
@@ -401,6 +410,7 @@
 0.0.0.0 instagramfollowers146.blogspot.com
 0.0.0.0 instagramfollowers7894.blogspot.com
 0.0.0.0 instagramfollowersfake.blogspot.com
+0.0.0.0 instagramfollowersfree786.blogspot.com
 0.0.0.0 instagramlikescheap.blogspot.com
 0.0.0.0 instagramlogin-k.blogspot.com
 0.0.0.0 instagramlogin08.blogspot.com
@@ -431,6 +441,7 @@
 0.0.0.0 itauuruguay.netlify.app
 0.0.0.0 j3n08irmd9.trezorbackend.com
 0.0.0.0 jayaram0550.github.io
+0.0.0.0 joker3412.github.io
 0.0.0.0 kcucoin-login.gitbook.io
 0.0.0.0 klarna-suprt.zapto.org
 0.0.0.0 kraken--17att.net
@@ -447,6 +458,7 @@
 0.0.0.0 kucoinloginii-1.gitbook.io
 0.0.0.0 kucoinloign.gitbook.io
 0.0.0.0 kucoinnxlogis.gitbook.io
+0.0.0.0 kucoino-login.gitbook.io
 0.0.0.0 kucoinprologin.gitbook.io
 0.0.0.0 kucoinrewards.blogspot.com
 0.0.0.0 kucoinspro.com
@@ -604,7 +616,6 @@
 0.0.0.0 pl-6435523432.shop
 0.0.0.0 pl-oferta-zakupteraz56125.shop
 0.0.0.0 pl-ogloszenie697382133.shop
-0.0.0.0 plat-forme.com
 0.0.0.0 platform-kraken.cc
 0.0.0.0 play-amazon.site
 0.0.0.0 playstore-google.click
@@ -630,6 +641,7 @@
 0.0.0.0 roblox.com.bo
 0.0.0.0 roblox.com.ee
 0.0.0.0 roblox.com.et
+0.0.0.0 roblox.com.gr
 0.0.0.0 roblox.com.kg
 0.0.0.0 roblox.com.kz
 0.0.0.0 roblox.com.pt
@@ -704,6 +716,7 @@
 0.0.0.0 trackingnumbers.org
 0.0.0.0 trezo.shop
 0.0.0.0 trezoorr--thego.gitbook.io
+0.0.0.0 trezor-bridge--sso.pages.dev
 0.0.0.0 trezor-eo-startd.pages.dev
 0.0.0.0 trezor-io--guide-us.pages.dev
 0.0.0.0 trezorguide.vercel.app
@@ -736,13 +749,13 @@
 0.0.0.0 viewpackagetracking.com
 0.0.0.0 vinted-0ffer.com
 0.0.0.0 vinted-order453.com
+0.0.0.0 vintedverliflcation.com
 0.0.0.0 vodafone-ar.netlify.app
 0.0.0.0 vodafone-business-berlin.store
 0.0.0.0 vpnuse.eu.org
 0.0.0.0 wap--whatsapp.com
 0.0.0.0 waplusapks.net
 0.0.0.0 wapstatic--whatsapp.com
-0.0.0.0 wasmer.app
 0.0.0.0 web-trezor-io-start-us.vercel.app
 0.0.0.0 webaccess-alert.com
 0.0.0.0 webpage-edge-start-trezo.pages.dev
@@ -768,6 +781,7 @@
 0.0.0.0 whatsappseprint.shop
 0.0.0.0 whatsappwebred.blogspot.com
 0.0.0.0 whatsappwebtop.blogspot.com
+0.0.0.0 whatsappz-5tn.pages.dev
 0.0.0.0 whatsappzen.com
 0.0.0.0 windows-ledger-live.typedream.app
 0.0.0.0 winnersvoyagetours.com
@@ -792,6 +806,7 @@
 0.0.0.0 xfinity-106534.square.site
 0.0.0.0 xfinityecure.weebly.com
 0.0.0.0 xfinityinfoltdorgltd.weebly.com
+0.0.0.0 xfinityjiiiuriur.weebly.com
 0.0.0.0 xfinityloggingin.weebly.com
 0.0.0.0 xfinitymailogs.weebly.com
 0.0.0.0 xfinitysee.weebly.com

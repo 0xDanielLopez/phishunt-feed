@@ -1,6 +1,6 @@
 # phishunt.io blocklist - plain domain list (Pi-hole compatible)
-# Entries: 807
-# Updated: 2026-12-18T21:59:39Z
+# Entries: 822
+# Updated: 2026-12-19T05:03:23Z
 # License: CC0 1.0
 # Source: https://phishunt.io/blocklist/domains.txt
 # https://phishunt.io
@@ -13,6 +13,7 @@
 19349144-coinbase.com
 2017-facebook.blogspot.com
 267-65.top
+346234-google.com
 3t3n2qscv2.trezorbackend.com
 58w0vv12fp.trezorbackend.com
 6710014.cc
@@ -24,9 +25,11 @@ a0auth.com
 a2zapk.co
 a2zapk.dev
 a6c.binance-web.com
+accounts-recovery.workers.dev
 acct-goog1e.com
 add-tx2-kraken.com
 adobegivesthanks.com
+adobeinthepalms.com
 agentforce.cc
 ai.binance-web.com
 akalabar.com.br
@@ -37,6 +40,7 @@ all-music-spotify-vnzx.netlify.app
 allegro.works
 amazon-game-online.life
 amazon-harshdeep.vercel.app
+amazon-order-827b23.netlify.app
 amazon-order-service.us
 amazon-publishers.co
 amazon-section-opal.vercel.app
@@ -114,7 +118,6 @@ cek-profil-facebook-com1fgv234vdxytr6.blogspot.com
 celalnuriakgun.com
 centre-google.com
 chat-whatsapp-phi.vercel.app
-chatgpt-app.pages.dev
 chatgpt-breaf.com
 chatgpt-vwas-us.com
 chatgptown.cn
@@ -146,7 +149,9 @@ colemancarlo418htj2.workers.dev
 com-microsoft-onedrive.ca
 com-microsoftonline-ondrive.ca
 com-onedrive-folder.com
+comcast-one.weebly.com
 comcastupdate1b.weebly.com
+comcastxfinity6467.weebly.com
 connect-trezorr-io-start-us.pages.dev
 correosncr.cc
 cr.trezorbackend.com
@@ -171,6 +176,8 @@ dpd-lalnira.click
 dpd-norvexa.com
 dpd-packages.club
 dpd-polnexa.com
+dpdteamac.click
+dpdteamat.click
 dr.binance-web.com
 drive-google.org
 drive03.com
@@ -181,11 +188,12 @@ e-docssign.net
 ebay-app.com
 ebay-phone-number.blogspot.com
 ebay-seller-center-managedpayments.vercel.app
+ebayoverseaonline.shop
 ec-apple.com
 ee.binance-web.com
 email-microsoft.com
+en-trezor-hardware-wallets.pages.dev
 ene.binance-web.com
-enterprisesupportcenter.com
 ep4ynxjw6j.trezorbackend.com
 epicgenetics.com
 epicgtx.com
@@ -200,6 +208,7 @@ facebok-facebook.blogspot.com
 facebook--br.blogspot.com
 facebook-2-0-dun.vercel.app
 facebook-2025.blogspot.com
+facebook-3-em3.pages.dev
 facebook-5645464.blogspot.com
 facebook-9.blogspot.com
 facebook-account-login-page.blogspot.com
@@ -401,6 +410,7 @@ instagramcoverrbrasilinstagram.blogspot.com
 instagramfollowers146.blogspot.com
 instagramfollowers7894.blogspot.com
 instagramfollowersfake.blogspot.com
+instagramfollowersfree786.blogspot.com
 instagramlikescheap.blogspot.com
 instagramlogin-k.blogspot.com
 instagramlogin08.blogspot.com
@@ -431,6 +441,7 @@ itau-snowy.vercel.app
 itauuruguay.netlify.app
 j3n08irmd9.trezorbackend.com
 jayaram0550.github.io
+joker3412.github.io
 kcucoin-login.gitbook.io
 klarna-suprt.zapto.org
 kraken--17att.net
@@ -447,6 +458,7 @@ kucoinlogin.blogspot.com
 kucoinloginii-1.gitbook.io
 kucoinloign.gitbook.io
 kucoinnxlogis.gitbook.io
+kucoino-login.gitbook.io
 kucoinprologin.gitbook.io
 kucoinrewards.blogspot.com
 kucoinspro.com
@@ -604,7 +616,6 @@ pivotino.com
 pl-6435523432.shop
 pl-oferta-zakupteraz56125.shop
 pl-ogloszenie697382133.shop
-plat-forme.com
 platform-kraken.cc
 play-amazon.site
 playstore-google.click
@@ -630,6 +641,7 @@ roblox-account.com
 roblox.com.bo
 roblox.com.ee
 roblox.com.et
+roblox.com.gr
 roblox.com.kg
 roblox.com.kz
 roblox.com.pt
@@ -704,6 +716,7 @@ therelayservice.com
 trackingnumbers.org
 trezo.shop
 trezoorr--thego.gitbook.io
+trezor-bridge--sso.pages.dev
 trezor-eo-startd.pages.dev
 trezor-io--guide-us.pages.dev
 trezorguide.vercel.app
@@ -736,13 +749,13 @@ viewclass.com
 viewpackagetracking.com
 vinted-0ffer.com
 vinted-order453.com
+vintedverliflcation.com
 vodafone-ar.netlify.app
 vodafone-business-berlin.store
 vpnuse.eu.org
 wap--whatsapp.com
 waplusapks.net
 wapstatic--whatsapp.com
-wasmer.app
 web-trezor-io-start-us.vercel.app
 webaccess-alert.com
 webpage-edge-start-trezo.pages.dev
@@ -768,6 +781,7 @@ whatsappsd.com
 whatsappseprint.shop
 whatsappwebred.blogspot.com
 whatsappwebtop.blogspot.com
+whatsappz-5tn.pages.dev
 whatsappzen.com
 windows-ledger-live.typedream.app
 winnersvoyagetours.com
@@ -792,6 +806,7 @@ xfinity-106064.square.site
 xfinity-106534.square.site
 xfinityecure.weebly.com
 xfinityinfoltdorgltd.weebly.com
+xfinityjiiiuriur.weebly.com
 xfinityloggingin.weebly.com
 xfinitymailogs.weebly.com
 xfinitysee.weebly.com

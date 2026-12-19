@@ -1,0 +1,39 @@
+{
+ "date": "2026-12-19",
+ "updated": "2026-12-19T05:14:30Z",
+ "source": "https://phishunt.io/feed.txt",
+ "license": "CC0-1.0",
+ "counts": {
+  "added": 19,
+  "removed": 6
+ },
+ "added": [
+  "http://amazon-order-827b23.netlify.app",
+  "http://booking.vintedverliflcation.com/1589732420",
+  "http://comcast-one.weebly.com",
+  "http://comcastxfinity6467.weebly.com",
+  "http://trezor-bridge--sso.pages.dev/appeals/submit-appeal-form/return",
+  "http://xfinityjiiiuriur.weebly.com",
+  "https://346234-google.com",
+  "https://adobeinthepalms.com",
+  "https://dpdteamac.click",
+  "https://dpdteamat.click",
+  "https://ebayoverseaonline.shop",
+  "https://en-trezor-hardware-wallets.pages.dev/&quot;/&gt;Trezor",
+  "https://facebook-3-em3.pages.dev",
+  "https://icloud-hook.accounts-recovery.workers.dev/icloud/signin?sid=56f56c74-6c22-4499-affd-1ebb84f3937e",
+  "https://instagramfollowersfree786.blogspot.com",
+  "https://joker3412.github.io/Sasta-Spotify",
+  "https://kucoino-login.gitbook.io",
+  "https://roblox.com.gr/users/731759431437/profile",
+  "https://whatsappz-5tn.pages.dev"
+ ],
+ "removed": [
+  "https://account.outlook.lab.cybersecure.vip",
+  "https://chatgpt-app.pages.dev",
+  "https://kraken.plat-forme.com/app/connexion",
+  "https://login.outlook.lab.cybersecure.vip",
+  "https://microsoft.enterprisesupportcenter.com/?k=pQTn2VZ",
+  "https://php-intesasanpaolo-assistenza.wasmer.app"
+ ]
+}
