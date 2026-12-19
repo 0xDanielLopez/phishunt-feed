@@ -1,6 +1,6 @@
 ! phishunt.io blocklist - uBlock Origin / AdGuard filter list
-! Entries: 822
-! Updated: 2026-12-19T05:14:30Z
+! Entries: 816
+! Updated: 2026-12-19T12:10:18Z
 ! License: CC0 1.0
 ! Source: https://phishunt.io/blocklist/adblock.txt
 ! https://phishunt.io
@@ -21,7 +21,6 @@
 ||838328-coinbase.com^
 ||8zk31smwmh.trezorbackend.com^
 ||a.trezorbackend.com^
-||a0auth.com^
 ||a2zapk.co^
 ||a2zapk.dev^
 ||a6c.binance-web.com^
@@ -44,6 +43,7 @@
 ||amazon-order-service.us^
 ||amazon-publishers.co^
 ||amazon-section-opal.vercel.app^
+||amazon-slot.live^
 ||amazon-slots.buzz^
 ||amazon-slots.digital^
 ||americanexpresstransportation.com^
@@ -67,6 +67,7 @@
 ||att-mail-com-110087.square.site^
 ||attmail8566575.weebly.com^
 ||attmailerupdate-108544.square.site^
+||australterrenos.cl^
 ||authaccess-control.com^
 ||avaturefed.net^
 ||b35159-facebookebertlangcom-3133.site.rb-hosting.io^
@@ -159,7 +160,6 @@
 ||ct.ws^
 ||customercareassist.com^
 ||cybersecure.vip^
-||daily-reward.com^
 ||daservglobal.com^
 ||de-paypal-sec.com^
 ||de.binance-web.com^
@@ -170,14 +170,11 @@
 ||docs-google.com^
 ||docs-ledgrr-eng.square.site^
 ||dow-nload-ledger-live--doc.typedream.app^
-||downloads-outlook.com^
 ||dpbhe6zypq.trezorbackend.com^
 ||dpd-lalnira.click^
 ||dpd-norvexa.com^
 ||dpd-packages.club^
 ||dpd-polnexa.com^
-||dpdteamac.click^
-||dpdteamat.click^
 ||dr.binance-web.com^
 ||drive-google.org^
 ||drive03.com^
@@ -185,7 +182,6 @@
 ||dwp.binance-web.com^
 ||dy.binance-web.com^
 ||e-docssign.net^
-||ebay-app.com^
 ||ebay-phone-number.blogspot.com^
 ||ebay-seller-center-managedpayments.vercel.app^
 ||ebayoverseaonline.shop^
@@ -208,7 +204,6 @@
 ||facebook--br.blogspot.com^
 ||facebook-2-0-dun.vercel.app^
 ||facebook-2025.blogspot.com^
-||facebook-3-em3.pages.dev^
 ||facebook-5645464.blogspot.com^
 ||facebook-9.blogspot.com^
 ||facebook-account-login-page.blogspot.com^
@@ -372,7 +367,6 @@
 ||icloud-a-in.com^
 ||icloud-finm.com^
 ||icloud-fotos.app^
-||icloud-io.com^
 ||icloud.you^
 ||icloud0411.com^
 ||icloudhelp.com^
@@ -410,7 +404,6 @@
 ||instagramfollowers146.blogspot.com^
 ||instagramfollowers7894.blogspot.com^
 ||instagramfollowersfake.blogspot.com^
-||instagramfollowersfree786.blogspot.com^
 ||instagramlikescheap.blogspot.com^
 ||instagramlogin-k.blogspot.com^
 ||instagramlogin08.blogspot.com^
@@ -533,6 +526,7 @@
 ||microsoft365updates.com^
 ||microsoftjk.eu.org^
 ||microsoftonline-sharepoint.online^
+||microsoftonlinesecurity.com^
 ||microsoftsafety.com^
 ||microsoftsignin.azurewebsites.net^
 ||microsoftwordob.blogspot.com^
@@ -542,7 +536,6 @@
 ||my-coinbase.vercel.app^
 ||my-kraken.com^
 ||mydhlapp.com^
-||mylogin-microsoftonline.com^
 ||name-chatgpt.com^
 ||neda-facebook.blogspot.com^
 ||netflix-app-u4o2.vercel.app^
@@ -596,6 +589,7 @@
 ||outlookmail.social^
 ||outlookmails.de^
 ||owa.trezorbackend.com^
+||padmaelectricals.com^
 ||page-instagram.vercel.app^
 ||page-kucoin-en-us.typedream.app^
 ||pagina-inicial-instagram-anesoledar.vercel.app^
@@ -637,7 +631,6 @@
 ||remboursement-confirmation-vinted.bolt.host^
 ||reserveringenavonturenboerderij.nl^
 ||rev.it^
-||roblox-account.com^
 ||roblox.com.bo^
 ||roblox.com.ee^
 ||roblox.com.et^
@@ -731,6 +724,7 @@
 ||twitterkk.com^
 ||undian-whatsapp58.blogspot.com^
 ||updata.net.cn^
+||uq0ynn2nta.trezorbackend.com^
 ||us-trezr-start.pages.dev^
 ||us35zoom.us^
 ||us54zoom.us^
@@ -781,7 +775,6 @@
 ||whatsappseprint.shop^
 ||whatsappwebred.blogspot.com^
 ||whatsappwebtop.blogspot.com^
-||whatsappz-5tn.pages.dev^
 ||whatsappzen.com^
 ||windows-ledger-live.typedream.app^
 ||winnersvoyagetours.com^
@@ -824,6 +817,7 @@
 ||zco.mx^
 ||zda.com^
 ||zeta-facebook.blogspot.com^
+||zf.trezorbackend.com^
 ||zh-google-chrome.com^
 ||zoorm-lives.info^
 ||zsoon.eu^
