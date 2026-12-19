@@ -1,6 +1,6 @@
 # phishunt.io blocklist - plain domain list (Pi-hole compatible)
-# Entries: 828
-# Updated: 2026-12-19T17:00:48Z
+# Entries: 822
+# Updated: 2026-12-19T21:17:31Z
 # License: CC0 1.0
 # Source: https://phishunt.io/blocklist/domains.txt
 # https://phishunt.io
@@ -17,15 +17,16 @@
 346234-google.com
 3t3n2qscv2.trezorbackend.com
 58w0vv12fp.trezorbackend.com
+5bt8dieq8c.trezorbackend.com
 6710014.cc
 7aujo55uvg.trezorbackend.com
 838328-coinbase.com
 8zk31smwmh.trezorbackend.com
+9tnhubshie.trezorbackend.com
 a.trezorbackend.com
 a2zapk.co
 a2zapk.dev
 a6c.binance-web.com
-accounts-recovery.workers.dev
 acct-goog1e.com
 add-tx2-kraken.com
 adobegivesthanks.com
@@ -194,6 +195,7 @@ ep4ynxjw6j.trezorbackend.com
 epicgenetics.com
 epicgtx.com
 eu-facebook.blogspot.com
+event-googlecloud.com
 eventshouse.app
 exodus-web3-saport.square.site
 ext-openai.com
@@ -285,7 +287,6 @@ facebookloginapp.blogspot.com
 facebooklogincc.blogspot.com
 facebookloginf.blogspot.com
 facebookloginid.blogspot.com
-facebooklogininn.blogspot.com
 facebookloginpage2.blogspot.com
 facebookloginpage2025.blogspot.com
 facebookloginreview.blogspot.com
@@ -449,7 +450,6 @@ kraken-v2tor.info
 kuc0inlgin2.gitbook.io
 kuc0inlgin5.gitbook.io
 kucoin-referral-code-pt.vercel.app
-kucoin.org.in
 kucoinapp.pages.dev
 kucoindeep.com
 kucoinlogin.blogspot.com
@@ -468,7 +468,6 @@ ledger-live-login-web.square.site
 ledgerlivehelpdesk.com
 ledzer-live.square.site
 leia-santander.vercel.app
-linkedin-automation.pages.dev
 livepackagetracking.com
 lobster-cloud.com
 log-in-facebook.blogspot.com
@@ -594,7 +593,6 @@ outlook1.cc
 outlookmail.social
 outlookmails.de
 owa.trezorbackend.com
-oz-karadeniz.com.tr
 padmaelectricals.com
 page-instagram.vercel.app
 page-kucoin-en-us.typedream.app
@@ -614,8 +612,6 @@ ph-whatsapp.com
 photos-instagram.vercel.app
 pivotino.com
 pl-6435523432.shop
-pl-oferta-zakupteraz56125.shop
-pl-ogloszenie697382133.shop
 platform-kraken.cc
 play-amazon.site
 playstore-google.click
@@ -639,7 +635,6 @@ rev.it
 roblox.com.bo
 roblox.com.ee
 roblox.com.et
-roblox.com.gr
 roblox.com.kg
 roblox.com.kz
 roblox.com.pt
@@ -662,6 +657,7 @@ secure-inbox.com
 secure-paypal.netlify.app
 securedsupport-coinbase.com
 securelinkvault.com
+service-microsoft.info
 seur-paquete.zapto.org
 seurexpress.wpenginepowered.com
 sexy-whatsapp.blogspot.com
@@ -674,6 +670,7 @@ spotify-ggx2.onrender.com
 spotify-login-teal.vercel.app
 spotifybd.netlify.app
 spotifycareerswebsite.com
+spotifypremium.sh
 spotifypremiumapk.pk
 spotifypremiummodapk.com.co
 spotifypremiumz.net
@@ -706,7 +703,6 @@ supporte-icloud.com
 swatantradisha.com
 swift-hsbc.com
 systeme.io
-t229849-coinbase.com
 t4-kraken.com
 tamil.bid
 tara-facebook.blogspot.com
@@ -737,7 +733,6 @@ updata.net.cn
 uq0ynn2nta.trezorbackend.com
 us-trezr-start.pages.dev
 us35zoom.us
-us54zoom.us
 usps-vmts.azurewebsites.net
 uspsaunitedworkforce.com
 uspssmartparcellocker.tech
@@ -753,7 +748,6 @@ viewclass.com
 viewpackagetracking.com
 vinted-0ffer.com
 vinted-order453.com
-vintedverliflcation.com
 vodafone-ar.netlify.app
 vodafone-business-berlin.store
 vpnuse.eu.org
@@ -780,7 +774,6 @@ whatsappapk.org
 whatsappbusinesscloud.com
 whatsappcampaign.online
 whatsappfreewhatsapp.blogspot.com
-whatsappjeni.online
 whatsappo-ten.vercel.app
 whatsappsd.com
 whatsappseprint.shop
@@ -820,6 +813,7 @@ xfinityteamlogin.weebly.com
 xfinitywebslogin.weebly.com
 xr-amazon.com
 xt.trezorbackend.com
+y6p9av9e29.trezorbackend.com
 yahoo888.xyz
 yahool.com.cn
 ylpt5-6u4-dpdb-dl6vz-10122026-aa.pages.dev
