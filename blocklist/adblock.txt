@@ -1,6 +1,6 @@
 ! phishunt.io blocklist - uBlock Origin / AdGuard filter list
-! Entries: 816
-! Updated: 2026-12-19T12:10:18Z
+! Entries: 828
+! Updated: 2026-12-19T17:06:36Z
 ! License: CC0 1.0
 ! Source: https://phishunt.io/blocklist/adblock.txt
 ! https://phishunt.io
@@ -11,6 +11,7 @@
 ||1056804.com^
 ||162574-ledger.com^
 ||19349144-coinbase.com^
+||1lets3.com^
 ||2017-facebook.blogspot.com^
 ||267-65.top^
 ||346234-google.com^
@@ -60,7 +61,6 @@
 ||aramazon.yachts^
 ||arbisoft.pk^
 ||argocts.com^
-||ashy-moss-0bc074f03.5.azurestaticapps.net^
 ||asso-entrautres.fr^
 ||at.binance-web.com^
 ||att-mail-108282.square.site^
@@ -216,6 +216,7 @@
 ||facebook-community.blogspot.com^
 ||facebook-developers.blogspot.com^
 ||facebook-do.blogspot.com^
+||facebook-eight-orcin.vercel.app^
 ||facebook-esp.blogspot.com^
 ||facebook-eu.blogspot.com^
 ||facebook-facebook45sr.blogspot.com^
@@ -231,6 +232,7 @@
 ||facebook-in.blogspot.com^
 ||facebook-links.blogspot.com^
 ||facebook-login-be.blogspot.com^
+||facebook-login-center.vercel.app^
 ||facebook-login-it.blogspot.com^
 ||facebook-login-page-kappa.vercel.app^
 ||facebook-login-page.blogspot.com^
@@ -283,6 +285,7 @@
 ||facebooklogincc.blogspot.com^
 ||facebookloginf.blogspot.com^
 ||facebookloginid.blogspot.com^
+||facebooklogininn.blogspot.com^
 ||facebookloginpage2.blogspot.com^
 ||facebookloginpage2025.blogspot.com^
 ||facebookloginreview.blogspot.com^
@@ -300,6 +303,7 @@
 ||fedexsv.com^
 ||fg8el2lr3d.trezorbackend.com^
 ||fifa-careerpath.com^
+||fmclassicos.com^
 ||fnamazon.com^
 ||forsakens-crew-teman-facebook.blogspot.com^
 ||fotos-icloud.info^
@@ -393,6 +397,7 @@
 ||instagram-register.blogspot.com^
 ||instagram-services.com^
 ||instagram-seven-xi.vercel.app^
+||instagram-teal.vercel.app^
 ||instagram-three-xi.vercel.app^
 ||instagram-tip.blogspot.com^
 ||instagram-zeta.vercel.app^
@@ -404,6 +409,7 @@
 ||instagramfollowers146.blogspot.com^
 ||instagramfollowers7894.blogspot.com^
 ||instagramfollowersfake.blogspot.com^
+||instagramhelps.vercel.app^
 ||instagramlikescheap.blogspot.com^
 ||instagramlogin-k.blogspot.com^
 ||instagramlogin08.blogspot.com^
@@ -434,7 +440,6 @@
 ||itauuruguay.netlify.app^
 ||j3n08irmd9.trezorbackend.com^
 ||jayaram0550.github.io^
-||joker3412.github.io^
 ||kcucoin-login.gitbook.io^
 ||klarna-suprt.zapto.org^
 ||kraken--17att.net^
@@ -463,6 +468,7 @@
 ||ledgerlivehelpdesk.com^
 ||ledzer-live.square.site^
 ||leia-santander.vercel.app^
+||linkedin-automation.pages.dev^
 ||livepackagetracking.com^
 ||lobster-cloud.com^
 ||log-in-facebook.blogspot.com^
@@ -489,7 +495,6 @@
 ||manage-cashapp-accountinformation.165-154-255-254.cpanel.site^
 ||map-findmy-signin.live^
 ||mb-facebook.blogspot.com^
-||mdkamran623.github.io^
 ||meet-googlee46347975696.pages.dev^
 ||meet-googlee7563454656.pages.dev^
 ||meet-googlee7823629056.pages.dev^
@@ -589,6 +594,7 @@
 ||outlookmail.social^
 ||outlookmails.de^
 ||owa.trezorbackend.com^
+||oz-karadeniz.com.tr^
 ||padmaelectricals.com^
 ||page-instagram.vercel.app^
 ||page-kucoin-en-us.typedream.app^
@@ -627,7 +633,6 @@
 ||rbxprime.vip^
 ||recover-paypal-p73809.com^
 ||recreate-instagrampage.vercel.app^
-||referencement-google-gratuit.com^
 ||remboursement-confirmation-vinted.bolt.host^
 ||reserveringenavonturenboerderij.nl^
 ||rev.it^
@@ -654,6 +659,7 @@
 ||schubert-kamphausen.de^
 ||search.er.in^
 ||secure-inbox.com^
+||secure-paypal.netlify.app^
 ||securedsupport-coinbase.com^
 ||securelinkvault.com^
 ||seur-paquete.zapto.org^
@@ -666,6 +672,7 @@
 ||spotify-client-beta.vercel.app^
 ||spotify-ggx2.onrender.com^
 ||spotify-login-teal.vercel.app^
+||spotifybd.netlify.app^
 ||spotifycareerswebsite.com^
 ||spotifypremiumapk.pk^
 ||spotifypremiummodapk.com.co^
@@ -673,6 +680,7 @@
 ||spotifyprimiumapk.com^
 ||sslip.io^
 ||sso-auth-login.net^
+||start-faq-trezr.pages.dev^
 ||steamcommunity.ing^
 ||steampoweredq.com^
 ||steuerquimica.cl^
@@ -686,6 +694,7 @@
 ||support-coinbase-help.vercel.app^
 ||support-konto-netflix.com^
 ||support-netflix-konto.com^
+||support-wallet-ledger-live-login-cd-five.vercel.app^
 ||support-wallet-ledger-live-login-cd-lyart.vercel.app^
 ||support-wallet-ledger-live-logincdn.vercel.app^
 ||support.trezorbackend.com^
@@ -709,6 +718,7 @@
 ||trackingnumbers.org^
 ||trezo.shop^
 ||trezoorr--thego.gitbook.io^
+||trezor---hardwar-wallet.pages.dev^
 ||trezor-bridge--sso.pages.dev^
 ||trezor-eo-startd.pages.dev^
 ||trezor-io--guide-us.pages.dev^
@@ -750,6 +760,7 @@
 ||wap--whatsapp.com^
 ||waplusapks.net^
 ||wapstatic--whatsapp.com^
+||web-ledger-live-desktop-cdn.typedream.app^
 ||web-trezor-io-start-us.vercel.app^
 ||webaccess-alert.com^
 ||webpage-edge-start-trezo.pages.dev^
@@ -816,6 +827,7 @@
 ||z-instagram.blogspot.com^
 ||zco.mx^
 ||zda.com^
+||zellepaycare.github.io^
 ||zeta-facebook.blogspot.com^
 ||zf.trezorbackend.com^
 ||zh-google-chrome.com^

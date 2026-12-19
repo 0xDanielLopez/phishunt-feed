@@ -1,5 +1,747 @@
 [
   {
+    "url": "https://linkedin-automation.pages.dev",
+    "domain": "linkedin-automation.pages.dev",
+    "company": "linkedin",
+    "date": "2026-12-19T14:52:47.112807+00:00",
+    "first_seen": "2026-12-19T14:37:22.125294+00:00",
+    "uuid": "13d5d8a1-5aa6-4158-92c5-3d5637887d92",
+    "ip": "172.66.44.73",
+    "country": "United States",
+    "asn": "13335",
+    "org": "Cloudflare, Inc.",
+    "cert": "Google Trust Services",
+    "malicious_google": false,
+    "malicious_openphish": false,
+    "malicious_phishtank": false,
+    "malicious_tweetfeed": false,
+    "malicious_urlscan": true,
+    "top_signals": [],
+    "score": 0,
+    "verdict": "noise",
+    "url_only": false
+  },
+  {
+    "url": "https://web-ledger-live-desktop-cdn.typedream.app",
+    "domain": "web-ledger-live-desktop-cdn.typedream.app",
+    "company": "ledger",
+    "date": "2026-12-19T13:08:56.881484+00:00",
+    "first_seen": "2026-12-19T13:08:56.881484+00:00",
+    "uuid": "c11fa24f-9483-42f2-a86f-f0840914a467",
+    "ip": "188.114.97.3",
+    "country": "United States",
+    "asn": "13335",
+    "org": "Cloudflare, Inc.",
+    "cert": "WE1",
+    "malicious_google": false,
+    "malicious_openphish": true,
+    "malicious_phishtank": false,
+    "malicious_tweetfeed": false,
+    "malicious_urlscan": false,
+    "top_signals": [
+      {
+        "signal": "kw_score_norm",
+        "label": "Keyword match",
+        "points": 5.3
+      },
+      {
+        "signal": "cluster_size",
+        "label": "Site cluster",
+        "points": 5.1
+      },
+      {
+        "signal": "brand_in_title",
+        "label": "Brand in title",
+        "points": 4.5
+      },
+      {
+        "signal": "ip_cluster",
+        "label": "Shared IP cluster",
+        "points": 3.4
+      },
+      {
+        "signal": "openphish_score",
+        "label": "OpenPhish",
+        "points": 3.0
+      }
+    ],
+    "score": 31,
+    "verdict": "medium",
+    "url_only": false
+  },
+  {
+    "url": "http://oz-karadeniz.com.tr/create/adobenstaller.html",
+    "domain": "oz-karadeniz.com.tr",
+    "company": "adobe",
+    "date": "2026-12-19T13:08:38.323757+00:00",
+    "first_seen": "2026-12-19T13:08:38.323757+00:00",
+    "uuid": "cdaef84e-b8c8-46a4-b890-27950f3e9692",
+    "ip": "94.102.0.248",
+    "country": "Turkey",
+    "asn": "51559",
+    "org": "Netinternet Bilisim Teknolojileri AS",
+    "cert": "YR1",
+    "malicious_google": false,
+    "malicious_openphish": true,
+    "malicious_phishtank": false,
+    "malicious_tweetfeed": false,
+    "malicious_urlscan": false,
+    "top_signals": [
+      {
+        "signal": "kw_score_norm",
+        "label": "Keyword match",
+        "points": 5.3
+      },
+      {
+        "signal": "openphish_score",
+        "label": "OpenPhish",
+        "points": 3.0
+      },
+      {
+        "signal": "country_mismatch",
+        "label": "Country mismatch",
+        "points": 2.2
+      },
+      {
+        "signal": "csp_missing",
+        "label": "No CSP header",
+        "points": 1.1
+      },
+      {
+        "signal": "hsts_missing",
+        "label": "No HSTS header",
+        "points": 1.1
+      }
+    ],
+    "score": 16,
+    "verdict": "noise",
+    "url_only": false
+  },
+  {
+    "url": "https://onedrive-microsoft.1lets3.com/?rid=SVSWeZn",
+    "domain": "onedrive-microsoft.1lets3.com",
+    "company": "microsoft",
+    "date": "2026-12-19T13:08:19.521548+00:00",
+    "first_seen": "2026-12-19T13:08:19.521548+00:00",
+    "uuid": "564d77f5-dab0-40d2-88a5-71ce0df24eb7",
+    "ip": "87.200.227.188",
+    "country": "United Arab Emirates",
+    "asn": "15802",
+    "org": "Emirates Integrated Telecommunications Company PJSC",
+    "cert": "-",
+    "malicious_google": true,
+    "malicious_openphish": true,
+    "malicious_phishtank": false,
+    "malicious_tweetfeed": false,
+    "malicious_urlscan": false,
+    "top_signals": [
+      {
+        "signal": "gsb_weighted",
+        "label": "Google Safe Browsing",
+        "points": 6.1
+      },
+      {
+        "signal": "kw_score_norm",
+        "label": "Keyword match",
+        "points": 5.3
+      },
+      {
+        "signal": "brand_in_title",
+        "label": "Brand in title",
+        "points": 4.5
+      },
+      {
+        "signal": "openphish_score",
+        "label": "OpenPhish",
+        "points": 3.0
+      },
+      {
+        "signal": "brand_in_subdomain",
+        "label": "Brand in subdomain",
+        "points": 2.6
+      }
+    ],
+    "score": 28,
+    "verdict": "low",
+    "url_only": false
+  },
+  {
+    "url": "http://zellepaycare.github.io",
+    "domain": "zellepaycare.github.io",
+    "company": "zelle",
+    "date": "2026-12-19T13:07:57.300437+00:00",
+    "first_seen": "2026-12-19T13:07:57.300437+00:00",
+    "uuid": "15daf861-7032-41bf-b461-a2e37bf7c20c",
+    "ip": "185.199.111.153",
+    "country": "United States",
+    "asn": "54113",
+    "org": "Fastly, Inc.",
+    "cert": "YR2",
+    "malicious_google": false,
+    "malicious_openphish": true,
+    "malicious_phishtank": false,
+    "malicious_tweetfeed": false,
+    "malicious_urlscan": false,
+    "top_signals": [
+      {
+        "signal": "kw_score_norm",
+        "label": "Keyword match",
+        "points": 5.3
+      },
+      {
+        "signal": "cluster_size",
+        "label": "Site cluster",
+        "points": 5.1
+      },
+      {
+        "signal": "brand_in_apex_label",
+        "label": "Brand in domain label",
+        "points": 3.7
+      },
+      {
+        "signal": "cert_cluster",
+        "label": "Cert reuse",
+        "points": 3.4
+      },
+      {
+        "signal": "openphish_score",
+        "label": "OpenPhish",
+        "points": 3.0
+      }
+    ],
+    "score": 26,
+    "verdict": "low",
+    "url_only": false
+  },
+  {
+    "url": "http://fmclassicos.com/doc/Adobe_Installer.html",
+    "domain": "fmclassicos.com",
+    "company": "adobe",
+    "date": "2026-12-19T13:07:46.249380+00:00",
+    "first_seen": "2026-12-19T13:07:46.249380+00:00",
+    "uuid": "ac0749cc-42dd-4778-b94a-9ef74ac5c7d3",
+    "ip": "62.193.192.238",
+    "country": "Belgium",
+    "asn": "34762",
+    "org": "Combell NV",
+    "cert": "YR1",
+    "malicious_google": false,
+    "malicious_openphish": true,
+    "malicious_phishtank": false,
+    "malicious_tweetfeed": false,
+    "malicious_urlscan": false,
+    "top_signals": [
+      {
+        "signal": "kw_score_norm",
+        "label": "Keyword match",
+        "points": 5.3
+      },
+      {
+        "signal": "openphish_score",
+        "label": "OpenPhish",
+        "points": 3.0
+      },
+      {
+        "signal": "country_mismatch",
+        "label": "Country mismatch",
+        "points": 2.2
+      },
+      {
+        "signal": "csp_missing",
+        "label": "No CSP header",
+        "points": 1.1
+      },
+      {
+        "signal": "hsts_missing",
+        "label": "No HSTS header",
+        "points": 1.1
+      }
+    ],
+    "score": 17,
+    "verdict": "noise",
+    "url_only": false
+  },
+  {
+    "url": "https://secure-paypal.netlify.app",
+    "domain": "secure-paypal.netlify.app",
+    "company": "paypal",
+    "date": "2026-12-19T13:07:30.191908+00:00",
+    "first_seen": "2026-12-19T13:07:30.191908+00:00",
+    "uuid": "1f27fae1-8f86-4156-a653-304bb33874ae",
+    "ip": "63.176.8.218",
+    "country": "Germany",
+    "asn": "16509",
+    "org": "Amazon.com, Inc.",
+    "cert": "DigiCert Global G2 TLS RSA SHA256 2020 CA1",
+    "malicious_google": true,
+    "malicious_openphish": true,
+    "malicious_phishtank": false,
+    "malicious_tweetfeed": false,
+    "malicious_urlscan": false,
+    "top_signals": [
+      {
+        "signal": "gsb_weighted",
+        "label": "Google Safe Browsing",
+        "points": 6.1
+      },
+      {
+        "signal": "kw_score_norm",
+        "label": "Keyword match",
+        "points": 5.3
+      },
+      {
+        "signal": "cluster_size",
+        "label": "Site cluster",
+        "points": 5.1
+      },
+      {
+        "signal": "cert_cluster",
+        "label": "Cert reuse",
+        "points": 3.4
+      },
+      {
+        "signal": "ip_cluster",
+        "label": "Shared IP cluster",
+        "points": 3.4
+      }
+    ],
+    "score": 33,
+    "verdict": "medium",
+    "url_only": false
+  },
+  {
+    "url": "https://trezor---hardwar-wallet.pages.dev/favicon.ico/",
+    "domain": "trezor---hardwar-wallet.pages.dev",
+    "company": "trezor",
+    "date": "2026-12-19T13:07:19.514654+00:00",
+    "first_seen": "2026-12-19T13:07:19.514654+00:00",
+    "uuid": "50664e39-8198-483e-a365-397801077191",
+    "ip": "188.114.97.3",
+    "country": "United States",
+    "asn": "13335",
+    "org": "Cloudflare, Inc.",
+    "cert": "WE1",
+    "malicious_google": false,
+    "malicious_openphish": true,
+    "malicious_phishtank": false,
+    "malicious_tweetfeed": false,
+    "malicious_urlscan": true,
+    "top_signals": [
+      {
+        "signal": "kw_score_norm",
+        "label": "Keyword match",
+        "points": 5.3
+      },
+      {
+        "signal": "cluster_size",
+        "label": "Site cluster",
+        "points": 5.1
+      },
+      {
+        "signal": "urlscan_score",
+        "label": "urlscan.io",
+        "points": 5.1
+      },
+      {
+        "signal": "brand_in_title",
+        "label": "Brand in title",
+        "points": 4.5
+      },
+      {
+        "signal": "brand_in_apex_label",
+        "label": "Brand in domain label",
+        "points": 3.7
+      }
+    ],
+    "score": 38,
+    "verdict": "medium",
+    "url_only": false
+  },
+  {
+    "url": "http://spotifybd.netlify.app",
+    "domain": "spotifybd.netlify.app",
+    "company": "spotify",
+    "date": "2026-12-19T13:06:24.805226+00:00",
+    "first_seen": "2026-12-19T13:06:24.805226+00:00",
+    "uuid": "e580cb2b-aa4b-4b19-97f8-95a5f9bbb89f",
+    "ip": "35.157.26.135",
+    "country": "Germany",
+    "asn": "16509",
+    "org": "Amazon.com, Inc.",
+    "cert": "DigiCert Global G2 TLS RSA SHA256 2020 CA1",
+    "malicious_google": false,
+    "malicious_openphish": true,
+    "malicious_phishtank": false,
+    "malicious_tweetfeed": false,
+    "malicious_urlscan": false,
+    "top_signals": [
+      {
+        "signal": "kw_score_norm",
+        "label": "Keyword match",
+        "points": 5.3
+      },
+      {
+        "signal": "cluster_size",
+        "label": "Site cluster",
+        "points": 5.1
+      },
+      {
+        "signal": "brand_in_title",
+        "label": "Brand in title",
+        "points": 4.5
+      },
+      {
+        "signal": "brand_in_apex_label",
+        "label": "Brand in domain label",
+        "points": 3.7
+      },
+      {
+        "signal": "cert_cluster",
+        "label": "Cert reuse",
+        "points": 3.4
+      }
+    ],
+    "score": 34,
+    "verdict": "medium",
+    "url_only": false
+  },
+  {
+    "url": "https://facebook-eight-orcin.vercel.app",
+    "domain": "facebook-eight-orcin.vercel.app",
+    "company": "facebook",
+    "date": "2026-12-19T13:05:54.173018+00:00",
+    "first_seen": "2026-12-19T13:05:54.173018+00:00",
+    "uuid": "ede3dd73-d2b7-45fb-8794-22bb8a3d4a8f",
+    "ip": "64.29.17.195",
+    "country": "United States",
+    "asn": "16509",
+    "org": "Amazon.com, Inc.",
+    "cert": "WR1",
+    "malicious_google": true,
+    "malicious_openphish": true,
+    "malicious_phishtank": false,
+    "malicious_tweetfeed": false,
+    "malicious_urlscan": false,
+    "top_signals": [
+      {
+        "signal": "gsb_weighted",
+        "label": "Google Safe Browsing",
+        "points": 6.1
+      },
+      {
+        "signal": "kw_score_norm",
+        "label": "Keyword match",
+        "points": 5.3
+      },
+      {
+        "signal": "cluster_size",
+        "label": "Site cluster",
+        "points": 5.1
+      },
+      {
+        "signal": "brand_in_title",
+        "label": "Brand in title",
+        "points": 4.5
+      },
+      {
+        "signal": "has_password_input",
+        "label": "Password field",
+        "points": 3.9
+      }
+    ],
+    "score": 42,
+    "verdict": "high",
+    "url_only": false
+  },
+  {
+    "url": "https://instagramhelps.vercel.app",
+    "domain": "instagramhelps.vercel.app",
+    "company": "instagram",
+    "date": "2026-12-19T13:05:28.371597+00:00",
+    "first_seen": "2026-12-19T13:05:28.371597+00:00",
+    "uuid": "a494e3a8-4372-45d7-98d9-64548d7b3374",
+    "ip": "64.29.17.131",
+    "country": "United States",
+    "asn": "16509",
+    "org": "Amazon.com, Inc.",
+    "cert": "WR1",
+    "malicious_google": false,
+    "malicious_openphish": true,
+    "malicious_phishtank": false,
+    "malicious_tweetfeed": false,
+    "malicious_urlscan": false,
+    "top_signals": [
+      {
+        "signal": "kw_score_norm",
+        "label": "Keyword match",
+        "points": 5.3
+      },
+      {
+        "signal": "cluster_size",
+        "label": "Site cluster",
+        "points": 5.1
+      },
+      {
+        "signal": "brand_in_title",
+        "label": "Brand in title",
+        "points": 4.5
+      },
+      {
+        "signal": "has_password_input",
+        "label": "Password field",
+        "points": 3.9
+      },
+      {
+        "signal": "brand_in_apex_label",
+        "label": "Brand in domain label",
+        "points": 3.7
+      }
+    ],
+    "score": 36,
+    "verdict": "medium",
+    "url_only": false
+  },
+  {
+    "url": "https://instagram-teal.vercel.app",
+    "domain": "instagram-teal.vercel.app",
+    "company": "instagram",
+    "date": "2026-12-19T13:05:08.269009+00:00",
+    "first_seen": "2026-12-19T13:05:08.269009+00:00",
+    "uuid": "72af7a65-08cf-44f5-a38d-7a82ddd0a05c",
+    "ip": "216.198.79.3",
+    "country": "United States",
+    "asn": "16509",
+    "org": "Amazon.com, Inc.",
+    "cert": "WR1",
+    "malicious_google": true,
+    "malicious_openphish": true,
+    "malicious_phishtank": false,
+    "malicious_tweetfeed": false,
+    "malicious_urlscan": false,
+    "top_signals": [
+      {
+        "signal": "gsb_weighted",
+        "label": "Google Safe Browsing",
+        "points": 6.1
+      },
+      {
+        "signal": "kw_score_norm",
+        "label": "Keyword match",
+        "points": 5.3
+      },
+      {
+        "signal": "cluster_size",
+        "label": "Site cluster",
+        "points": 5.1
+      },
+      {
+        "signal": "brand_in_title",
+        "label": "Brand in title",
+        "points": 4.5
+      },
+      {
+        "signal": "has_password_input",
+        "label": "Password field",
+        "points": 3.9
+      }
+    ],
+    "score": 42,
+    "verdict": "high",
+    "url_only": false
+  },
+  {
+    "url": "https://facebook-login-center.vercel.app",
+    "domain": "facebook-login-center.vercel.app",
+    "company": "facebook",
+    "date": "2026-12-19T13:04:58.696653+00:00",
+    "first_seen": "2026-12-19T13:04:58.696653+00:00",
+    "uuid": "dad19652-33c6-4ff8-abcd-a7baceb1c215",
+    "ip": "64.29.17.195",
+    "country": "United States",
+    "asn": "16509",
+    "org": "Amazon.com, Inc.",
+    "cert": "WR1",
+    "malicious_google": true,
+    "malicious_openphish": true,
+    "malicious_phishtank": false,
+    "malicious_tweetfeed": false,
+    "malicious_urlscan": false,
+    "top_signals": [
+      {
+        "signal": "gsb_weighted",
+        "label": "Google Safe Browsing",
+        "points": 6.1
+      },
+      {
+        "signal": "kw_score_norm",
+        "label": "Keyword match",
+        "points": 5.3
+      },
+      {
+        "signal": "cluster_size",
+        "label": "Site cluster",
+        "points": 5.1
+      },
+      {
+        "signal": "brand_in_title",
+        "label": "Brand in title",
+        "points": 4.5
+      },
+      {
+        "signal": "has_password_input",
+        "label": "Password field",
+        "points": 3.9
+      }
+    ],
+    "score": 43,
+    "verdict": "high",
+    "url_only": false
+  },
+  {
+    "url": "https://start-faq-trezr.pages.dev/robots.txt",
+    "domain": "start-faq-trezr.pages.dev",
+    "company": "trezor",
+    "date": "2026-12-19T13:03:46.326464+00:00",
+    "first_seen": "2026-12-19T13:03:46.326464+00:00",
+    "uuid": "3314f413-2485-4d58-a147-9e08617b6993",
+    "ip": "172.66.44.199",
+    "country": "United States",
+    "asn": "13335",
+    "org": "Cloudflare, Inc.",
+    "cert": "WE1",
+    "malicious_google": false,
+    "malicious_openphish": true,
+    "malicious_phishtank": false,
+    "malicious_tweetfeed": false,
+    "malicious_urlscan": true,
+    "top_signals": [
+      {
+        "signal": "kw_score_norm",
+        "label": "Keyword match",
+        "points": 5.3
+      },
+      {
+        "signal": "cluster_size",
+        "label": "Site cluster",
+        "points": 5.1
+      },
+      {
+        "signal": "urlscan_score",
+        "label": "urlscan.io",
+        "points": 5.1
+      },
+      {
+        "signal": "brand_in_title",
+        "label": "Brand in title",
+        "points": 4.5
+      },
+      {
+        "signal": "openphish_score",
+        "label": "OpenPhish",
+        "points": 3.0
+      }
+    ],
+    "score": 31,
+    "verdict": "medium",
+    "url_only": false
+  },
+  {
+    "url": "https://support-wallet-ledger-live-login-cd-five.vercel.app/ledger%20form/verify.html/",
+    "domain": "support-wallet-ledger-live-login-cd-five.vercel.app",
+    "company": "ledger",
+    "date": "2026-12-19T13:03:24.931957+00:00",
+    "first_seen": "2026-12-19T13:03:24.931957+00:00",
+    "uuid": "056fb004-42b6-4f63-afd4-336f239c86d8",
+    "ip": "216.198.79.131",
+    "country": "United States",
+    "asn": "16509",
+    "org": "Amazon.com, Inc.",
+    "cert": "WR1",
+    "malicious_google": false,
+    "malicious_openphish": true,
+    "malicious_phishtank": false,
+    "malicious_tweetfeed": false,
+    "malicious_urlscan": false,
+    "top_signals": [
+      {
+        "signal": "kw_score_norm",
+        "label": "Keyword match",
+        "points": 5.3
+      },
+      {
+        "signal": "cluster_size",
+        "label": "Site cluster",
+        "points": 5.1
+      },
+      {
+        "signal": "brand_in_title",
+        "label": "Brand in title",
+        "points": 4.5
+      },
+      {
+        "signal": "cert_cluster",
+        "label": "Cert reuse",
+        "points": 3.4
+      },
+      {
+        "signal": "ip_cluster",
+        "label": "Shared IP cluster",
+        "points": 3.4
+      }
+    ],
+    "score": 33,
+    "verdict": "medium",
+    "url_only": false
+  },
+  {
+    "url": "https://facebooklogininn.blogspot.com",
+    "domain": "facebooklogininn.blogspot.com",
+    "company": "facebook",
+    "date": "2026-12-19T13:02:57.090645+00:00",
+    "first_seen": "2026-12-19T13:02:57.090645+00:00",
+    "uuid": "a1a8b1ce-e1ef-4ff5-8460-4a4bf3f43955",
+    "ip": "142.251.20.132",
+    "country": "Germany",
+    "asn": "15169",
+    "org": "Google LLC",
+    "cert": "WR2",
+    "malicious_google": true,
+    "malicious_openphish": true,
+    "malicious_phishtank": false,
+    "malicious_tweetfeed": false,
+    "malicious_urlscan": false,
+    "top_signals": [
+      {
+        "signal": "gsb_weighted",
+        "label": "Google Safe Browsing",
+        "points": 6.1
+      },
+      {
+        "signal": "kw_score_norm",
+        "label": "Keyword match",
+        "points": 5.3
+      },
+      {
+        "signal": "cluster_size",
+        "label": "Site cluster",
+        "points": 5.1
+      },
+      {
+        "signal": "brand_in_title",
+        "label": "Brand in title",
+        "points": 4.5
+      },
+      {
+        "signal": "has_password_input",
+        "label": "Password field",
+        "points": 3.9
+      }
+    ],
+    "score": 45,
+    "verdict": "high",
+    "url_only": false
+  },
+  {
     "url": "https://binance-red-packet.vercel.app",
     "domain": "binance-red-packet.vercel.app",
     "company": "binance",
@@ -14445,54 +15187,6 @@
     ],
     "score": 35,
     "verdict": "medium",
-    "url_only": false
-  },
-  {
-    "url": "http://ashy-moss-0bc074f03.5.azurestaticapps.net/amazon-help-center/de_en/",
-    "domain": "ashy-moss-0bc074f03.5.azurestaticapps.net",
-    "company": "amazon",
-    "date": "2026-12-19T11:30:08.030281+00:00",
-    "first_seen": "2026-10-23T13:03:44.778256+00:00",
-    "uuid": "67279773-cb3c-4166-88fa-9c913184ba6f",
-    "ip": "51.124.91.155",
-    "country": "The Netherlands",
-    "asn": "8075",
-    "org": "Microsoft Corporation",
-    "cert": "Microsoft TLS G2 RSA CA OCSP 10",
-    "malicious_google": false,
-    "malicious_openphish": true,
-    "malicious_phishtank": false,
-    "malicious_tweetfeed": false,
-    "malicious_urlscan": false,
-    "top_signals": [
-      {
-        "signal": "kw_score_norm",
-        "label": "Keyword match",
-        "points": 5.3
-      },
-      {
-        "signal": "brand_in_screenshot_text",
-        "label": "Brand in screenshot",
-        "points": 4.1
-      },
-      {
-        "signal": "cluster_size",
-        "label": "Site cluster",
-        "points": 4.1
-      },
-      {
-        "signal": "openphish_score",
-        "label": "OpenPhish",
-        "points": 3.0
-      },
-      {
-        "signal": "country_mismatch",
-        "label": "Country mismatch",
-        "points": 2.2
-      }
-    ],
-    "score": 23,
-    "verdict": "low",
     "url_only": false
   },
   {
@@ -34752,54 +35446,6 @@
     "url_only": false
   },
   {
-    "url": "https://mdkamran623.github.io/Amazon.in/",
-    "domain": "mdkamran623.github.io",
-    "company": "amazon",
-    "date": "2026-12-19T11:30:08.030281+00:00",
-    "first_seen": "2026-12-15T01:02:50.249439+00:00",
-    "uuid": "cbfce080-c617-447a-81f5-2c582c271833",
-    "ip": "185.199.109.153",
-    "country": "United States",
-    "asn": "54113",
-    "org": "Fastly, Inc.",
-    "cert": "YR2",
-    "malicious_google": false,
-    "malicious_openphish": true,
-    "malicious_phishtank": false,
-    "malicious_tweetfeed": false,
-    "malicious_urlscan": false,
-    "top_signals": [
-      {
-        "signal": "kw_score_norm",
-        "label": "Keyword match",
-        "points": 5.3
-      },
-      {
-        "signal": "cluster_size",
-        "label": "Site cluster",
-        "points": 5.1
-      },
-      {
-        "signal": "brand_in_title",
-        "label": "Brand in title",
-        "points": 4.5
-      },
-      {
-        "signal": "brand_in_screenshot_text",
-        "label": "Brand in screenshot",
-        "points": 4.1
-      },
-      {
-        "signal": "cert_cluster",
-        "label": "Cert reuse",
-        "points": 3.4
-      }
-    ],
-    "score": 32,
-    "verdict": "medium",
-    "url_only": false
-  },
-  {
     "url": "https://facebook-vu.blogspot.com",
     "domain": "facebook-vu.blogspot.com",
     "company": "facebook",
@@ -38688,54 +39334,6 @@
     "url_only": false
   },
   {
-    "url": "https://referencement-google-gratuit.com",
-    "domain": "referencement-google-gratuit.com",
-    "company": "google",
-    "date": "2026-12-19T11:30:08.030281+00:00",
-    "first_seen": "2026-12-18T10:25:20.928356+00:00",
-    "uuid": "994a4ac5-aac8-4888-b9df-9b4ac19639f3",
-    "ip": "46.105.204.17",
-    "country": "France",
-    "asn": "16276",
-    "org": "OVH SAS",
-    "cert": "Let's Encrypt",
-    "malicious_google": false,
-    "malicious_openphish": false,
-    "malicious_phishtank": false,
-    "malicious_tweetfeed": false,
-    "malicious_urlscan": true,
-    "top_signals": [
-      {
-        "signal": "kw_score_norm",
-        "label": "Keyword match",
-        "points": 5.3
-      },
-      {
-        "signal": "urlscan_score",
-        "label": "urlscan.io",
-        "points": 5.1
-      },
-      {
-        "signal": "brand_in_title",
-        "label": "Brand in title",
-        "points": 4.5
-      },
-      {
-        "signal": "brand_in_screenshot_text",
-        "label": "Brand in screenshot",
-        "points": 4.1
-      },
-      {
-        "signal": "has_password_input",
-        "label": "Password field",
-        "points": 3.9
-      }
-    ],
-    "score": 35,
-    "verdict": "medium",
-    "url_only": false
-  },
-  {
     "url": "http://store.steampoweredq.com",
     "domain": "store.steampoweredq.com",
     "company": "steam",
@@ -40221,54 +40819,6 @@
     ],
     "score": 35,
     "verdict": "medium",
-    "url_only": false
-  },
-  {
-    "url": "https://joker3412.github.io/Sasta-Spotify",
-    "domain": "joker3412.github.io",
-    "company": "spotify",
-    "date": "2026-12-19T11:30:08.030281+00:00",
-    "first_seen": "2026-12-19T01:03:50.151501+00:00",
-    "uuid": "a7f93132-def8-449b-baae-c7359aee3ab1",
-    "ip": "185.199.111.153",
-    "country": "United States",
-    "asn": "54113",
-    "org": "Fastly, Inc.",
-    "cert": "YR2",
-    "malicious_google": false,
-    "malicious_openphish": true,
-    "malicious_phishtank": false,
-    "malicious_tweetfeed": false,
-    "malicious_urlscan": false,
-    "top_signals": [
-      {
-        "signal": "kw_score_norm",
-        "label": "Keyword match",
-        "points": 5.3
-      },
-      {
-        "signal": "cluster_size",
-        "label": "Site cluster",
-        "points": 5.1
-      },
-      {
-        "signal": "brand_in_title",
-        "label": "Brand in title",
-        "points": 4.5
-      },
-      {
-        "signal": "cert_cluster",
-        "label": "Cert reuse",
-        "points": 3.4
-      },
-      {
-        "signal": "openphish_score",
-        "label": "OpenPhish",
-        "points": 3.0
-      }
-    ],
-    "score": 28,
-    "verdict": "low",
     "url_only": false
   },
   {

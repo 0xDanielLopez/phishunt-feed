@@ -1,6 +1,6 @@
 # phishunt.io blocklist - hosts file format
-# Entries: 816
-# Updated: 2026-12-19T12:10:18Z
+# Entries: 828
+# Updated: 2026-12-19T17:06:36Z
 # License: CC0 1.0
 # Source: https://phishunt.io/blocklist/hosts.txt
 # https://phishunt.io
@@ -11,6 +11,7 @@
 0.0.0.0 1056804.com
 0.0.0.0 162574-ledger.com
 0.0.0.0 19349144-coinbase.com
+0.0.0.0 1lets3.com
 0.0.0.0 2017-facebook.blogspot.com
 0.0.0.0 267-65.top
 0.0.0.0 346234-google.com
@@ -60,7 +61,6 @@
 0.0.0.0 aramazon.yachts
 0.0.0.0 arbisoft.pk
 0.0.0.0 argocts.com
-0.0.0.0 ashy-moss-0bc074f03.5.azurestaticapps.net
 0.0.0.0 asso-entrautres.fr
 0.0.0.0 at.binance-web.com
 0.0.0.0 att-mail-108282.square.site
@@ -216,6 +216,7 @@
 0.0.0.0 facebook-community.blogspot.com
 0.0.0.0 facebook-developers.blogspot.com
 0.0.0.0 facebook-do.blogspot.com
+0.0.0.0 facebook-eight-orcin.vercel.app
 0.0.0.0 facebook-esp.blogspot.com
 0.0.0.0 facebook-eu.blogspot.com
 0.0.0.0 facebook-facebook45sr.blogspot.com
@@ -231,6 +232,7 @@
 0.0.0.0 facebook-in.blogspot.com
 0.0.0.0 facebook-links.blogspot.com
 0.0.0.0 facebook-login-be.blogspot.com
+0.0.0.0 facebook-login-center.vercel.app
 0.0.0.0 facebook-login-it.blogspot.com
 0.0.0.0 facebook-login-page-kappa.vercel.app
 0.0.0.0 facebook-login-page.blogspot.com
@@ -283,6 +285,7 @@
 0.0.0.0 facebooklogincc.blogspot.com
 0.0.0.0 facebookloginf.blogspot.com
 0.0.0.0 facebookloginid.blogspot.com
+0.0.0.0 facebooklogininn.blogspot.com
 0.0.0.0 facebookloginpage2.blogspot.com
 0.0.0.0 facebookloginpage2025.blogspot.com
 0.0.0.0 facebookloginreview.blogspot.com
@@ -300,6 +303,7 @@
 0.0.0.0 fedexsv.com
 0.0.0.0 fg8el2lr3d.trezorbackend.com
 0.0.0.0 fifa-careerpath.com
+0.0.0.0 fmclassicos.com
 0.0.0.0 fnamazon.com
 0.0.0.0 forsakens-crew-teman-facebook.blogspot.com
 0.0.0.0 fotos-icloud.info
@@ -393,6 +397,7 @@
 0.0.0.0 instagram-register.blogspot.com
 0.0.0.0 instagram-services.com
 0.0.0.0 instagram-seven-xi.vercel.app
+0.0.0.0 instagram-teal.vercel.app
 0.0.0.0 instagram-three-xi.vercel.app
 0.0.0.0 instagram-tip.blogspot.com
 0.0.0.0 instagram-zeta.vercel.app
@@ -404,6 +409,7 @@
 0.0.0.0 instagramfollowers146.blogspot.com
 0.0.0.0 instagramfollowers7894.blogspot.com
 0.0.0.0 instagramfollowersfake.blogspot.com
+0.0.0.0 instagramhelps.vercel.app
 0.0.0.0 instagramlikescheap.blogspot.com
 0.0.0.0 instagramlogin-k.blogspot.com
 0.0.0.0 instagramlogin08.blogspot.com
@@ -434,7 +440,6 @@
 0.0.0.0 itauuruguay.netlify.app
 0.0.0.0 j3n08irmd9.trezorbackend.com
 0.0.0.0 jayaram0550.github.io
-0.0.0.0 joker3412.github.io
 0.0.0.0 kcucoin-login.gitbook.io
 0.0.0.0 klarna-suprt.zapto.org
 0.0.0.0 kraken--17att.net
@@ -463,6 +468,7 @@
 0.0.0.0 ledgerlivehelpdesk.com
 0.0.0.0 ledzer-live.square.site
 0.0.0.0 leia-santander.vercel.app
+0.0.0.0 linkedin-automation.pages.dev
 0.0.0.0 livepackagetracking.com
 0.0.0.0 lobster-cloud.com
 0.0.0.0 log-in-facebook.blogspot.com
@@ -489,7 +495,6 @@
 0.0.0.0 manage-cashapp-accountinformation.165-154-255-254.cpanel.site
 0.0.0.0 map-findmy-signin.live
 0.0.0.0 mb-facebook.blogspot.com
-0.0.0.0 mdkamran623.github.io
 0.0.0.0 meet-googlee46347975696.pages.dev
 0.0.0.0 meet-googlee7563454656.pages.dev
 0.0.0.0 meet-googlee7823629056.pages.dev
@@ -589,6 +594,7 @@
 0.0.0.0 outlookmail.social
 0.0.0.0 outlookmails.de
 0.0.0.0 owa.trezorbackend.com
+0.0.0.0 oz-karadeniz.com.tr
 0.0.0.0 padmaelectricals.com
 0.0.0.0 page-instagram.vercel.app
 0.0.0.0 page-kucoin-en-us.typedream.app
@@ -627,7 +633,6 @@
 0.0.0.0 rbxprime.vip
 0.0.0.0 recover-paypal-p73809.com
 0.0.0.0 recreate-instagrampage.vercel.app
-0.0.0.0 referencement-google-gratuit.com
 0.0.0.0 remboursement-confirmation-vinted.bolt.host
 0.0.0.0 reserveringenavonturenboerderij.nl
 0.0.0.0 rev.it
@@ -654,6 +659,7 @@
 0.0.0.0 schubert-kamphausen.de
 0.0.0.0 search.er.in
 0.0.0.0 secure-inbox.com
+0.0.0.0 secure-paypal.netlify.app
 0.0.0.0 securedsupport-coinbase.com
 0.0.0.0 securelinkvault.com
 0.0.0.0 seur-paquete.zapto.org
@@ -666,6 +672,7 @@
 0.0.0.0 spotify-client-beta.vercel.app
 0.0.0.0 spotify-ggx2.onrender.com
 0.0.0.0 spotify-login-teal.vercel.app
+0.0.0.0 spotifybd.netlify.app
 0.0.0.0 spotifycareerswebsite.com
 0.0.0.0 spotifypremiumapk.pk
 0.0.0.0 spotifypremiummodapk.com.co
@@ -673,6 +680,7 @@
 0.0.0.0 spotifyprimiumapk.com
 0.0.0.0 sslip.io
 0.0.0.0 sso-auth-login.net
+0.0.0.0 start-faq-trezr.pages.dev
 0.0.0.0 steamcommunity.ing
 0.0.0.0 steampoweredq.com
 0.0.0.0 steuerquimica.cl
@@ -686,6 +694,7 @@
 0.0.0.0 support-coinbase-help.vercel.app
 0.0.0.0 support-konto-netflix.com
 0.0.0.0 support-netflix-konto.com
+0.0.0.0 support-wallet-ledger-live-login-cd-five.vercel.app
 0.0.0.0 support-wallet-ledger-live-login-cd-lyart.vercel.app
 0.0.0.0 support-wallet-ledger-live-logincdn.vercel.app
 0.0.0.0 support.trezorbackend.com
@@ -709,6 +718,7 @@
 0.0.0.0 trackingnumbers.org
 0.0.0.0 trezo.shop
 0.0.0.0 trezoorr--thego.gitbook.io
+0.0.0.0 trezor---hardwar-wallet.pages.dev
 0.0.0.0 trezor-bridge--sso.pages.dev
 0.0.0.0 trezor-eo-startd.pages.dev
 0.0.0.0 trezor-io--guide-us.pages.dev
@@ -750,6 +760,7 @@
 0.0.0.0 wap--whatsapp.com
 0.0.0.0 waplusapks.net
 0.0.0.0 wapstatic--whatsapp.com
+0.0.0.0 web-ledger-live-desktop-cdn.typedream.app
 0.0.0.0 web-trezor-io-start-us.vercel.app
 0.0.0.0 webaccess-alert.com
 0.0.0.0 webpage-edge-start-trezo.pages.dev
@@ -816,6 +827,7 @@
 0.0.0.0 z-instagram.blogspot.com
 0.0.0.0 zco.mx
 0.0.0.0 zda.com
+0.0.0.0 zellepaycare.github.io
 0.0.0.0 zeta-facebook.blogspot.com
 0.0.0.0 zf.trezorbackend.com
 0.0.0.0 zh-google-chrome.com
