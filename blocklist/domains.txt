@@ -1,43 +1,31 @@
 # phishunt.io blocklist - plain domain list (Pi-hole compatible)
-# Entries: 840
-# Updated: 2026-12-20T05:02:27Z
+# Entries: 778
+# Updated: 2026-12-20T12:17:44Z
 # License: CC0 1.0
 # Source: https://phishunt.io/blocklist/domains.txt
 # https://phishunt.io
 # Community-reported phishing domains. Use at your own risk.
 
 0691323-coinbase.com
-07srw0mwfm.trezorbackend.com
 1056804.com
 162574-ledger.com
 19349144-coinbase.com
 1lets3.com
 2017-facebook.blogspot.com
 267-65.top
-346234-google.com
-3t3n2qscv2.trezorbackend.com
-5447l.cc
-58w0vv12fp.trezorbackend.com
-5bt8dieq8c.trezorbackend.com
 6710014.cc
-7aujo55uvg.trezorbackend.com
 838328-coinbase.com
-8zk31smwmh.trezorbackend.com
-95110-kraken.com
-9tnhubshie.trezorbackend.com
-a.trezorbackend.com
 a2zapk.co
 a2zapk.dev
-a6c.binance-web.com
+account-g00gle-docsign-views.com
 acct-goog1e.com
 adawd.top
 add-tx2-kraken.com
 adobegivesthanks.com
 adobeinthepalms.com
+afkmacro.com
 agentforce.cc
-ai.binance-web.com
 akalabar.com.br
-akc.binance-web.com
 alibabamobaile.ir
 alibabatradeonline.com
 all-music-spotify-vnzx.netlify.app
@@ -55,7 +43,6 @@ americanexpresstransportation.com
 amnesiacuracao.com
 app-facebook.vercel.app
 app-whatsapp-hl.com
-app.trezorbackend.com
 app81-facebook.blogspot.com
 apple-account-check.com
 apple-cl0ud.com
@@ -66,12 +53,10 @@ aramazon.yachts
 arbisoft.pk
 argocts.com
 asso-entrautres.fr
-at.binance-web.com
 att-mail-108282.square.site
 att-mail-com-110087.square.site
 attmail8566575.weebly.com
 attmailerupdate-108544.square.site
-australterrenos.cl
 authaccess-control.com
 avaturefed.net
 b35159-facebookebertlangcom-3133.site.rb-hosting.io
@@ -112,13 +97,11 @@ bradesconvitecenturion.com
 bradescoprincipalinvestimentos.com
 brasil-facebook.blogspot.com
 buscarmi-icloud.app
-bv.binance-web.com
 canadadaddadadadaa.github.io
 case-1346247-coinbase.com
 cashapp-account-recovery-verify.165-154-255-254.cpanel.site
 cashapp-account-security-check.165-154-255-254.cpanel.site
 cashappps.com
-cdm.binance-web.com
 cek-profil-facebook-com1fgv234vdxytr6.blogspot.com
 celalnuriakgun.com
 centre-google.com
@@ -159,51 +142,38 @@ comcastupdate1b.weebly.com
 comcastxfinity6467.weebly.com
 connect-trezorr-io-start-us.pages.dev
 correosncr.cc
-cr.trezorbackend.com
 creyt.cl
-crn452t99.support
 ct.ws
 customercareassist.com
 cybersecure.vip
 daservglobal.com
 de-paypal-sec.com
-de.binance-web.com
 delacion.com
 dhl-express-dev.firebaseapp.com
 discoveryloft.com
-do4.binance-web.com
 docs-google.com
 docs-ledgrr-eng.square.site
 dow-nload-ledger-live--doc.typedream.app
-dpbhe6zypq.trezorbackend.com
 dpd-lalnira.click
 dpd-norvexa.com
 dpd-packages.club
 dpd-polnexa.com
-dr.binance-web.com
 drive-google.org
 drive03.com
 dropboxpdf.com
-dwp.binance-web.com
-dy.binance-web.com
 e-docssign.net
 ebay-phone-number.blogspot.com
 ebay-seller-center-managedpayments.vercel.app
 ebayoverseaonline.shop
 ec-apple.com
-ee.binance-web.com
 email-microsoft.com
 en-trezor-hardware-wallets.pages.dev
-ene.binance-web.com
-ep4ynxjw6j.trezorbackend.com
 epicgenetics.com
 epicgtx.com
 eu-facebook.blogspot.com
 eventshouse.app
 exodus-web3-saport.square.site
 ext-openai.com
-f1r.binance-web.com
-f8.binance-web.com
 faceb0okk.blogspot.com
 facebok-facebook.blogspot.com
 facebook--br.blogspot.com
@@ -273,7 +243,6 @@ facebook24-facebook.blogspot.com
 facebookaccountsmanager.blogspot.com
 facebookbfacebook.blogspot.com
 facebookctf.vercel.app
-facebookcustomersupportnumber25.blogspot.com
 facebookfakelogin.blogspot.com
 facebookhints.blogspot.com
 facebookk.blogspot.com
@@ -304,10 +273,8 @@ facebookshops.best
 facebooksociallink.blogspot.com
 facebookverifyyouraccount.blogspot.com
 facebookwebsite9.blogspot.com
-fedex-offer-sherbiny.pages.dev
 fedexairline.shop
 fedexsv.com
-fg8el2lr3d.trezorbackend.com
 fifa-careerpath.com
 find-icloud-app.click
 fivestarpf.com
@@ -315,12 +282,7 @@ fmclassicos.com
 fnamazon.com
 forsakens-crew-teman-facebook.blogspot.com
 fotos-icloud.info
-ft.binance-web.com
-fw.binance-web.com
 fwh.is
-fy.binance-web.com
-gar.binance-web.com
-gb5uemmmjg.trezorbackend.com
 gestorweb.cl
 ggzh-google.com.cn
 glovonetwork.com
@@ -364,7 +326,6 @@ hashnode.dev
 hellzing.my.id
 help-ledger-live-loginwallet-suppor.vercel.app
 help-trezo-en-docs.pages.dev
-help.trezorbackend.com
 hk-whatsapp-live.com
 hk-whatsapp-now.com
 hk-whatsapp-talk.com
@@ -380,8 +341,8 @@ ic1oud-id.click
 icloud-a-in.com
 icloud-finm.com
 icloud-fotos.app
+icloud.ag
 icloud.you
-icloud0411.com
 icloudhelp.com
 info-facebook.blogspot.com
 iniciamazon.com.br
@@ -448,12 +409,10 @@ isha-dev.com
 itau-cassino.com
 itau-snowy.vercel.app
 itauuruguay.netlify.app
-j3n08irmd9.trezorbackend.com
 jayaram0550.github.io
 kcucoin-login.gitbook.io
 klarna-suprt.zapto.org
 kraken--17att.net
-kraken-app.xyz
 kraken-cc.com
 kraken-tor.co.com
 kraken-v2tor.info
@@ -466,7 +425,6 @@ kucoinlogin.blogspot.com
 kucoinloginii-1.gitbook.io
 kucoinloign.gitbook.io
 kucoinnxlogis.gitbook.io
-kucoino-login.gitbook.io
 kucoinprologin.gitbook.io
 kucoinrewards.blogspot.com
 kucoinspro.com
@@ -475,7 +433,6 @@ ld-icloud.info
 ledger-live-desktop.square.site
 ledger-live-download-sso-conect.typedream.app
 ledger-live-login-web.square.site
-ledgerlivehelpdesk.com
 ledzer-live.square.site
 leia-santander.vercel.app
 livepackagetracking.com
@@ -489,7 +446,6 @@ login-page-instagram.blogspot.com
 login-page-instagram.vercel.app
 lovefive-facebook.blogspot.com
 lulitagood544305gw10tr7g.workers.dev
-lunanews.xyz
 ly-facebook.blogspot.com
 m--whatsapp.com
 m-facebookk.com.vn
@@ -579,8 +535,6 @@ netflixzap.com
 network-facebook.blogspot.com
 new-netflix-eight.vercel.app
 noreply-icloud.app
-notexistswww.trezorbackend.com
-o7srw0mwfm.trezorbackend.com
 oauthe-xfinity-comm.weebly.com
 oauthe-xfinity-coms.weebly.com
 oauthe-xfinity.weebly.com
@@ -595,7 +549,6 @@ opensea-six.vercel.app
 openseadeals.shop
 opensealogin1.blogspot.com
 openseavxr.vercel.app
-oq3bsn3p59.trezorbackend.com
 oreon.sbs
 orientethanol.com
 ossama-instagram.vercel.app
@@ -605,7 +558,6 @@ outlook-notifications.com
 outlook1.cc
 outlookmail.social
 outlookmails.de
-owa.trezorbackend.com
 padmaelectricals.com
 page-instagram.vercel.app
 page-kucoin-en-us.typedream.app
@@ -626,8 +578,6 @@ ph-whatsapp.com
 photos-instagram.vercel.app
 pivotino.com
 pl-6435523432.shop
-pl-oferta01967044.icu
-plat-forme.com
 platform-kraken.cc
 play-amazon.site
 playstore-google.click
@@ -638,10 +588,8 @@ prodrivers.eu
 profil-facebook-saya.blogspot.com
 pt-instagram.blogspot.com
 pub-0cfebde8c0e84b7c8d3ca8168e9e7217.r2.dev
-qjou7fghqi.trezorbackend.com
 qubetracker.com
 r-facebook.blogspot.com
-railway.app
 rbxprime.vip
 recover-paypal-p73809.com
 recreate-instagrampage.vercel.app
@@ -710,7 +658,6 @@ support-netflix-konto.com
 support-wallet-ledger-live-login-cd-five.vercel.app
 support-wallet-ledger-live-login-cd-lyart.vercel.app
 support-wallet-ledger-live-logincdn.vercel.app
-support.trezorbackend.com
 support.zoom.us.on1.d165.dpdns.org
 support.zoom.us.trojan.d165.dpdns.org
 support.zoom.us.vless.d165.dpdns.org
@@ -744,10 +691,8 @@ trustwallet-tokentwtowner.vercel.app
 trustwalletindia-beta.vercel.app
 tunishopia.tn
 twitterkk.com
-ty14mp3c9f.trezorbackend.com
 undian-whatsapp58.blogspot.com
 updata.net.cn
-uq0ynn2nta.trezorbackend.com
 us-trezr-start.pages.dev
 us35zoom.us
 usps-vmts.azurewebsites.net
@@ -755,7 +700,6 @@ uspsaunitedworkforce.com
 uspssmartparcellocker.tech
 uspsstampcollectors.com
 uspstamps.top
-uswhjasri7.trezorbackend.com
 v0-rebrand-to-coinbase.vercel.app
 v0-trezor-suite-website.vercel.app
 verify-google-app.netlify.app
@@ -769,6 +713,7 @@ vodafone-ar.netlify.app
 vodafone-business-berlin.store
 vpnuse.eu.org
 wap--whatsapp.com
+wap-bianance.cn
 waplusapks.net
 wapstatic--whatsapp.com
 web-ledger-live-desktop-cdn.typedream.app
@@ -788,6 +733,7 @@ whatsapp.blogspot.com
 whatsapp.my.canvasite.cn
 whatsapp11-cnj.pages.dev
 whatsapp724.blogspot.com
+whatsappai.co.il
 whatsappapk.org
 whatsappbusinesscloud.com
 whatsappcampaign.online
@@ -801,16 +747,11 @@ whatsappzen.com
 windows-ledger-live.typedream.app
 winnersvoyagetours.com
 wise-transfer.com
-wscg45tvro.trezorbackend.com
 ww-facebook.blogspot.com
 www-uspstracking.com
 www.dashboard-netflix-en-us-verification.8-219-97-148.cpanel.site
-www.help.trezorbackend.com
 www.netflix-dashboard-login.03-022-22-000.cpanel.site
 www.netflix-signin-update-payment-secured-billing-mainapp.35-179-33-128.cpanel.site
-www.support.trezorbackend.com
-www.www.cr.trezorbackend.com
-www.www.support.trezorbackend.com
 www.www.www.amazon-signin-update-payment-secure-verify-billing-mainsec.8-219-97-148.cpanel.site
 www.www.www.dwiylwkp.amazon-signin-update-payment-secure-verify-billing-mainsec.8-219-97-148.cpanel.site
 www.www.www.login.microsoftonline-billing-verification-secured-help.8-219-97-148.cpanel.site
@@ -830,8 +771,6 @@ xfinityteamhelper.weebly.com
 xfinityteamlogin.weebly.com
 xfinitywebslogin.weebly.com
 xr-amazon.com
-xt.trezorbackend.com
-y6p9av9e29.trezorbackend.com
 yahoo888.xyz
 yahool.com.cn
 ylpt5-6u4-dpdb-dl6vz-10122026-aa.pages.dev
@@ -841,7 +780,6 @@ zco.mx
 zda.com
 zellepaycare.github.io
 zeta-facebook.blogspot.com
-zf.trezorbackend.com
 zh-google-chrome.com
 zoorm-lives.info
 zsoon.eu

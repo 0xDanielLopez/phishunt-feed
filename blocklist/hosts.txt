@@ -1,43 +1,31 @@
 # phishunt.io blocklist - hosts file format
-# Entries: 840
-# Updated: 2026-12-20T05:02:28Z
+# Entries: 778
+# Updated: 2026-12-20T12:19:04Z
 # License: CC0 1.0
 # Source: https://phishunt.io/blocklist/hosts.txt
 # https://phishunt.io
 # Community-reported phishing domains. Use at your own risk.
 
 0.0.0.0 0691323-coinbase.com
-0.0.0.0 07srw0mwfm.trezorbackend.com
 0.0.0.0 1056804.com
 0.0.0.0 162574-ledger.com
 0.0.0.0 19349144-coinbase.com
 0.0.0.0 1lets3.com
 0.0.0.0 2017-facebook.blogspot.com
 0.0.0.0 267-65.top
-0.0.0.0 346234-google.com
-0.0.0.0 3t3n2qscv2.trezorbackend.com
-0.0.0.0 5447l.cc
-0.0.0.0 58w0vv12fp.trezorbackend.com
-0.0.0.0 5bt8dieq8c.trezorbackend.com
 0.0.0.0 6710014.cc
-0.0.0.0 7aujo55uvg.trezorbackend.com
 0.0.0.0 838328-coinbase.com
-0.0.0.0 8zk31smwmh.trezorbackend.com
-0.0.0.0 95110-kraken.com
-0.0.0.0 9tnhubshie.trezorbackend.com
-0.0.0.0 a.trezorbackend.com
 0.0.0.0 a2zapk.co
 0.0.0.0 a2zapk.dev
-0.0.0.0 a6c.binance-web.com
+0.0.0.0 account-g00gle-docsign-views.com
 0.0.0.0 acct-goog1e.com
 0.0.0.0 adawd.top
 0.0.0.0 add-tx2-kraken.com
 0.0.0.0 adobegivesthanks.com
 0.0.0.0 adobeinthepalms.com
+0.0.0.0 afkmacro.com
 0.0.0.0 agentforce.cc
-0.0.0.0 ai.binance-web.com
 0.0.0.0 akalabar.com.br
-0.0.0.0 akc.binance-web.com
 0.0.0.0 alibabamobaile.ir
 0.0.0.0 alibabatradeonline.com
 0.0.0.0 all-music-spotify-vnzx.netlify.app
@@ -55,7 +43,6 @@
 0.0.0.0 amnesiacuracao.com
 0.0.0.0 app-facebook.vercel.app
 0.0.0.0 app-whatsapp-hl.com
-0.0.0.0 app.trezorbackend.com
 0.0.0.0 app81-facebook.blogspot.com
 0.0.0.0 apple-account-check.com
 0.0.0.0 apple-cl0ud.com
@@ -66,12 +53,10 @@
 0.0.0.0 arbisoft.pk
 0.0.0.0 argocts.com
 0.0.0.0 asso-entrautres.fr
-0.0.0.0 at.binance-web.com
 0.0.0.0 att-mail-108282.square.site
 0.0.0.0 att-mail-com-110087.square.site
 0.0.0.0 attmail8566575.weebly.com
 0.0.0.0 attmailerupdate-108544.square.site
-0.0.0.0 australterrenos.cl
 0.0.0.0 authaccess-control.com
 0.0.0.0 avaturefed.net
 0.0.0.0 b35159-facebookebertlangcom-3133.site.rb-hosting.io
@@ -112,13 +97,11 @@
 0.0.0.0 bradescoprincipalinvestimentos.com
 0.0.0.0 brasil-facebook.blogspot.com
 0.0.0.0 buscarmi-icloud.app
-0.0.0.0 bv.binance-web.com
 0.0.0.0 canadadaddadadadaa.github.io
 0.0.0.0 case-1346247-coinbase.com
 0.0.0.0 cashapp-account-recovery-verify.165-154-255-254.cpanel.site
 0.0.0.0 cashapp-account-security-check.165-154-255-254.cpanel.site
 0.0.0.0 cashappps.com
-0.0.0.0 cdm.binance-web.com
 0.0.0.0 cek-profil-facebook-com1fgv234vdxytr6.blogspot.com
 0.0.0.0 celalnuriakgun.com
 0.0.0.0 centre-google.com
@@ -159,51 +142,38 @@
 0.0.0.0 comcastxfinity6467.weebly.com
 0.0.0.0 connect-trezorr-io-start-us.pages.dev
 0.0.0.0 correosncr.cc
-0.0.0.0 cr.trezorbackend.com
 0.0.0.0 creyt.cl
-0.0.0.0 crn452t99.support
 0.0.0.0 ct.ws
 0.0.0.0 customercareassist.com
 0.0.0.0 cybersecure.vip
 0.0.0.0 daservglobal.com
 0.0.0.0 de-paypal-sec.com
-0.0.0.0 de.binance-web.com
 0.0.0.0 delacion.com
 0.0.0.0 dhl-express-dev.firebaseapp.com
 0.0.0.0 discoveryloft.com
-0.0.0.0 do4.binance-web.com
 0.0.0.0 docs-google.com
 0.0.0.0 docs-ledgrr-eng.square.site
 0.0.0.0 dow-nload-ledger-live--doc.typedream.app
-0.0.0.0 dpbhe6zypq.trezorbackend.com
 0.0.0.0 dpd-lalnira.click
 0.0.0.0 dpd-norvexa.com
 0.0.0.0 dpd-packages.club
 0.0.0.0 dpd-polnexa.com
-0.0.0.0 dr.binance-web.com
 0.0.0.0 drive-google.org
 0.0.0.0 drive03.com
 0.0.0.0 dropboxpdf.com
-0.0.0.0 dwp.binance-web.com
-0.0.0.0 dy.binance-web.com
 0.0.0.0 e-docssign.net
 0.0.0.0 ebay-phone-number.blogspot.com
 0.0.0.0 ebay-seller-center-managedpayments.vercel.app
 0.0.0.0 ebayoverseaonline.shop
 0.0.0.0 ec-apple.com
-0.0.0.0 ee.binance-web.com
 0.0.0.0 email-microsoft.com
 0.0.0.0 en-trezor-hardware-wallets.pages.dev
-0.0.0.0 ene.binance-web.com
-0.0.0.0 ep4ynxjw6j.trezorbackend.com
 0.0.0.0 epicgenetics.com
 0.0.0.0 epicgtx.com
 0.0.0.0 eu-facebook.blogspot.com
 0.0.0.0 eventshouse.app
 0.0.0.0 exodus-web3-saport.square.site
 0.0.0.0 ext-openai.com
-0.0.0.0 f1r.binance-web.com
-0.0.0.0 f8.binance-web.com
 0.0.0.0 faceb0okk.blogspot.com
 0.0.0.0 facebok-facebook.blogspot.com
 0.0.0.0 facebook--br.blogspot.com
@@ -273,7 +243,6 @@
 0.0.0.0 facebookaccountsmanager.blogspot.com
 0.0.0.0 facebookbfacebook.blogspot.com
 0.0.0.0 facebookctf.vercel.app
-0.0.0.0 facebookcustomersupportnumber25.blogspot.com
 0.0.0.0 facebookfakelogin.blogspot.com
 0.0.0.0 facebookhints.blogspot.com
 0.0.0.0 facebookk.blogspot.com
@@ -304,10 +273,8 @@
 0.0.0.0 facebooksociallink.blogspot.com
 0.0.0.0 facebookverifyyouraccount.blogspot.com
 0.0.0.0 facebookwebsite9.blogspot.com
-0.0.0.0 fedex-offer-sherbiny.pages.dev
 0.0.0.0 fedexairline.shop
 0.0.0.0 fedexsv.com
-0.0.0.0 fg8el2lr3d.trezorbackend.com
 0.0.0.0 fifa-careerpath.com
 0.0.0.0 find-icloud-app.click
 0.0.0.0 fivestarpf.com
@@ -315,12 +282,7 @@
 0.0.0.0 fnamazon.com
 0.0.0.0 forsakens-crew-teman-facebook.blogspot.com
 0.0.0.0 fotos-icloud.info
-0.0.0.0 ft.binance-web.com
-0.0.0.0 fw.binance-web.com
 0.0.0.0 fwh.is
-0.0.0.0 fy.binance-web.com
-0.0.0.0 gar.binance-web.com
-0.0.0.0 gb5uemmmjg.trezorbackend.com
 0.0.0.0 gestorweb.cl
 0.0.0.0 ggzh-google.com.cn
 0.0.0.0 glovonetwork.com
@@ -364,7 +326,6 @@
 0.0.0.0 hellzing.my.id
 0.0.0.0 help-ledger-live-loginwallet-suppor.vercel.app
 0.0.0.0 help-trezo-en-docs.pages.dev
-0.0.0.0 help.trezorbackend.com
 0.0.0.0 hk-whatsapp-live.com
 0.0.0.0 hk-whatsapp-now.com
 0.0.0.0 hk-whatsapp-talk.com
@@ -380,8 +341,8 @@
 0.0.0.0 icloud-a-in.com
 0.0.0.0 icloud-finm.com
 0.0.0.0 icloud-fotos.app
+0.0.0.0 icloud.ag
 0.0.0.0 icloud.you
-0.0.0.0 icloud0411.com
 0.0.0.0 icloudhelp.com
 0.0.0.0 info-facebook.blogspot.com
 0.0.0.0 iniciamazon.com.br
@@ -448,12 +409,10 @@
 0.0.0.0 itau-cassino.com
 0.0.0.0 itau-snowy.vercel.app
 0.0.0.0 itauuruguay.netlify.app
-0.0.0.0 j3n08irmd9.trezorbackend.com
 0.0.0.0 jayaram0550.github.io
 0.0.0.0 kcucoin-login.gitbook.io
 0.0.0.0 klarna-suprt.zapto.org
 0.0.0.0 kraken--17att.net
-0.0.0.0 kraken-app.xyz
 0.0.0.0 kraken-cc.com
 0.0.0.0 kraken-tor.co.com
 0.0.0.0 kraken-v2tor.info
@@ -466,7 +425,6 @@
 0.0.0.0 kucoinloginii-1.gitbook.io
 0.0.0.0 kucoinloign.gitbook.io
 0.0.0.0 kucoinnxlogis.gitbook.io
-0.0.0.0 kucoino-login.gitbook.io
 0.0.0.0 kucoinprologin.gitbook.io
 0.0.0.0 kucoinrewards.blogspot.com
 0.0.0.0 kucoinspro.com
@@ -475,7 +433,6 @@
 0.0.0.0 ledger-live-desktop.square.site
 0.0.0.0 ledger-live-download-sso-conect.typedream.app
 0.0.0.0 ledger-live-login-web.square.site
-0.0.0.0 ledgerlivehelpdesk.com
 0.0.0.0 ledzer-live.square.site
 0.0.0.0 leia-santander.vercel.app
 0.0.0.0 livepackagetracking.com
@@ -489,7 +446,6 @@
 0.0.0.0 login-page-instagram.vercel.app
 0.0.0.0 lovefive-facebook.blogspot.com
 0.0.0.0 lulitagood544305gw10tr7g.workers.dev
-0.0.0.0 lunanews.xyz
 0.0.0.0 ly-facebook.blogspot.com
 0.0.0.0 m--whatsapp.com
 0.0.0.0 m-facebookk.com.vn
@@ -579,8 +535,6 @@
 0.0.0.0 network-facebook.blogspot.com
 0.0.0.0 new-netflix-eight.vercel.app
 0.0.0.0 noreply-icloud.app
-0.0.0.0 notexistswww.trezorbackend.com
-0.0.0.0 o7srw0mwfm.trezorbackend.com
 0.0.0.0 oauthe-xfinity-comm.weebly.com
 0.0.0.0 oauthe-xfinity-coms.weebly.com
 0.0.0.0 oauthe-xfinity.weebly.com
@@ -595,7 +549,6 @@
 0.0.0.0 openseadeals.shop
 0.0.0.0 opensealogin1.blogspot.com
 0.0.0.0 openseavxr.vercel.app
-0.0.0.0 oq3bsn3p59.trezorbackend.com
 0.0.0.0 oreon.sbs
 0.0.0.0 orientethanol.com
 0.0.0.0 ossama-instagram.vercel.app
@@ -605,7 +558,6 @@
 0.0.0.0 outlook1.cc
 0.0.0.0 outlookmail.social
 0.0.0.0 outlookmails.de
-0.0.0.0 owa.trezorbackend.com
 0.0.0.0 padmaelectricals.com
 0.0.0.0 page-instagram.vercel.app
 0.0.0.0 page-kucoin-en-us.typedream.app
@@ -626,8 +578,6 @@
 0.0.0.0 photos-instagram.vercel.app
 0.0.0.0 pivotino.com
 0.0.0.0 pl-6435523432.shop
-0.0.0.0 pl-oferta01967044.icu
-0.0.0.0 plat-forme.com
 0.0.0.0 platform-kraken.cc
 0.0.0.0 play-amazon.site
 0.0.0.0 playstore-google.click
@@ -638,10 +588,8 @@
 0.0.0.0 profil-facebook-saya.blogspot.com
 0.0.0.0 pt-instagram.blogspot.com
 0.0.0.0 pub-0cfebde8c0e84b7c8d3ca8168e9e7217.r2.dev
-0.0.0.0 qjou7fghqi.trezorbackend.com
 0.0.0.0 qubetracker.com
 0.0.0.0 r-facebook.blogspot.com
-0.0.0.0 railway.app
 0.0.0.0 rbxprime.vip
 0.0.0.0 recover-paypal-p73809.com
 0.0.0.0 recreate-instagrampage.vercel.app
@@ -710,7 +658,6 @@
 0.0.0.0 support-wallet-ledger-live-login-cd-five.vercel.app
 0.0.0.0 support-wallet-ledger-live-login-cd-lyart.vercel.app
 0.0.0.0 support-wallet-ledger-live-logincdn.vercel.app
-0.0.0.0 support.trezorbackend.com
 0.0.0.0 support.zoom.us.on1.d165.dpdns.org
 0.0.0.0 support.zoom.us.trojan.d165.dpdns.org
 0.0.0.0 support.zoom.us.vless.d165.dpdns.org
@@ -744,10 +691,8 @@
 0.0.0.0 trustwalletindia-beta.vercel.app
 0.0.0.0 tunishopia.tn
 0.0.0.0 twitterkk.com
-0.0.0.0 ty14mp3c9f.trezorbackend.com
 0.0.0.0 undian-whatsapp58.blogspot.com
 0.0.0.0 updata.net.cn
-0.0.0.0 uq0ynn2nta.trezorbackend.com
 0.0.0.0 us-trezr-start.pages.dev
 0.0.0.0 us35zoom.us
 0.0.0.0 usps-vmts.azurewebsites.net
@@ -755,7 +700,6 @@
 0.0.0.0 uspssmartparcellocker.tech
 0.0.0.0 uspsstampcollectors.com
 0.0.0.0 uspstamps.top
-0.0.0.0 uswhjasri7.trezorbackend.com
 0.0.0.0 v0-rebrand-to-coinbase.vercel.app
 0.0.0.0 v0-trezor-suite-website.vercel.app
 0.0.0.0 verify-google-app.netlify.app
@@ -769,6 +713,7 @@
 0.0.0.0 vodafone-business-berlin.store
 0.0.0.0 vpnuse.eu.org
 0.0.0.0 wap--whatsapp.com
+0.0.0.0 wap-bianance.cn
 0.0.0.0 waplusapks.net
 0.0.0.0 wapstatic--whatsapp.com
 0.0.0.0 web-ledger-live-desktop-cdn.typedream.app
@@ -788,6 +733,7 @@
 0.0.0.0 whatsapp.my.canvasite.cn
 0.0.0.0 whatsapp11-cnj.pages.dev
 0.0.0.0 whatsapp724.blogspot.com
+0.0.0.0 whatsappai.co.il
 0.0.0.0 whatsappapk.org
 0.0.0.0 whatsappbusinesscloud.com
 0.0.0.0 whatsappcampaign.online
@@ -801,16 +747,11 @@
 0.0.0.0 windows-ledger-live.typedream.app
 0.0.0.0 winnersvoyagetours.com
 0.0.0.0 wise-transfer.com
-0.0.0.0 wscg45tvro.trezorbackend.com
 0.0.0.0 ww-facebook.blogspot.com
 0.0.0.0 www-uspstracking.com
 0.0.0.0 www.dashboard-netflix-en-us-verification.8-219-97-148.cpanel.site
-0.0.0.0 www.help.trezorbackend.com
 0.0.0.0 www.netflix-dashboard-login.03-022-22-000.cpanel.site
 0.0.0.0 www.netflix-signin-update-payment-secured-billing-mainapp.35-179-33-128.cpanel.site
-0.0.0.0 www.support.trezorbackend.com
-0.0.0.0 www.www.cr.trezorbackend.com
-0.0.0.0 www.www.support.trezorbackend.com
 0.0.0.0 www.www.www.amazon-signin-update-payment-secure-verify-billing-mainsec.8-219-97-148.cpanel.site
 0.0.0.0 www.www.www.dwiylwkp.amazon-signin-update-payment-secure-verify-billing-mainsec.8-219-97-148.cpanel.site
 0.0.0.0 www.www.www.login.microsoftonline-billing-verification-secured-help.8-219-97-148.cpanel.site
@@ -830,8 +771,6 @@
 0.0.0.0 xfinityteamlogin.weebly.com
 0.0.0.0 xfinitywebslogin.weebly.com
 0.0.0.0 xr-amazon.com
-0.0.0.0 xt.trezorbackend.com
-0.0.0.0 y6p9av9e29.trezorbackend.com
 0.0.0.0 yahoo888.xyz
 0.0.0.0 yahool.com.cn
 0.0.0.0 ylpt5-6u4-dpdb-dl6vz-10122026-aa.pages.dev
@@ -841,7 +780,6 @@
 0.0.0.0 zda.com
 0.0.0.0 zellepaycare.github.io
 0.0.0.0 zeta-facebook.blogspot.com
-0.0.0.0 zf.trezorbackend.com
 0.0.0.0 zh-google-chrome.com
 0.0.0.0 zoorm-lives.info
 0.0.0.0 zsoon.eu
