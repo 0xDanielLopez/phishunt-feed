@@ -1,11 +1,12 @@
 # phishunt.io blocklist - plain domain list (Pi-hole compatible)
-# Entries: 778
-# Updated: 2026-12-20T12:17:44Z
+# Entries: 786
+# Updated: 2026-12-20T21:30:50Z
 # License: CC0 1.0
 # Source: https://phishunt.io/blocklist/domains.txt
 # https://phishunt.io
 # Community-reported phishing domains. Use at your own risk.
 
+02-facebook-login-page.vercel.app
 0691323-coinbase.com
 1056804.com
 162574-ledger.com
@@ -18,8 +19,8 @@
 a2zapk.co
 a2zapk.dev
 account-g00gle-docsign-views.com
+account.microsoft.com.go.fivestarpf.com
 acct-goog1e.com
-adawd.top
 add-tx2-kraken.com
 adobegivesthanks.com
 adobeinthepalms.com
@@ -166,6 +167,7 @@ ebay-phone-number.blogspot.com
 ebay-seller-center-managedpayments.vercel.app
 ebayoverseaonline.shop
 ec-apple.com
+eeelivee.site
 email-microsoft.com
 en-trezor-hardware-wallets.pages.dev
 epicgenetics.com
@@ -277,7 +279,6 @@ fedexairline.shop
 fedexsv.com
 fifa-careerpath.com
 find-icloud-app.click
-fivestarpf.com
 fmclassicos.com
 fnamazon.com
 forsakens-crew-teman-facebook.blogspot.com
@@ -298,6 +299,7 @@ google-k12-alert.com
 google1208.com
 google1308.com
 googleapps.lk
+googlecloudportal.com
 googlecloudservices.com
 googlecontacts.email
 googleepkay.com
@@ -410,8 +412,8 @@ itau-cassino.com
 itau-snowy.vercel.app
 itauuruguay.netlify.app
 jayaram0550.github.io
+kategoria-43556.cfd
 kcucoin-login.gitbook.io
-klarna-suprt.zapto.org
 kraken--17att.net
 kraken-cc.com
 kraken-tor.co.com
@@ -444,12 +446,15 @@ login-facebookaccount.blogspot.com
 login-my-facebook.blogspot.com
 login-page-instagram.blogspot.com
 login-page-instagram.vercel.app
+login.microsoft.com.go.fivestarpf.com
+login.microsoftonline.com.go.fivestarpf.com
 lovefive-facebook.blogspot.com
 lulitagood544305gw10tr7g.workers.dev
 ly-facebook.blogspot.com
 m--whatsapp.com
 m-facebookk.com.vn
 m-microsoft.com
+m365.cloud.microsoft.go.fivestarpf.com
 m365cloud-microsoft.com
 m4ntapaset.ink
 ma-amazon.com
@@ -458,6 +463,7 @@ mail.cashapp-account-security-check.165-154-255-254.cpanel.site
 mail.cashapp-secure-account-access.165-154-255-254.cpanel.site
 mail.cashapp-verify-payment-info.165-154-255-254.cpanel.site
 mail.manage-cashapp-accountinformation.165-154-255-254.cpanel.site
+mail.verification-amaz0n-u8aw2.162-222-205-219.cpanel.site
 manage-cashapp-accountinformation.165-154-255-254.cpanel.site
 map-findmy-signin.live
 mb-facebook.blogspot.com
@@ -477,7 +483,6 @@ metamaskemailverification.com
 metamaskeswallet.gitbook.io
 metamaskextensionnn.gitbook.io
 metamaskiologii.gitbook.io
-metamaskrlmxten.gitbook.io
 metamasksdiohrome.gitbook.io
 metamaskuxlogen.gitbook.io
 mi-santander.com
@@ -658,6 +663,7 @@ support-netflix-konto.com
 support-wallet-ledger-live-login-cd-five.vercel.app
 support-wallet-ledger-live-login-cd-lyart.vercel.app
 support-wallet-ledger-live-logincdn.vercel.app
+support.microsoft.com.go.fivestarpf.com
 support.zoom.us.on1.d165.dpdns.org
 support.zoom.us.trojan.d165.dpdns.org
 support.zoom.us.vless.d165.dpdns.org
@@ -675,6 +681,7 @@ temporary.site
 theamazon.vercel.app
 therelayservice.com
 trackingnumbers.org
+trezo-webs.zapier.app
 trezo.shop
 trezoorr--thego.gitbook.io
 trezor---hardwar-wallet.pages.dev
@@ -758,6 +765,7 @@ www.www.www.login.microsoftonline-billing-verification-secured-help.8-219-97-148
 www.www.www.www.appleid-support-security-verify.8-219-97-148.cpanel.site
 www.www.www.www.netflix-dashboard-login.8-219-97-148.cpanel.site
 www.www.www.www.www.appleid-support-security-verify.8-219-97-148.cpanel.site
+wwwroblox.com.pl
 xfinity-106064.square.site
 xfinity-106534.square.site
 xfinityecure.weebly.com

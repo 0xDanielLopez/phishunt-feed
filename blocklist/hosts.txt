@@ -1,11 +1,12 @@
 # phishunt.io blocklist - hosts file format
-# Entries: 778
-# Updated: 2026-12-20T12:19:04Z
+# Entries: 786
+# Updated: 2026-12-20T21:37:31Z
 # License: CC0 1.0
 # Source: https://phishunt.io/blocklist/hosts.txt
 # https://phishunt.io
 # Community-reported phishing domains. Use at your own risk.
 
+0.0.0.0 02-facebook-login-page.vercel.app
 0.0.0.0 0691323-coinbase.com
 0.0.0.0 1056804.com
 0.0.0.0 162574-ledger.com
@@ -18,8 +19,8 @@
 0.0.0.0 a2zapk.co
 0.0.0.0 a2zapk.dev
 0.0.0.0 account-g00gle-docsign-views.com
+0.0.0.0 account.microsoft.com.go.fivestarpf.com
 0.0.0.0 acct-goog1e.com
-0.0.0.0 adawd.top
 0.0.0.0 add-tx2-kraken.com
 0.0.0.0 adobegivesthanks.com
 0.0.0.0 adobeinthepalms.com
@@ -166,6 +167,7 @@
 0.0.0.0 ebay-seller-center-managedpayments.vercel.app
 0.0.0.0 ebayoverseaonline.shop
 0.0.0.0 ec-apple.com
+0.0.0.0 eeelivee.site
 0.0.0.0 email-microsoft.com
 0.0.0.0 en-trezor-hardware-wallets.pages.dev
 0.0.0.0 epicgenetics.com
@@ -277,7 +279,6 @@
 0.0.0.0 fedexsv.com
 0.0.0.0 fifa-careerpath.com
 0.0.0.0 find-icloud-app.click
-0.0.0.0 fivestarpf.com
 0.0.0.0 fmclassicos.com
 0.0.0.0 fnamazon.com
 0.0.0.0 forsakens-crew-teman-facebook.blogspot.com
@@ -298,6 +299,7 @@
 0.0.0.0 google1208.com
 0.0.0.0 google1308.com
 0.0.0.0 googleapps.lk
+0.0.0.0 googlecloudportal.com
 0.0.0.0 googlecloudservices.com
 0.0.0.0 googlecontacts.email
 0.0.0.0 googleepkay.com
@@ -410,8 +412,8 @@
 0.0.0.0 itau-snowy.vercel.app
 0.0.0.0 itauuruguay.netlify.app
 0.0.0.0 jayaram0550.github.io
+0.0.0.0 kategoria-43556.cfd
 0.0.0.0 kcucoin-login.gitbook.io
-0.0.0.0 klarna-suprt.zapto.org
 0.0.0.0 kraken--17att.net
 0.0.0.0 kraken-cc.com
 0.0.0.0 kraken-tor.co.com
@@ -444,12 +446,15 @@
 0.0.0.0 login-my-facebook.blogspot.com
 0.0.0.0 login-page-instagram.blogspot.com
 0.0.0.0 login-page-instagram.vercel.app
+0.0.0.0 login.microsoft.com.go.fivestarpf.com
+0.0.0.0 login.microsoftonline.com.go.fivestarpf.com
 0.0.0.0 lovefive-facebook.blogspot.com
 0.0.0.0 lulitagood544305gw10tr7g.workers.dev
 0.0.0.0 ly-facebook.blogspot.com
 0.0.0.0 m--whatsapp.com
 0.0.0.0 m-facebookk.com.vn
 0.0.0.0 m-microsoft.com
+0.0.0.0 m365.cloud.microsoft.go.fivestarpf.com
 0.0.0.0 m365cloud-microsoft.com
 0.0.0.0 m4ntapaset.ink
 0.0.0.0 ma-amazon.com
@@ -458,6 +463,7 @@
 0.0.0.0 mail.cashapp-secure-account-access.165-154-255-254.cpanel.site
 0.0.0.0 mail.cashapp-verify-payment-info.165-154-255-254.cpanel.site
 0.0.0.0 mail.manage-cashapp-accountinformation.165-154-255-254.cpanel.site
+0.0.0.0 mail.verification-amaz0n-u8aw2.162-222-205-219.cpanel.site
 0.0.0.0 manage-cashapp-accountinformation.165-154-255-254.cpanel.site
 0.0.0.0 map-findmy-signin.live
 0.0.0.0 mb-facebook.blogspot.com
@@ -477,7 +483,6 @@
 0.0.0.0 metamaskeswallet.gitbook.io
 0.0.0.0 metamaskextensionnn.gitbook.io
 0.0.0.0 metamaskiologii.gitbook.io
-0.0.0.0 metamaskrlmxten.gitbook.io
 0.0.0.0 metamasksdiohrome.gitbook.io
 0.0.0.0 metamaskuxlogen.gitbook.io
 0.0.0.0 mi-santander.com
@@ -658,6 +663,7 @@
 0.0.0.0 support-wallet-ledger-live-login-cd-five.vercel.app
 0.0.0.0 support-wallet-ledger-live-login-cd-lyart.vercel.app
 0.0.0.0 support-wallet-ledger-live-logincdn.vercel.app
+0.0.0.0 support.microsoft.com.go.fivestarpf.com
 0.0.0.0 support.zoom.us.on1.d165.dpdns.org
 0.0.0.0 support.zoom.us.trojan.d165.dpdns.org
 0.0.0.0 support.zoom.us.vless.d165.dpdns.org
@@ -675,6 +681,7 @@
 0.0.0.0 theamazon.vercel.app
 0.0.0.0 therelayservice.com
 0.0.0.0 trackingnumbers.org
+0.0.0.0 trezo-webs.zapier.app
 0.0.0.0 trezo.shop
 0.0.0.0 trezoorr--thego.gitbook.io
 0.0.0.0 trezor---hardwar-wallet.pages.dev
@@ -758,6 +765,7 @@
 0.0.0.0 www.www.www.www.appleid-support-security-verify.8-219-97-148.cpanel.site
 0.0.0.0 www.www.www.www.netflix-dashboard-login.8-219-97-148.cpanel.site
 0.0.0.0 www.www.www.www.www.appleid-support-security-verify.8-219-97-148.cpanel.site
+0.0.0.0 wwwroblox.com.pl
 0.0.0.0 xfinity-106064.square.site
 0.0.0.0 xfinity-106534.square.site
 0.0.0.0 xfinityecure.weebly.com
