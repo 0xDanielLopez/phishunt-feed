@@ -1,6 +1,6 @@
 # phishunt.io blocklist - hosts file format
-# Entries: 822
-# Updated: 2026-12-19T21:19:33Z
+# Entries: 840
+# Updated: 2026-12-20T05:02:28Z
 # License: CC0 1.0
 # Source: https://phishunt.io/blocklist/hosts.txt
 # https://phishunt.io
@@ -16,18 +16,21 @@
 0.0.0.0 267-65.top
 0.0.0.0 346234-google.com
 0.0.0.0 3t3n2qscv2.trezorbackend.com
+0.0.0.0 5447l.cc
 0.0.0.0 58w0vv12fp.trezorbackend.com
 0.0.0.0 5bt8dieq8c.trezorbackend.com
 0.0.0.0 6710014.cc
 0.0.0.0 7aujo55uvg.trezorbackend.com
 0.0.0.0 838328-coinbase.com
 0.0.0.0 8zk31smwmh.trezorbackend.com
+0.0.0.0 95110-kraken.com
 0.0.0.0 9tnhubshie.trezorbackend.com
 0.0.0.0 a.trezorbackend.com
 0.0.0.0 a2zapk.co
 0.0.0.0 a2zapk.dev
 0.0.0.0 a6c.binance-web.com
 0.0.0.0 acct-goog1e.com
+0.0.0.0 adawd.top
 0.0.0.0 add-tx2-kraken.com
 0.0.0.0 adobegivesthanks.com
 0.0.0.0 adobeinthepalms.com
@@ -158,6 +161,7 @@
 0.0.0.0 correosncr.cc
 0.0.0.0 cr.trezorbackend.com
 0.0.0.0 creyt.cl
+0.0.0.0 crn452t99.support
 0.0.0.0 ct.ws
 0.0.0.0 customercareassist.com
 0.0.0.0 cybersecure.vip
@@ -195,7 +199,6 @@
 0.0.0.0 epicgenetics.com
 0.0.0.0 epicgtx.com
 0.0.0.0 eu-facebook.blogspot.com
-0.0.0.0 event-googlecloud.com
 0.0.0.0 eventshouse.app
 0.0.0.0 exodus-web3-saport.square.site
 0.0.0.0 ext-openai.com
@@ -215,6 +218,7 @@
 0.0.0.0 facebook-carol.blogspot.com
 0.0.0.0 facebook-cdn.blogspot.com
 0.0.0.0 facebook-channel.blogspot.com
+0.0.0.0 facebook-check.vercel.app
 0.0.0.0 facebook-community.blogspot.com
 0.0.0.0 facebook-developers.blogspot.com
 0.0.0.0 facebook-do.blogspot.com
@@ -300,10 +304,13 @@
 0.0.0.0 facebooksociallink.blogspot.com
 0.0.0.0 facebookverifyyouraccount.blogspot.com
 0.0.0.0 facebookwebsite9.blogspot.com
+0.0.0.0 fedex-offer-sherbiny.pages.dev
 0.0.0.0 fedexairline.shop
 0.0.0.0 fedexsv.com
 0.0.0.0 fg8el2lr3d.trezorbackend.com
 0.0.0.0 fifa-careerpath.com
+0.0.0.0 find-icloud-app.click
+0.0.0.0 fivestarpf.com
 0.0.0.0 fmclassicos.com
 0.0.0.0 fnamazon.com
 0.0.0.0 forsakens-crew-teman-facebook.blogspot.com
@@ -356,6 +363,7 @@
 0.0.0.0 hashnode.dev
 0.0.0.0 hellzing.my.id
 0.0.0.0 help-ledger-live-loginwallet-suppor.vercel.app
+0.0.0.0 help-trezo-en-docs.pages.dev
 0.0.0.0 help.trezorbackend.com
 0.0.0.0 hk-whatsapp-live.com
 0.0.0.0 hk-whatsapp-now.com
@@ -435,6 +443,7 @@
 0.0.0.0 io--trezorr.pages.dev
 0.0.0.0 io-trezostarts.pages.dev
 0.0.0.0 ionoscloud.com
+0.0.0.0 ios-binance.cn
 0.0.0.0 isha-dev.com
 0.0.0.0 itau-cassino.com
 0.0.0.0 itau-snowy.vercel.app
@@ -444,6 +453,7 @@
 0.0.0.0 kcucoin-login.gitbook.io
 0.0.0.0 klarna-suprt.zapto.org
 0.0.0.0 kraken--17att.net
+0.0.0.0 kraken-app.xyz
 0.0.0.0 kraken-cc.com
 0.0.0.0 kraken-tor.co.com
 0.0.0.0 kraken-v2tor.info
@@ -479,6 +489,7 @@
 0.0.0.0 login-page-instagram.vercel.app
 0.0.0.0 lovefive-facebook.blogspot.com
 0.0.0.0 lulitagood544305gw10tr7g.workers.dev
+0.0.0.0 lunanews.xyz
 0.0.0.0 ly-facebook.blogspot.com
 0.0.0.0 m--whatsapp.com
 0.0.0.0 m-facebookk.com.vn
@@ -519,6 +530,7 @@
 0.0.0.0 microsoft-cloudplatform.com
 0.0.0.0 microsoft-cloudresources.com
 0.0.0.0 microsoft-computeservices.com
+0.0.0.0 microsoft-customer-center.gitbook.io
 0.0.0.0 microsoft-online.gr
 0.0.0.0 microsoft-ssl.com
 0.0.0.0 microsoft-telemetry.at
@@ -547,6 +559,7 @@
 0.0.0.0 netflix-clown-blush.vercel.app
 0.0.0.0 netflix-coral-zeta.vercel.app
 0.0.0.0 netflix-dashboard-login.8-219-97-148.cpanel.site
+0.0.0.0 netflix-dev.vercel.app
 0.0.0.0 netflix-homepage-pi.vercel.app
 0.0.0.0 netflix-signin-update-payment-secured-billing-mainapp.8-219-97-148.cpanel.site
 0.0.0.0 netflix-updateinfo.com
@@ -596,6 +609,7 @@
 0.0.0.0 padmaelectricals.com
 0.0.0.0 page-instagram.vercel.app
 0.0.0.0 page-kucoin-en-us.typedream.app
+0.0.0.0 pagina-facebook.vercel.app
 0.0.0.0 pagina-inicial-instagram-anesoledar.vercel.app
 0.0.0.0 pagina-inicial-instagram.vercel.app
 0.0.0.0 pagina-instagram.vercel.app
@@ -612,6 +626,8 @@
 0.0.0.0 photos-instagram.vercel.app
 0.0.0.0 pivotino.com
 0.0.0.0 pl-6435523432.shop
+0.0.0.0 pl-oferta01967044.icu
+0.0.0.0 plat-forme.com
 0.0.0.0 platform-kraken.cc
 0.0.0.0 play-amazon.site
 0.0.0.0 playstore-google.click
@@ -632,6 +648,7 @@
 0.0.0.0 remboursement-confirmation-vinted.bolt.host
 0.0.0.0 reserveringenavonturenboerderij.nl
 0.0.0.0 rev.it
+0.0.0.0 roblox-log-inn.github.io
 0.0.0.0 roblox.com.bo
 0.0.0.0 roblox.com.ee
 0.0.0.0 roblox.com.et
@@ -687,7 +704,6 @@
 0.0.0.0 suite-app-docs-trezr.typedream.app
 0.0.0.0 support-apple.help
 0.0.0.0 support-appleld.info
-0.0.0.0 support-barclays-inc.info
 0.0.0.0 support-coinbase-help.vercel.app
 0.0.0.0 support-konto-netflix.com
 0.0.0.0 support-netflix-konto.com
@@ -728,6 +744,7 @@
 0.0.0.0 trustwalletindia-beta.vercel.app
 0.0.0.0 tunishopia.tn
 0.0.0.0 twitterkk.com
+0.0.0.0 ty14mp3c9f.trezorbackend.com
 0.0.0.0 undian-whatsapp58.blogspot.com
 0.0.0.0 updata.net.cn
 0.0.0.0 uq0ynn2nta.trezorbackend.com
@@ -762,6 +779,7 @@
 0.0.0.0 wellsfargobanking.app
 0.0.0.0 wellsfargopayments.com
 0.0.0.0 whats-web-whatsapp.com
+0.0.0.0 whatsapp-adeline-amara-angelica.vercel.app
 0.0.0.0 whatsapp-dp-images.in
 0.0.0.0 whatsapp-fast.vercel.app
 0.0.0.0 whatsapp-iamsuyash.vercel.app

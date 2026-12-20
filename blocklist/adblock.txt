@@ -1,6 +1,6 @@
 ! phishunt.io blocklist - uBlock Origin / AdGuard filter list
-! Entries: 822
-! Updated: 2026-12-19T21:19:33Z
+! Entries: 840
+! Updated: 2026-12-20T05:02:28Z
 ! License: CC0 1.0
 ! Source: https://phishunt.io/blocklist/adblock.txt
 ! https://phishunt.io
@@ -16,18 +16,21 @@
 ||267-65.top^
 ||346234-google.com^
 ||3t3n2qscv2.trezorbackend.com^
+||5447l.cc^
 ||58w0vv12fp.trezorbackend.com^
 ||5bt8dieq8c.trezorbackend.com^
 ||6710014.cc^
 ||7aujo55uvg.trezorbackend.com^
 ||838328-coinbase.com^
 ||8zk31smwmh.trezorbackend.com^
+||95110-kraken.com^
 ||9tnhubshie.trezorbackend.com^
 ||a.trezorbackend.com^
 ||a2zapk.co^
 ||a2zapk.dev^
 ||a6c.binance-web.com^
 ||acct-goog1e.com^
+||adawd.top^
 ||add-tx2-kraken.com^
 ||adobegivesthanks.com^
 ||adobeinthepalms.com^
@@ -158,6 +161,7 @@
 ||correosncr.cc^
 ||cr.trezorbackend.com^
 ||creyt.cl^
+||crn452t99.support^
 ||ct.ws^
 ||customercareassist.com^
 ||cybersecure.vip^
@@ -195,7 +199,6 @@
 ||epicgenetics.com^
 ||epicgtx.com^
 ||eu-facebook.blogspot.com^
-||event-googlecloud.com^
 ||eventshouse.app^
 ||exodus-web3-saport.square.site^
 ||ext-openai.com^
@@ -215,6 +218,7 @@
 ||facebook-carol.blogspot.com^
 ||facebook-cdn.blogspot.com^
 ||facebook-channel.blogspot.com^
+||facebook-check.vercel.app^
 ||facebook-community.blogspot.com^
 ||facebook-developers.blogspot.com^
 ||facebook-do.blogspot.com^
@@ -300,10 +304,13 @@
 ||facebooksociallink.blogspot.com^
 ||facebookverifyyouraccount.blogspot.com^
 ||facebookwebsite9.blogspot.com^
+||fedex-offer-sherbiny.pages.dev^
 ||fedexairline.shop^
 ||fedexsv.com^
 ||fg8el2lr3d.trezorbackend.com^
 ||fifa-careerpath.com^
+||find-icloud-app.click^
+||fivestarpf.com^
 ||fmclassicos.com^
 ||fnamazon.com^
 ||forsakens-crew-teman-facebook.blogspot.com^
@@ -356,6 +363,7 @@
 ||hashnode.dev^
 ||hellzing.my.id^
 ||help-ledger-live-loginwallet-suppor.vercel.app^
+||help-trezo-en-docs.pages.dev^
 ||help.trezorbackend.com^
 ||hk-whatsapp-live.com^
 ||hk-whatsapp-now.com^
@@ -435,6 +443,7 @@
 ||io--trezorr.pages.dev^
 ||io-trezostarts.pages.dev^
 ||ionoscloud.com^
+||ios-binance.cn^
 ||isha-dev.com^
 ||itau-cassino.com^
 ||itau-snowy.vercel.app^
@@ -444,6 +453,7 @@
 ||kcucoin-login.gitbook.io^
 ||klarna-suprt.zapto.org^
 ||kraken--17att.net^
+||kraken-app.xyz^
 ||kraken-cc.com^
 ||kraken-tor.co.com^
 ||kraken-v2tor.info^
@@ -479,6 +489,7 @@
 ||login-page-instagram.vercel.app^
 ||lovefive-facebook.blogspot.com^
 ||lulitagood544305gw10tr7g.workers.dev^
+||lunanews.xyz^
 ||ly-facebook.blogspot.com^
 ||m--whatsapp.com^
 ||m-facebookk.com.vn^
@@ -519,6 +530,7 @@
 ||microsoft-cloudplatform.com^
 ||microsoft-cloudresources.com^
 ||microsoft-computeservices.com^
+||microsoft-customer-center.gitbook.io^
 ||microsoft-online.gr^
 ||microsoft-ssl.com^
 ||microsoft-telemetry.at^
@@ -547,6 +559,7 @@
 ||netflix-clown-blush.vercel.app^
 ||netflix-coral-zeta.vercel.app^
 ||netflix-dashboard-login.8-219-97-148.cpanel.site^
+||netflix-dev.vercel.app^
 ||netflix-homepage-pi.vercel.app^
 ||netflix-signin-update-payment-secured-billing-mainapp.8-219-97-148.cpanel.site^
 ||netflix-updateinfo.com^
@@ -596,6 +609,7 @@
 ||padmaelectricals.com^
 ||page-instagram.vercel.app^
 ||page-kucoin-en-us.typedream.app^
+||pagina-facebook.vercel.app^
 ||pagina-inicial-instagram-anesoledar.vercel.app^
 ||pagina-inicial-instagram.vercel.app^
 ||pagina-instagram.vercel.app^
@@ -612,6 +626,8 @@
 ||photos-instagram.vercel.app^
 ||pivotino.com^
 ||pl-6435523432.shop^
+||pl-oferta01967044.icu^
+||plat-forme.com^
 ||platform-kraken.cc^
 ||play-amazon.site^
 ||playstore-google.click^
@@ -632,6 +648,7 @@
 ||remboursement-confirmation-vinted.bolt.host^
 ||reserveringenavonturenboerderij.nl^
 ||rev.it^
+||roblox-log-inn.github.io^
 ||roblox.com.bo^
 ||roblox.com.ee^
 ||roblox.com.et^
@@ -687,7 +704,6 @@
 ||suite-app-docs-trezr.typedream.app^
 ||support-apple.help^
 ||support-appleld.info^
-||support-barclays-inc.info^
 ||support-coinbase-help.vercel.app^
 ||support-konto-netflix.com^
 ||support-netflix-konto.com^
@@ -728,6 +744,7 @@
 ||trustwalletindia-beta.vercel.app^
 ||tunishopia.tn^
 ||twitterkk.com^
+||ty14mp3c9f.trezorbackend.com^
 ||undian-whatsapp58.blogspot.com^
 ||updata.net.cn^
 ||uq0ynn2nta.trezorbackend.com^
@@ -762,6 +779,7 @@
 ||wellsfargobanking.app^
 ||wellsfargopayments.com^
 ||whats-web-whatsapp.com^
+||whatsapp-adeline-amara-angelica.vercel.app^
 ||whatsapp-dp-images.in^
 ||whatsapp-fast.vercel.app^
 ||whatsapp-iamsuyash.vercel.app^
