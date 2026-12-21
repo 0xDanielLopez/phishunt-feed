@@ -1,0 +1,43 @@
+{
+ "date": "2026-12-21",
+ "updated": "2026-12-21T05:42:04Z",
+ "source": "https://phishunt.io/feed.txt",
+ "license": "CC0-1.0",
+ "counts": {
+  "added": 15,
+  "removed": 14
+ },
+ "added": [
+  "http://xfinity-signin-page-102500.weeblysite.com",
+  "https://18471-icloud.com",
+  "https://45103-icloud.com",
+  "https://amaz0n.com-verification-need-update.162-222-205-219.cpanel.site",
+  "https://amaz0n.com-verification-need-updateam4r.162-222-205-219.cpanel.site",
+  "https://amaz0n.com-verification-need-updateouay.162-222-205-219.cpanel.site",
+  "https://amazon-shopping-website.vercel.app",
+  "https://facebookaccount.net",
+  "https://from.bride-whatsapp.com.cn",
+  "https://google-accounts-support.com",
+  "https://paypal-sicherheits-check.com",
+  "https://roblox.com.tl/users/948806420/profile",
+  "https://seurespana2.wpenginepowered.com",
+  "https://verification-amaz0n-u8aw2.162-222-205-219.cpanel.site",
+  "https://whatsapp.libreriavidalatam.tech/login"
+ ],
+ "removed": [
+  "http://microsoft-cloudinfra.com",
+  "http://microsoft-cloudresources.com",
+  "http://microsoft-computeservices.com",
+  "http://microsoft-virtualcompute.com",
+  "http://microsoft-virtualservers.com",
+  "http://microsoft-vpshosting.com",
+  "http://winnersvoyagetours.com/Adobe_Installer.html",
+  "https://accounts.google.a.eeelivee.site",
+  "https://akalabar.com.br/securedocs/open.adobe.html",
+  "https://mail.cashapp-account-recovery-verify.165-154-255-254.cpanel.site",
+  "https://microsoft-cloudplatform.com",
+  "https://ouegw.org.cn",
+  "https://russia-icloud.com",
+  "https://youtube-accounts.google.a.eeelivee.site"
+ ]
+}

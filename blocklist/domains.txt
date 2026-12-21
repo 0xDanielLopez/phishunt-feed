@@ -1,6 +1,6 @@
 # phishunt.io blocklist - plain domain list (Pi-hole compatible)
-# Entries: 786
-# Updated: 2026-12-20T21:30:50Z
+# Entries: 787
+# Updated: 2026-12-21T05:30:49Z
 # License: CC0 1.0
 # Source: https://phishunt.io/blocklist/domains.txt
 # https://phishunt.io
@@ -10,10 +10,12 @@
 0691323-coinbase.com
 1056804.com
 162574-ledger.com
+18471-icloud.com
 19349144-coinbase.com
 1lets3.com
 2017-facebook.blogspot.com
 267-65.top
+45103-icloud.com
 6710014.cc
 838328-coinbase.com
 a2zapk.co
@@ -26,17 +28,20 @@ adobegivesthanks.com
 adobeinthepalms.com
 afkmacro.com
 agentforce.cc
-akalabar.com.br
 alibabamobaile.ir
 alibabatradeonline.com
 all-music-spotify-vnzx.netlify.app
 allegro.works
+amaz0n.com-verification-need-update.162-222-205-219.cpanel.site
+amaz0n.com-verification-need-updateam4r.162-222-205-219.cpanel.site
+amaz0n.com-verification-need-updateouay.162-222-205-219.cpanel.site
 amazon-game-online.life
 amazon-harshdeep.vercel.app
 amazon-order-827b23.netlify.app
 amazon-order-service.us
 amazon-publishers.co
 amazon-section-opal.vercel.app
+amazon-shopping-website.vercel.app
 amazon-slot.live
 amazon-slots.buzz
 amazon-slots.digital
@@ -97,6 +102,7 @@ bradescodigital-american.express
 bradesconvitecenturion.com
 bradescoprincipalinvestimentos.com
 brasil-facebook.blogspot.com
+bride-whatsapp.com.cn
 buscarmi-icloud.app
 canadadaddadadadaa.github.io
 case-1346247-coinbase.com
@@ -138,6 +144,7 @@ colemancarlo418htj2.workers.dev
 com-microsoft-onedrive.ca
 com-microsoftonline-ondrive.ca
 com-onedrive-folder.com
+com.tl
 comcast-one.weebly.com
 comcastupdate1b.weebly.com
 comcastxfinity6467.weebly.com
@@ -167,7 +174,6 @@ ebay-phone-number.blogspot.com
 ebay-seller-center-managedpayments.vercel.app
 ebayoverseaonline.shop
 ec-apple.com
-eeelivee.site
 email-microsoft.com
 en-trezor-hardware-wallets.pages.dev
 epicgenetics.com
@@ -242,6 +248,7 @@ facebook-vu.blogspot.com
 facebook-xi-coral.vercel.app
 facebook1019key.blogspot.com
 facebook24-facebook.blogspot.com
+facebookaccount.net
 facebookaccountsmanager.blogspot.com
 facebookbfacebook.blogspot.com
 facebookctf.vercel.app
@@ -289,6 +296,7 @@ ggzh-google.com.cn
 glovonetwork.com
 gls-protect.pro
 goku8.workers.dev
+google-accounts-support.com
 google-advertising.co.za
 google-alerter.com
 google-amazon-tesla.com
@@ -437,6 +445,7 @@ ledger-live-download-sso-conect.typedream.app
 ledger-live-login-web.square.site
 ledzer-live.square.site
 leia-santander.vercel.app
+libreriavidalatam.tech
 livepackagetracking.com
 lobster-cloud.com
 log-in-facebook.blogspot.com
@@ -458,7 +467,6 @@ m365.cloud.microsoft.go.fivestarpf.com
 m365cloud-microsoft.com
 m4ntapaset.ink
 ma-amazon.com
-mail.cashapp-account-recovery-verify.165-154-255-254.cpanel.site
 mail.cashapp-account-security-check.165-154-255-254.cpanel.site
 mail.cashapp-secure-account-access.165-154-255-254.cpanel.site
 mail.cashapp-verify-payment-info.165-154-255-254.cpanel.site
@@ -487,17 +495,10 @@ metamasksdiohrome.gitbook.io
 metamaskuxlogen.gitbook.io
 mi-santander.com
 microsoft-alerts.org
-microsoft-cloudinfra.com
-microsoft-cloudplatform.com
-microsoft-cloudresources.com
-microsoft-computeservices.com
 microsoft-customer-center.gitbook.io
 microsoft-online.gr
 microsoft-ssl.com
 microsoft-telemetry.at
-microsoft-virtualcompute.com
-microsoft-virtualservers.com
-microsoft-vpshosting.com
 microsoft0117.vercel.app
 microsoft365businessbasic.com
 microsoft365updates.com
@@ -557,7 +558,6 @@ openseavxr.vercel.app
 oreon.sbs
 orientethanol.com
 ossama-instagram.vercel.app
-ouegw.org.cn
 outlook-mailer.com
 outlook-notifications.com
 outlook1.cc
@@ -573,6 +573,7 @@ pagina-instagram.vercel.app
 paykmc.com
 paypal-com-aspi-dll.us
 paypal-password.blogspot.com
+paypal-sicherheits-check.com
 paypal-support-portal.com
 paypal-verify.vercel.app
 paypalcorp.blogspot.com
@@ -613,7 +614,6 @@ roblox.com.sy
 rodjagalli.com
 rricrosoft-offices.org
 ruddycruzc.github.io
-russia-icloud.com
 sa-onedrive.com
 sagers.com
 samplel-ks6yxvur5-instagramm.vercel.app
@@ -629,6 +629,7 @@ securedsupport-coinbase.com
 securelinkvault.com
 service-microsoft.info
 seur-paquete.zapto.org
+seurespana2.wpenginepowered.com
 seurexpress.wpenginepowered.com
 sexy-whatsapp.blogspot.com
 sign-in-to-xfinity-7653.weebly.com
@@ -709,6 +710,7 @@ uspsstampcollectors.com
 uspstamps.top
 v0-rebrand-to-coinbase.vercel.app
 v0-trezor-suite-website.vercel.app
+verification-amaz0n-u8aw2.162-222-205-219.cpanel.site
 verify-google-app.netlify.app
 verify-instagram-account.vercel.app
 verifytoken.com
@@ -752,7 +754,6 @@ whatsappwebred.blogspot.com
 whatsappwebtop.blogspot.com
 whatsappzen.com
 windows-ledger-live.typedream.app
-winnersvoyagetours.com
 wise-transfer.com
 ww-facebook.blogspot.com
 www-uspstracking.com

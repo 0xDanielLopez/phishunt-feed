@@ -1,6 +1,6 @@
 # phishunt.io blocklist - hosts file format
-# Entries: 786
-# Updated: 2026-12-20T21:37:31Z
+# Entries: 787
+# Updated: 2026-12-21T05:42:03Z
 # License: CC0 1.0
 # Source: https://phishunt.io/blocklist/hosts.txt
 # https://phishunt.io
@@ -10,10 +10,12 @@
 0.0.0.0 0691323-coinbase.com
 0.0.0.0 1056804.com
 0.0.0.0 162574-ledger.com
+0.0.0.0 18471-icloud.com
 0.0.0.0 19349144-coinbase.com
 0.0.0.0 1lets3.com
 0.0.0.0 2017-facebook.blogspot.com
 0.0.0.0 267-65.top
+0.0.0.0 45103-icloud.com
 0.0.0.0 6710014.cc
 0.0.0.0 838328-coinbase.com
 0.0.0.0 a2zapk.co
@@ -26,17 +28,20 @@
 0.0.0.0 adobeinthepalms.com
 0.0.0.0 afkmacro.com
 0.0.0.0 agentforce.cc
-0.0.0.0 akalabar.com.br
 0.0.0.0 alibabamobaile.ir
 0.0.0.0 alibabatradeonline.com
 0.0.0.0 all-music-spotify-vnzx.netlify.app
 0.0.0.0 allegro.works
+0.0.0.0 amaz0n.com-verification-need-update.162-222-205-219.cpanel.site
+0.0.0.0 amaz0n.com-verification-need-updateam4r.162-222-205-219.cpanel.site
+0.0.0.0 amaz0n.com-verification-need-updateouay.162-222-205-219.cpanel.site
 0.0.0.0 amazon-game-online.life
 0.0.0.0 amazon-harshdeep.vercel.app
 0.0.0.0 amazon-order-827b23.netlify.app
 0.0.0.0 amazon-order-service.us
 0.0.0.0 amazon-publishers.co
 0.0.0.0 amazon-section-opal.vercel.app
+0.0.0.0 amazon-shopping-website.vercel.app
 0.0.0.0 amazon-slot.live
 0.0.0.0 amazon-slots.buzz
 0.0.0.0 amazon-slots.digital
@@ -97,6 +102,7 @@
 0.0.0.0 bradesconvitecenturion.com
 0.0.0.0 bradescoprincipalinvestimentos.com
 0.0.0.0 brasil-facebook.blogspot.com
+0.0.0.0 bride-whatsapp.com.cn
 0.0.0.0 buscarmi-icloud.app
 0.0.0.0 canadadaddadadadaa.github.io
 0.0.0.0 case-1346247-coinbase.com
@@ -138,6 +144,7 @@
 0.0.0.0 com-microsoft-onedrive.ca
 0.0.0.0 com-microsoftonline-ondrive.ca
 0.0.0.0 com-onedrive-folder.com
+0.0.0.0 com.tl
 0.0.0.0 comcast-one.weebly.com
 0.0.0.0 comcastupdate1b.weebly.com
 0.0.0.0 comcastxfinity6467.weebly.com
@@ -167,7 +174,6 @@
 0.0.0.0 ebay-seller-center-managedpayments.vercel.app
 0.0.0.0 ebayoverseaonline.shop
 0.0.0.0 ec-apple.com
-0.0.0.0 eeelivee.site
 0.0.0.0 email-microsoft.com
 0.0.0.0 en-trezor-hardware-wallets.pages.dev
 0.0.0.0 epicgenetics.com
@@ -242,6 +248,7 @@
 0.0.0.0 facebook-xi-coral.vercel.app
 0.0.0.0 facebook1019key.blogspot.com
 0.0.0.0 facebook24-facebook.blogspot.com
+0.0.0.0 facebookaccount.net
 0.0.0.0 facebookaccountsmanager.blogspot.com
 0.0.0.0 facebookbfacebook.blogspot.com
 0.0.0.0 facebookctf.vercel.app
@@ -289,6 +296,7 @@
 0.0.0.0 glovonetwork.com
 0.0.0.0 gls-protect.pro
 0.0.0.0 goku8.workers.dev
+0.0.0.0 google-accounts-support.com
 0.0.0.0 google-advertising.co.za
 0.0.0.0 google-alerter.com
 0.0.0.0 google-amazon-tesla.com
@@ -437,6 +445,7 @@
 0.0.0.0 ledger-live-login-web.square.site
 0.0.0.0 ledzer-live.square.site
 0.0.0.0 leia-santander.vercel.app
+0.0.0.0 libreriavidalatam.tech
 0.0.0.0 livepackagetracking.com
 0.0.0.0 lobster-cloud.com
 0.0.0.0 log-in-facebook.blogspot.com
@@ -458,7 +467,6 @@
 0.0.0.0 m365cloud-microsoft.com
 0.0.0.0 m4ntapaset.ink
 0.0.0.0 ma-amazon.com
-0.0.0.0 mail.cashapp-account-recovery-verify.165-154-255-254.cpanel.site
 0.0.0.0 mail.cashapp-account-security-check.165-154-255-254.cpanel.site
 0.0.0.0 mail.cashapp-secure-account-access.165-154-255-254.cpanel.site
 0.0.0.0 mail.cashapp-verify-payment-info.165-154-255-254.cpanel.site
@@ -487,17 +495,10 @@
 0.0.0.0 metamaskuxlogen.gitbook.io
 0.0.0.0 mi-santander.com
 0.0.0.0 microsoft-alerts.org
-0.0.0.0 microsoft-cloudinfra.com
-0.0.0.0 microsoft-cloudplatform.com
-0.0.0.0 microsoft-cloudresources.com
-0.0.0.0 microsoft-computeservices.com
 0.0.0.0 microsoft-customer-center.gitbook.io
 0.0.0.0 microsoft-online.gr
 0.0.0.0 microsoft-ssl.com
 0.0.0.0 microsoft-telemetry.at
-0.0.0.0 microsoft-virtualcompute.com
-0.0.0.0 microsoft-virtualservers.com
-0.0.0.0 microsoft-vpshosting.com
 0.0.0.0 microsoft0117.vercel.app
 0.0.0.0 microsoft365businessbasic.com
 0.0.0.0 microsoft365updates.com
@@ -557,7 +558,6 @@
 0.0.0.0 oreon.sbs
 0.0.0.0 orientethanol.com
 0.0.0.0 ossama-instagram.vercel.app
-0.0.0.0 ouegw.org.cn
 0.0.0.0 outlook-mailer.com
 0.0.0.0 outlook-notifications.com
 0.0.0.0 outlook1.cc
@@ -573,6 +573,7 @@
 0.0.0.0 paykmc.com
 0.0.0.0 paypal-com-aspi-dll.us
 0.0.0.0 paypal-password.blogspot.com
+0.0.0.0 paypal-sicherheits-check.com
 0.0.0.0 paypal-support-portal.com
 0.0.0.0 paypal-verify.vercel.app
 0.0.0.0 paypalcorp.blogspot.com
@@ -613,7 +614,6 @@
 0.0.0.0 rodjagalli.com
 0.0.0.0 rricrosoft-offices.org
 0.0.0.0 ruddycruzc.github.io
-0.0.0.0 russia-icloud.com
 0.0.0.0 sa-onedrive.com
 0.0.0.0 sagers.com
 0.0.0.0 samplel-ks6yxvur5-instagramm.vercel.app
@@ -629,6 +629,7 @@
 0.0.0.0 securelinkvault.com
 0.0.0.0 service-microsoft.info
 0.0.0.0 seur-paquete.zapto.org
+0.0.0.0 seurespana2.wpenginepowered.com
 0.0.0.0 seurexpress.wpenginepowered.com
 0.0.0.0 sexy-whatsapp.blogspot.com
 0.0.0.0 sign-in-to-xfinity-7653.weebly.com
@@ -709,6 +710,7 @@
 0.0.0.0 uspstamps.top
 0.0.0.0 v0-rebrand-to-coinbase.vercel.app
 0.0.0.0 v0-trezor-suite-website.vercel.app
+0.0.0.0 verification-amaz0n-u8aw2.162-222-205-219.cpanel.site
 0.0.0.0 verify-google-app.netlify.app
 0.0.0.0 verify-instagram-account.vercel.app
 0.0.0.0 verifytoken.com
@@ -752,7 +754,6 @@
 0.0.0.0 whatsappwebtop.blogspot.com
 0.0.0.0 whatsappzen.com
 0.0.0.0 windows-ledger-live.typedream.app
-0.0.0.0 winnersvoyagetours.com
 0.0.0.0 wise-transfer.com
 0.0.0.0 ww-facebook.blogspot.com
 0.0.0.0 www-uspstracking.com
