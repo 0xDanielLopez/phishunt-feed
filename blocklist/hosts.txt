@@ -1,6 +1,6 @@
 # phishunt.io blocklist - hosts file format
-# Entries: 787
-# Updated: 2026-12-21T05:42:03Z
+# Entries: 752
+# Updated: 2026-12-21T15:25:10Z
 # License: CC0 1.0
 # Source: https://phishunt.io/blocklist/hosts.txt
 # https://phishunt.io
@@ -10,18 +10,14 @@
 0.0.0.0 0691323-coinbase.com
 0.0.0.0 1056804.com
 0.0.0.0 162574-ledger.com
-0.0.0.0 18471-icloud.com
 0.0.0.0 19349144-coinbase.com
 0.0.0.0 1lets3.com
 0.0.0.0 2017-facebook.blogspot.com
 0.0.0.0 267-65.top
-0.0.0.0 45103-icloud.com
-0.0.0.0 6710014.cc
 0.0.0.0 838328-coinbase.com
 0.0.0.0 a2zapk.co
 0.0.0.0 a2zapk.dev
 0.0.0.0 account-g00gle-docsign-views.com
-0.0.0.0 account.microsoft.com.go.fivestarpf.com
 0.0.0.0 acct-goog1e.com
 0.0.0.0 add-tx2-kraken.com
 0.0.0.0 adobegivesthanks.com
@@ -54,6 +50,7 @@
 0.0.0.0 apple-cl0ud.com
 0.0.0.0 appleid-icloudmac.com
 0.0.0.0 appleinc-support.info
+0.0.0.0 application-coinbase.com
 0.0.0.0 appweb-wetransfer-assurances.world
 0.0.0.0 aramazon.yachts
 0.0.0.0 arbisoft.pk
@@ -61,7 +58,6 @@
 0.0.0.0 asso-entrautres.fr
 0.0.0.0 att-mail-108282.square.site
 0.0.0.0 att-mail-com-110087.square.site
-0.0.0.0 attmail8566575.weebly.com
 0.0.0.0 attmailerupdate-108544.square.site
 0.0.0.0 authaccess-control.com
 0.0.0.0 avaturefed.net
@@ -89,6 +85,7 @@
 0.0.0.0 binanceuz.co
 0.0.0.0 binancewallett.blogspot.com
 0.0.0.0 binancezhongwenguanwangdd.org.cn
+0.0.0.0 bluewinggallery.com
 0.0.0.0 bncs.co.mz
 0.0.0.0 bnext.es
 0.0.0.0 boost-coinbase-verify.firebaseapp.com
@@ -96,13 +93,11 @@
 0.0.0.0 bradesco-conviteprincipal.com
 0.0.0.0 bradesco-netempresa.digital
 0.0.0.0 bradesco-principalconvite.world
-0.0.0.0 bradescochat.com
 0.0.0.0 bradescoconviteblackclub.world
 0.0.0.0 bradescodigital-american.express
 0.0.0.0 bradesconvitecenturion.com
 0.0.0.0 bradescoprincipalinvestimentos.com
 0.0.0.0 brasil-facebook.blogspot.com
-0.0.0.0 bride-whatsapp.com.cn
 0.0.0.0 buscarmi-icloud.app
 0.0.0.0 canadadaddadadadaa.github.io
 0.0.0.0 case-1346247-coinbase.com
@@ -114,6 +109,7 @@
 0.0.0.0 centre-google.com
 0.0.0.0 chat-whatsapp-phi.vercel.app
 0.0.0.0 chatgpt-breaf.com
+0.0.0.0 chatgpt-gcp.com
 0.0.0.0 chatgpt-vwas-us.com
 0.0.0.0 chatgptown.cn
 0.0.0.0 chatgptuser.cloud
@@ -141,13 +137,11 @@
 0.0.0.0 coinbasewalletsupport.vercel.app
 0.0.0.0 coinbaseweb3wallet.com
 0.0.0.0 colemancarlo418htj2.workers.dev
+0.0.0.0 com-login.cc
 0.0.0.0 com-microsoft-onedrive.ca
 0.0.0.0 com-microsoftonline-ondrive.ca
 0.0.0.0 com-onedrive-folder.com
 0.0.0.0 com.tl
-0.0.0.0 comcast-one.weebly.com
-0.0.0.0 comcastupdate1b.weebly.com
-0.0.0.0 comcastxfinity6467.weebly.com
 0.0.0.0 connect-trezorr-io-start-us.pages.dev
 0.0.0.0 correosncr.cc
 0.0.0.0 creyt.cl
@@ -293,7 +287,6 @@
 0.0.0.0 fwh.is
 0.0.0.0 gestorweb.cl
 0.0.0.0 ggzh-google.com.cn
-0.0.0.0 glovonetwork.com
 0.0.0.0 gls-protect.pro
 0.0.0.0 goku8.workers.dev
 0.0.0.0 google-accounts-support.com
@@ -345,7 +338,6 @@
 0.0.0.0 hotmail-two.vercel.app
 0.0.0.0 hotmail666.com
 0.0.0.0 hsbc-sec.com
-0.0.0.0 hsbcnetlivechathelp.com
 0.0.0.0 hsbcukswift.net
 0.0.0.0 ic1oud-id.click
 0.0.0.0 icloud-a-in.com
@@ -414,13 +406,10 @@
 0.0.0.0 io--trezorr.pages.dev
 0.0.0.0 io-trezostarts.pages.dev
 0.0.0.0 ionoscloud.com
-0.0.0.0 ios-binance.cn
 0.0.0.0 isha-dev.com
 0.0.0.0 itau-cassino.com
 0.0.0.0 itau-snowy.vercel.app
-0.0.0.0 itauuruguay.netlify.app
 0.0.0.0 jayaram0550.github.io
-0.0.0.0 kategoria-43556.cfd
 0.0.0.0 kcucoin-login.gitbook.io
 0.0.0.0 kraken--17att.net
 0.0.0.0 kraken-cc.com
@@ -440,7 +429,6 @@
 0.0.0.0 kucoinspro.com
 0.0.0.0 ld-icloud.com
 0.0.0.0 ld-icloud.info
-0.0.0.0 ledger-live-desktop.square.site
 0.0.0.0 ledger-live-download-sso-conect.typedream.app
 0.0.0.0 ledger-live-login-web.square.site
 0.0.0.0 ledzer-live.square.site
@@ -455,15 +443,12 @@
 0.0.0.0 login-my-facebook.blogspot.com
 0.0.0.0 login-page-instagram.blogspot.com
 0.0.0.0 login-page-instagram.vercel.app
-0.0.0.0 login.microsoft.com.go.fivestarpf.com
-0.0.0.0 login.microsoftonline.com.go.fivestarpf.com
 0.0.0.0 lovefive-facebook.blogspot.com
 0.0.0.0 lulitagood544305gw10tr7g.workers.dev
 0.0.0.0 ly-facebook.blogspot.com
 0.0.0.0 m--whatsapp.com
 0.0.0.0 m-facebookk.com.vn
 0.0.0.0 m-microsoft.com
-0.0.0.0 m365.cloud.microsoft.go.fivestarpf.com
 0.0.0.0 m365cloud-microsoft.com
 0.0.0.0 m4ntapaset.ink
 0.0.0.0 ma-amazon.com
@@ -541,11 +526,6 @@
 0.0.0.0 network-facebook.blogspot.com
 0.0.0.0 new-netflix-eight.vercel.app
 0.0.0.0 noreply-icloud.app
-0.0.0.0 oauthe-xfinity-comm.weebly.com
-0.0.0.0 oauthe-xfinity-coms.weebly.com
-0.0.0.0 oauthe-xfinity.weebly.com
-0.0.0.0 oauthe-xfinitymailers.weebly.com
-0.0.0.0 oauthes-xfinity.weebly.com
 0.0.0.0 office365licensingsupport.com
 0.0.0.0 onedrive-live-shared-folder-attachment-microsoft365.com
 0.0.0.0 onedrive.business
@@ -574,7 +554,6 @@
 0.0.0.0 paypal-com-aspi-dll.us
 0.0.0.0 paypal-password.blogspot.com
 0.0.0.0 paypal-sicherheits-check.com
-0.0.0.0 paypal-support-portal.com
 0.0.0.0 paypal-verify.vercel.app
 0.0.0.0 paypalcorp.blogspot.com
 0.0.0.0 paypall.shop
@@ -624,28 +603,25 @@
 0.0.0.0 schubert-kamphausen.de
 0.0.0.0 search.er.in
 0.0.0.0 secure-inbox.com
-0.0.0.0 secure-paypal.netlify.app
 0.0.0.0 securedsupport-coinbase.com
 0.0.0.0 securelinkvault.com
 0.0.0.0 service-microsoft.info
-0.0.0.0 seur-paquete.zapto.org
 0.0.0.0 seurespana2.wpenginepowered.com
 0.0.0.0 seurexpress.wpenginepowered.com
 0.0.0.0 sexy-whatsapp.blogspot.com
-0.0.0.0 sign-in-to-xfinity-7653.weebly.com
 0.0.0.0 signin-myspace.com
 0.0.0.0 sk-facebook.blogspot.com
 0.0.0.0 smallflyingarts.net
 0.0.0.0 spotify-client-beta.vercel.app
 0.0.0.0 spotify-ggx2.onrender.com
 0.0.0.0 spotify-login-teal.vercel.app
+0.0.0.0 spotify-prasum.netlify.app
 0.0.0.0 spotifybd.netlify.app
 0.0.0.0 spotifycareerswebsite.com
 0.0.0.0 spotifypremium.sh
 0.0.0.0 spotifypremiumapk.pk
 0.0.0.0 spotifypremiummodapk.com.co
 0.0.0.0 spotifypremiumz.net
-0.0.0.0 spotifyprimiumapk.com
 0.0.0.0 sslip.io
 0.0.0.0 sso-auth-login.net
 0.0.0.0 start-faq-trezr.pages.dev
@@ -664,7 +640,6 @@
 0.0.0.0 support-wallet-ledger-live-login-cd-five.vercel.app
 0.0.0.0 support-wallet-ledger-live-login-cd-lyart.vercel.app
 0.0.0.0 support-wallet-ledger-live-logincdn.vercel.app
-0.0.0.0 support.microsoft.com.go.fivestarpf.com
 0.0.0.0 support.zoom.us.on1.d165.dpdns.org
 0.0.0.0 support.zoom.us.trojan.d165.dpdns.org
 0.0.0.0 support.zoom.us.vless.d165.dpdns.org
@@ -690,6 +665,7 @@
 0.0.0.0 trezor-eo-startd.pages.dev
 0.0.0.0 trezor-io--guide-us.pages.dev
 0.0.0.0 trezorguide.vercel.app
+0.0.0.0 trezorsecurityreport.live
 0.0.0.0 trezorsuite-app.gitbook.io
 0.0.0.0 truegamefishing.com
 0.0.0.0 trust-wallet-eligibility.vercel.app
@@ -722,9 +698,9 @@
 0.0.0.0 vodafone-business-berlin.store
 0.0.0.0 vpnuse.eu.org
 0.0.0.0 wap--whatsapp.com
-0.0.0.0 wap-bianance.cn
 0.0.0.0 waplusapks.net
 0.0.0.0 wapstatic--whatsapp.com
+0.0.0.0 wasmer.app
 0.0.0.0 web-ledger-live-desktop-cdn.typedream.app
 0.0.0.0 web-trezor-io-start-us.vercel.app
 0.0.0.0 webaccess-alert.com
@@ -767,18 +743,7 @@
 0.0.0.0 www.www.www.www.netflix-dashboard-login.8-219-97-148.cpanel.site
 0.0.0.0 www.www.www.www.www.appleid-support-security-verify.8-219-97-148.cpanel.site
 0.0.0.0 wwwroblox.com.pl
-0.0.0.0 xfinity-106064.square.site
-0.0.0.0 xfinity-106534.square.site
-0.0.0.0 xfinityecure.weebly.com
 0.0.0.0 xfinityinfoltdorgltd.weebly.com
-0.0.0.0 xfinityjiiiuriur.weebly.com
-0.0.0.0 xfinityloggingin.weebly.com
-0.0.0.0 xfinitymailogs.weebly.com
-0.0.0.0 xfinitysee.weebly.com
-0.0.0.0 xfinityser67789.weebly.com
-0.0.0.0 xfinityteamhelper.weebly.com
-0.0.0.0 xfinityteamlogin.weebly.com
-0.0.0.0 xfinitywebslogin.weebly.com
 0.0.0.0 xr-amazon.com
 0.0.0.0 yahoo888.xyz
 0.0.0.0 yahool.com.cn

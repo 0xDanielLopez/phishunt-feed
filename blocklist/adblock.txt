@@ -1,6 +1,6 @@
 ! phishunt.io blocklist - uBlock Origin / AdGuard filter list
-! Entries: 787
-! Updated: 2026-12-21T05:42:04Z
+! Entries: 752
+! Updated: 2026-12-21T15:17:51Z
 ! License: CC0 1.0
 ! Source: https://phishunt.io/blocklist/adblock.txt
 ! https://phishunt.io
@@ -10,18 +10,14 @@
 ||0691323-coinbase.com^
 ||1056804.com^
 ||162574-ledger.com^
-||18471-icloud.com^
 ||19349144-coinbase.com^
 ||1lets3.com^
 ||2017-facebook.blogspot.com^
 ||267-65.top^
-||45103-icloud.com^
-||6710014.cc^
 ||838328-coinbase.com^
 ||a2zapk.co^
 ||a2zapk.dev^
 ||account-g00gle-docsign-views.com^
-||account.microsoft.com.go.fivestarpf.com^
 ||acct-goog1e.com^
 ||add-tx2-kraken.com^
 ||adobegivesthanks.com^
@@ -54,6 +50,7 @@
 ||apple-cl0ud.com^
 ||appleid-icloudmac.com^
 ||appleinc-support.info^
+||application-coinbase.com^
 ||appweb-wetransfer-assurances.world^
 ||aramazon.yachts^
 ||arbisoft.pk^
@@ -61,7 +58,6 @@
 ||asso-entrautres.fr^
 ||att-mail-108282.square.site^
 ||att-mail-com-110087.square.site^
-||attmail8566575.weebly.com^
 ||attmailerupdate-108544.square.site^
 ||authaccess-control.com^
 ||avaturefed.net^
@@ -89,6 +85,7 @@
 ||binanceuz.co^
 ||binancewallett.blogspot.com^
 ||binancezhongwenguanwangdd.org.cn^
+||bluewinggallery.com^
 ||bncs.co.mz^
 ||bnext.es^
 ||boost-coinbase-verify.firebaseapp.com^
@@ -96,13 +93,11 @@
 ||bradesco-conviteprincipal.com^
 ||bradesco-netempresa.digital^
 ||bradesco-principalconvite.world^
-||bradescochat.com^
 ||bradescoconviteblackclub.world^
 ||bradescodigital-american.express^
 ||bradesconvitecenturion.com^
 ||bradescoprincipalinvestimentos.com^
 ||brasil-facebook.blogspot.com^
-||bride-whatsapp.com.cn^
 ||buscarmi-icloud.app^
 ||canadadaddadadadaa.github.io^
 ||case-1346247-coinbase.com^
@@ -114,6 +109,7 @@
 ||centre-google.com^
 ||chat-whatsapp-phi.vercel.app^
 ||chatgpt-breaf.com^
+||chatgpt-gcp.com^
 ||chatgpt-vwas-us.com^
 ||chatgptown.cn^
 ||chatgptuser.cloud^
@@ -141,13 +137,11 @@
 ||coinbasewalletsupport.vercel.app^
 ||coinbaseweb3wallet.com^
 ||colemancarlo418htj2.workers.dev^
+||com-login.cc^
 ||com-microsoft-onedrive.ca^
 ||com-microsoftonline-ondrive.ca^
 ||com-onedrive-folder.com^
 ||com.tl^
-||comcast-one.weebly.com^
-||comcastupdate1b.weebly.com^
-||comcastxfinity6467.weebly.com^
 ||connect-trezorr-io-start-us.pages.dev^
 ||correosncr.cc^
 ||creyt.cl^
@@ -293,7 +287,6 @@
 ||fwh.is^
 ||gestorweb.cl^
 ||ggzh-google.com.cn^
-||glovonetwork.com^
 ||gls-protect.pro^
 ||goku8.workers.dev^
 ||google-accounts-support.com^
@@ -345,7 +338,6 @@
 ||hotmail-two.vercel.app^
 ||hotmail666.com^
 ||hsbc-sec.com^
-||hsbcnetlivechathelp.com^
 ||hsbcukswift.net^
 ||ic1oud-id.click^
 ||icloud-a-in.com^
@@ -414,13 +406,10 @@
 ||io--trezorr.pages.dev^
 ||io-trezostarts.pages.dev^
 ||ionoscloud.com^
-||ios-binance.cn^
 ||isha-dev.com^
 ||itau-cassino.com^
 ||itau-snowy.vercel.app^
-||itauuruguay.netlify.app^
 ||jayaram0550.github.io^
-||kategoria-43556.cfd^
 ||kcucoin-login.gitbook.io^
 ||kraken--17att.net^
 ||kraken-cc.com^
@@ -440,7 +429,6 @@
 ||kucoinspro.com^
 ||ld-icloud.com^
 ||ld-icloud.info^
-||ledger-live-desktop.square.site^
 ||ledger-live-download-sso-conect.typedream.app^
 ||ledger-live-login-web.square.site^
 ||ledzer-live.square.site^
@@ -455,15 +443,12 @@
 ||login-my-facebook.blogspot.com^
 ||login-page-instagram.blogspot.com^
 ||login-page-instagram.vercel.app^
-||login.microsoft.com.go.fivestarpf.com^
-||login.microsoftonline.com.go.fivestarpf.com^
 ||lovefive-facebook.blogspot.com^
 ||lulitagood544305gw10tr7g.workers.dev^
 ||ly-facebook.blogspot.com^
 ||m--whatsapp.com^
 ||m-facebookk.com.vn^
 ||m-microsoft.com^
-||m365.cloud.microsoft.go.fivestarpf.com^
 ||m365cloud-microsoft.com^
 ||m4ntapaset.ink^
 ||ma-amazon.com^
@@ -541,11 +526,6 @@
 ||network-facebook.blogspot.com^
 ||new-netflix-eight.vercel.app^
 ||noreply-icloud.app^
-||oauthe-xfinity-comm.weebly.com^
-||oauthe-xfinity-coms.weebly.com^
-||oauthe-xfinity.weebly.com^
-||oauthe-xfinitymailers.weebly.com^
-||oauthes-xfinity.weebly.com^
 ||office365licensingsupport.com^
 ||onedrive-live-shared-folder-attachment-microsoft365.com^
 ||onedrive.business^
@@ -574,7 +554,6 @@
 ||paypal-com-aspi-dll.us^
 ||paypal-password.blogspot.com^
 ||paypal-sicherheits-check.com^
-||paypal-support-portal.com^
 ||paypal-verify.vercel.app^
 ||paypalcorp.blogspot.com^
 ||paypall.shop^
@@ -624,28 +603,25 @@
 ||schubert-kamphausen.de^
 ||search.er.in^
 ||secure-inbox.com^
-||secure-paypal.netlify.app^
 ||securedsupport-coinbase.com^
 ||securelinkvault.com^
 ||service-microsoft.info^
-||seur-paquete.zapto.org^
 ||seurespana2.wpenginepowered.com^
 ||seurexpress.wpenginepowered.com^
 ||sexy-whatsapp.blogspot.com^
-||sign-in-to-xfinity-7653.weebly.com^
 ||signin-myspace.com^
 ||sk-facebook.blogspot.com^
 ||smallflyingarts.net^
 ||spotify-client-beta.vercel.app^
 ||spotify-ggx2.onrender.com^
 ||spotify-login-teal.vercel.app^
+||spotify-prasum.netlify.app^
 ||spotifybd.netlify.app^
 ||spotifycareerswebsite.com^
 ||spotifypremium.sh^
 ||spotifypremiumapk.pk^
 ||spotifypremiummodapk.com.co^
 ||spotifypremiumz.net^
-||spotifyprimiumapk.com^
 ||sslip.io^
 ||sso-auth-login.net^
 ||start-faq-trezr.pages.dev^
@@ -664,7 +640,6 @@
 ||support-wallet-ledger-live-login-cd-five.vercel.app^
 ||support-wallet-ledger-live-login-cd-lyart.vercel.app^
 ||support-wallet-ledger-live-logincdn.vercel.app^
-||support.microsoft.com.go.fivestarpf.com^
 ||support.zoom.us.on1.d165.dpdns.org^
 ||support.zoom.us.trojan.d165.dpdns.org^
 ||support.zoom.us.vless.d165.dpdns.org^
@@ -690,6 +665,7 @@
 ||trezor-eo-startd.pages.dev^
 ||trezor-io--guide-us.pages.dev^
 ||trezorguide.vercel.app^
+||trezorsecurityreport.live^
 ||trezorsuite-app.gitbook.io^
 ||truegamefishing.com^
 ||trust-wallet-eligibility.vercel.app^
@@ -722,9 +698,9 @@
 ||vodafone-business-berlin.store^
 ||vpnuse.eu.org^
 ||wap--whatsapp.com^
-||wap-bianance.cn^
 ||waplusapks.net^
 ||wapstatic--whatsapp.com^
+||wasmer.app^
 ||web-ledger-live-desktop-cdn.typedream.app^
 ||web-trezor-io-start-us.vercel.app^
 ||webaccess-alert.com^
@@ -767,18 +743,7 @@
 ||www.www.www.www.netflix-dashboard-login.8-219-97-148.cpanel.site^
 ||www.www.www.www.www.appleid-support-security-verify.8-219-97-148.cpanel.site^
 ||wwwroblox.com.pl^
-||xfinity-106064.square.site^
-||xfinity-106534.square.site^
-||xfinityecure.weebly.com^
 ||xfinityinfoltdorgltd.weebly.com^
-||xfinityjiiiuriur.weebly.com^
-||xfinityloggingin.weebly.com^
-||xfinitymailogs.weebly.com^
-||xfinitysee.weebly.com^
-||xfinityser67789.weebly.com^
-||xfinityteamhelper.weebly.com^
-||xfinityteamlogin.weebly.com^
-||xfinitywebslogin.weebly.com^
 ||xr-amazon.com^
 ||yahoo888.xyz^
 ||yahool.com.cn^
