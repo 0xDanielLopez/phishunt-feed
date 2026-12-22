@@ -1,6 +1,6 @@
 # phishunt.io blocklist - plain domain list (Pi-hole compatible)
-# Entries: 742
-# Updated: 2026-12-22T13:49:05Z
+# Entries: 738
+# Updated: 2026-12-22T23:04:24Z
 # License: CC0 1.0
 # Source: https://phishunt.io/blocklist/domains.txt
 # https://phishunt.io
@@ -69,6 +69,7 @@ bidimensionalstudios.com
 bill-account-netflix-dashboard.15-204-230-53.cpanel.site
 bill-account-netflix-dashboard.8-219-97-148.cpanel.site
 bill-netflix-dashboard-account.03-022-22-000.cpanel.site
+binance-medias.com
 binance-pnl.vercel.app
 binance-promo-code.vercel.app
 binance-red-packet.vercel.app
@@ -103,7 +104,6 @@ celalnuriakgun.com
 centre-google.com
 chat-whatsapp-phi.vercel.app
 chatgpt-breaf.com
-chatgpt-gcp.com
 chatgpt-vwas-us.com
 chatgptown.cn
 chatgptuser.cloud
@@ -263,7 +263,6 @@ facebookloginreview.blogspot.com
 facebookloginsignub.blogspot.com
 facebookloginss.blogspot.com
 facebookpage-noreplycenter.com
-facebookpagemanagement.com
 facebookpageslinkk.blogspot.com
 facebooksecurityhelp.blogspot.com
 facebookshops.best
@@ -288,13 +287,11 @@ google-advertising.co.za
 google-alerter.com
 google-amazon-ultraman.cc
 google-apk.com
-google-contacts.email
 google-k12-alert.com
 google1208.com
 google1308.com
 googleapps.lk
 googlecloudservices.com
-googlecontacts.email
 googleepkay.com
 googleeppay.com
 googleeptay.com
@@ -310,7 +307,6 @@ googleoa.com
 googleplaiby.com
 googleplaydown.com
 googleplsky.com
-googlerecovery.email
 googlerelayinbox.blogspot.com
 googlesupportt.netlify.app
 googleyahooaol.com
@@ -340,6 +336,7 @@ icloud.ag
 icloud.edu.kg
 icloud.you
 icloudhelp.com
+images--google.com
 info-facebook.blogspot.com
 iniciamazon.com.br
 innapreston544306gwtjh64s.workers.dev
@@ -452,6 +449,7 @@ mail.verification-amaz0n-u8aw2.162-222-205-219.cpanel.site
 manage-cashapp-accountinformation.165-154-255-254.cpanel.site
 map-findmy-signin.live
 mb-facebook.blogspot.com
+meet-google.xyz
 meet-googlee46347975696.pages.dev
 meet-googlee7563454656.pages.dev
 meet-googlee7823629056.pages.dev
@@ -564,6 +562,7 @@ prestamo-santander-cliente.vercel.app
 prodrivers.eu
 profil-facebook-saya.blogspot.com
 pt-instagram.blogspot.com
+ptcl-gov-pk.workers.dev
 pub-0cfebde8c0e84b7c8d3ca8168e9e7217.r2.dev
 qubetracker.com
 r-facebook.blogspot.com
@@ -674,7 +673,6 @@ undian-whatsapp58.blogspot.com
 updata.net.cn
 us-trezr-start.pages.dev
 us-us05web-id2721.workers.dev
-us35zoom.us
 usps-vmts.azurewebsites.net
 uspsaunitedworkforce.com
 uspssmartparcellocker.tech
@@ -682,6 +680,7 @@ uspsstampcollectors.com
 uspstamps.top
 v0-rebrand-to-coinbase.vercel.app
 v0-trezor-suite-website.vercel.app
+verificaordine-vinted.com
 verification-amaz0n-u8aw2.162-222-205-219.cpanel.site
 verify-google-app.netlify.app
 verify-instagram-account.vercel.app
@@ -689,7 +688,6 @@ verifytoken.com
 viewclass.com
 viewpackagetracking.com
 vinted-order453.com
-vodafone-ar.netlify.app
 vodafone-business-berlin.store
 vpnuse.eu.org
 wap--whatsapp.com
@@ -712,7 +710,6 @@ whatsapp11-cnj.pages.dev
 whatsapp724.blogspot.com
 whatsappai.co.il
 whatsappapk.org
-whatsappbusinesscloud.com
 whatsappcampaign.online
 whatsappfreewhatsapp.blogspot.com
 whatsappo-ten.vercel.app
@@ -745,6 +742,5 @@ zco.mx
 zda.com
 zeta-facebook.blogspot.com
 zh-google-chrome.com
-zoorm-lives.info
 zsoon.eu
 zya.me

@@ -1,11 +1,11 @@
 {
  "date": "2026-12-22",
- "updated": "2026-12-22T14:02:36Z",
+ "updated": "2026-12-22T23:08:15Z",
  "source": "https://phishunt.io/feed.txt",
  "license": "CC0-1.0",
  "counts": {
-  "added": 23,
-  "removed": 30
+  "added": 28,
+  "removed": 39
  },
  "added": [
   "http://metalix.pk/wp-includes/z/pdf/AdobeEnglish/index.html",
@@ -18,16 +18,21 @@
   "https://adobe.excelsoftcorp.com",
   "https://autoconfig.8331202-coinbase.com",
   "https://autoconfig.icloud-find.us",
+  "https://binance-medias.com",
   "https://cpanel.icloud-find.us",
   "https://documentviewonline.com/pr1vat3/invitation/office365.php",
   "https://get.icloud.edu.kg",
+  "https://images--google.com",
   "https://login.microsoft.flyingnepal.com",
+  "https://meet-google.xyz",
+  "https://microsoft-pakistan.ptcl-gov-pk.workers.dev",
   "https://payment-verify-amazon.com",
   "https://practicas-santander.firstjob.me",
   "https://roblox.com.gr/games/112731528776884/KNIFE-DUELS?privateServerLinkCode=26676135374151735703107772519650&game_id=112731528776884&game_name=KNIFE-DUELS",
   "https://santanderentingcitaprevia.es",
   "https://security-google.my.id",
   "https://trustwallet.com-user.cc",
+  "https://verificaordine-vinted.com",
   "https://webmail.icloud-find.us",
   "https://xcellservices.com/entry/Adobe_reader.html",
   "https://zoom.us-us05web-id2721.workers.dev/x.msi"
@@ -41,6 +46,7 @@
   "http://roblox-log-inn.github.io/login",
   "http://spotify.162574-ledger.com",
   "http://suite-app-docs-trezr.typedream.app/en-es",
+  "http://vodafone-ar.netlify.app",
   "http://zellepaycare.github.io",
   "https://account-o365.office365.lab.cybersecure.vip",
   "https://admin.google-amazon-tesla.com",
@@ -49,19 +55,27 @@
   "https://application-coinbase.com",
   "https://bncs.co.mz/Adobe_R.html",
   "https://canadadaddadadadaa.github.io/https-drive.google.com-file-d-1GqM2d8Y9Z3xK4wR7vN6bH5jL0pQ8sU4t-view-usp-sharing-",
+  "https://chatgpt-gcp.com",
   "https://facebook-seven-lovat.vercel.app",
+  "https://facebookpagemanagement.com",
   "https://google-accounts-support.com",
+  "https://google-contacts.email",
   "https://googlecloudportal.com",
+  "https://googlecontacts.email",
+  "https://googlerecovery.email",
   "https://ledger-live-download-sso-conect.typedream.app",
   "https://logincdn.office365.lab.cybersecure.vip",
   "https://mail.bankofamerica-tx.com",
   "https://paypallpaymentlinks-oss.github.io/PAYPALLPAYMENTLINKS-/",
+  "https://qkshare.whatsappbusinesscloud.com",
   "https://trezorsecurityreport.live",
+  "https://us35zoom.us",
   "https://vinted-0ffer.com",
   "https://web-ledger-live-desktop-cdn.typedream.app",
   "https://web-trezor-io-start-us.vercel.app",
   "https://whatsapp.libreriavidalatam.tech/login",
   "https://windows-ledger-live.typedream.app",
-  "https://xfinityinfoltdorgltd.weebly.com"
+  "https://xfinityinfoltdorgltd.weebly.com",
+  "https://zoorm-lives.info/zoom.us/"
  ]
 }

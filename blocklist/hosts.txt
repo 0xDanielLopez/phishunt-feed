@@ -1,6 +1,6 @@
 # phishunt.io blocklist - hosts file format
-# Entries: 742
-# Updated: 2026-12-22T14:02:36Z
+# Entries: 738
+# Updated: 2026-12-22T23:08:14Z
 # License: CC0 1.0
 # Source: https://phishunt.io/blocklist/hosts.txt
 # https://phishunt.io
@@ -69,6 +69,7 @@
 0.0.0.0 bill-account-netflix-dashboard.15-204-230-53.cpanel.site
 0.0.0.0 bill-account-netflix-dashboard.8-219-97-148.cpanel.site
 0.0.0.0 bill-netflix-dashboard-account.03-022-22-000.cpanel.site
+0.0.0.0 binance-medias.com
 0.0.0.0 binance-pnl.vercel.app
 0.0.0.0 binance-promo-code.vercel.app
 0.0.0.0 binance-red-packet.vercel.app
@@ -103,7 +104,6 @@
 0.0.0.0 centre-google.com
 0.0.0.0 chat-whatsapp-phi.vercel.app
 0.0.0.0 chatgpt-breaf.com
-0.0.0.0 chatgpt-gcp.com
 0.0.0.0 chatgpt-vwas-us.com
 0.0.0.0 chatgptown.cn
 0.0.0.0 chatgptuser.cloud
@@ -263,7 +263,6 @@
 0.0.0.0 facebookloginsignub.blogspot.com
 0.0.0.0 facebookloginss.blogspot.com
 0.0.0.0 facebookpage-noreplycenter.com
-0.0.0.0 facebookpagemanagement.com
 0.0.0.0 facebookpageslinkk.blogspot.com
 0.0.0.0 facebooksecurityhelp.blogspot.com
 0.0.0.0 facebookshops.best
@@ -288,13 +287,11 @@
 0.0.0.0 google-alerter.com
 0.0.0.0 google-amazon-ultraman.cc
 0.0.0.0 google-apk.com
-0.0.0.0 google-contacts.email
 0.0.0.0 google-k12-alert.com
 0.0.0.0 google1208.com
 0.0.0.0 google1308.com
 0.0.0.0 googleapps.lk
 0.0.0.0 googlecloudservices.com
-0.0.0.0 googlecontacts.email
 0.0.0.0 googleepkay.com
 0.0.0.0 googleeppay.com
 0.0.0.0 googleeptay.com
@@ -310,7 +307,6 @@
 0.0.0.0 googleplaiby.com
 0.0.0.0 googleplaydown.com
 0.0.0.0 googleplsky.com
-0.0.0.0 googlerecovery.email
 0.0.0.0 googlerelayinbox.blogspot.com
 0.0.0.0 googlesupportt.netlify.app
 0.0.0.0 googleyahooaol.com
@@ -340,6 +336,7 @@
 0.0.0.0 icloud.edu.kg
 0.0.0.0 icloud.you
 0.0.0.0 icloudhelp.com
+0.0.0.0 images--google.com
 0.0.0.0 info-facebook.blogspot.com
 0.0.0.0 iniciamazon.com.br
 0.0.0.0 innapreston544306gwtjh64s.workers.dev
@@ -452,6 +449,7 @@
 0.0.0.0 manage-cashapp-accountinformation.165-154-255-254.cpanel.site
 0.0.0.0 map-findmy-signin.live
 0.0.0.0 mb-facebook.blogspot.com
+0.0.0.0 meet-google.xyz
 0.0.0.0 meet-googlee46347975696.pages.dev
 0.0.0.0 meet-googlee7563454656.pages.dev
 0.0.0.0 meet-googlee7823629056.pages.dev
@@ -564,6 +562,7 @@
 0.0.0.0 prodrivers.eu
 0.0.0.0 profil-facebook-saya.blogspot.com
 0.0.0.0 pt-instagram.blogspot.com
+0.0.0.0 ptcl-gov-pk.workers.dev
 0.0.0.0 pub-0cfebde8c0e84b7c8d3ca8168e9e7217.r2.dev
 0.0.0.0 qubetracker.com
 0.0.0.0 r-facebook.blogspot.com
@@ -674,7 +673,6 @@
 0.0.0.0 updata.net.cn
 0.0.0.0 us-trezr-start.pages.dev
 0.0.0.0 us-us05web-id2721.workers.dev
-0.0.0.0 us35zoom.us
 0.0.0.0 usps-vmts.azurewebsites.net
 0.0.0.0 uspsaunitedworkforce.com
 0.0.0.0 uspssmartparcellocker.tech
@@ -682,6 +680,7 @@
 0.0.0.0 uspstamps.top
 0.0.0.0 v0-rebrand-to-coinbase.vercel.app
 0.0.0.0 v0-trezor-suite-website.vercel.app
+0.0.0.0 verificaordine-vinted.com
 0.0.0.0 verification-amaz0n-u8aw2.162-222-205-219.cpanel.site
 0.0.0.0 verify-google-app.netlify.app
 0.0.0.0 verify-instagram-account.vercel.app
@@ -689,7 +688,6 @@
 0.0.0.0 viewclass.com
 0.0.0.0 viewpackagetracking.com
 0.0.0.0 vinted-order453.com
-0.0.0.0 vodafone-ar.netlify.app
 0.0.0.0 vodafone-business-berlin.store
 0.0.0.0 vpnuse.eu.org
 0.0.0.0 wap--whatsapp.com
@@ -712,7 +710,6 @@
 0.0.0.0 whatsapp724.blogspot.com
 0.0.0.0 whatsappai.co.il
 0.0.0.0 whatsappapk.org
-0.0.0.0 whatsappbusinesscloud.com
 0.0.0.0 whatsappcampaign.online
 0.0.0.0 whatsappfreewhatsapp.blogspot.com
 0.0.0.0 whatsappo-ten.vercel.app
@@ -745,6 +742,5 @@
 0.0.0.0 zda.com
 0.0.0.0 zeta-facebook.blogspot.com
 0.0.0.0 zh-google-chrome.com
-0.0.0.0 zoorm-lives.info
 0.0.0.0 zsoon.eu
 0.0.0.0 zya.me
