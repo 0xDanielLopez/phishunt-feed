@@ -1,6 +1,6 @@
 # phishunt.io blocklist - hosts file format
-# Entries: 735
-# Updated: 2026-12-22T00:36:54Z
+# Entries: 742
+# Updated: 2026-12-22T14:02:36Z
 # License: CC0 1.0
 # Source: https://phishunt.io/blocklist/hosts.txt
 # https://phishunt.io
@@ -9,7 +9,6 @@
 0.0.0.0 02-facebook-login-page.vercel.app
 0.0.0.0 0691323-coinbase.com
 0.0.0.0 1056804.com
-0.0.0.0 162574-ledger.com
 0.0.0.0 19349144-coinbase.com
 0.0.0.0 1lets3.com
 0.0.0.0 2017-facebook.blogspot.com
@@ -136,13 +135,13 @@
 0.0.0.0 com-microsoft-onedrive.ca
 0.0.0.0 com-microsoftonline-ondrive.ca
 0.0.0.0 com-onedrive-folder.com
+0.0.0.0 com-user.cc
 0.0.0.0 com.tl
 0.0.0.0 connect-trezorr-io-start-us.pages.dev
 0.0.0.0 correosncr.cc
 0.0.0.0 creyt.cl
 0.0.0.0 ct.ws
 0.0.0.0 customercareassist.com
-0.0.0.0 cybersecure.vip
 0.0.0.0 daservglobal.com
 0.0.0.0 de-paypal-sec.com
 0.0.0.0 delacion.com
@@ -150,6 +149,7 @@
 0.0.0.0 discoveryloft.com
 0.0.0.0 docs-google.com
 0.0.0.0 docs-ledgrr-eng.square.site
+0.0.0.0 documentviewonline.com
 0.0.0.0 dpd-lalnira.click
 0.0.0.0 dpd-norvexa.com
 0.0.0.0 dpd-packages.club
@@ -168,6 +168,7 @@
 0.0.0.0 epicgtx.com
 0.0.0.0 eu-facebook.blogspot.com
 0.0.0.0 eventshouse.app
+0.0.0.0 excelsoftcorp.com
 0.0.0.0 exodus-web3-saport.square.site
 0.0.0.0 ext-openai.com
 0.0.0.0 faceb0okk.blogspot.com
@@ -272,6 +273,8 @@
 0.0.0.0 fedexairline.shop
 0.0.0.0 fedexsv.com
 0.0.0.0 fifa-careerpath.com
+0.0.0.0 firstjob.me
+0.0.0.0 flyingnepal.com
 0.0.0.0 fmclassicos.com
 0.0.0.0 fnamazon.com
 0.0.0.0 forsakens-crew-teman-facebook.blogspot.com
@@ -283,7 +286,6 @@
 0.0.0.0 goku8.workers.dev
 0.0.0.0 google-advertising.co.za
 0.0.0.0 google-alerter.com
-0.0.0.0 google-amazon-tesla.com
 0.0.0.0 google-amazon-ultraman.cc
 0.0.0.0 google-apk.com
 0.0.0.0 google-contacts.email
@@ -335,6 +337,7 @@
 0.0.0.0 icloud-finm.com
 0.0.0.0 icloud-fotos.app
 0.0.0.0 icloud.ag
+0.0.0.0 icloud.edu.kg
 0.0.0.0 icloud.you
 0.0.0.0 icloudhelp.com
 0.0.0.0 info-facebook.blogspot.com
@@ -454,6 +457,7 @@
 0.0.0.0 meet-googlee7823629056.pages.dev
 0.0.0.0 meraksoul.com
 0.0.0.0 mercadonagpt-pt.fyi
+0.0.0.0 metalix.pk
 0.0.0.0 metamask-connect.vercel.app
 0.0.0.0 metamask-login.vercel.app
 0.0.0.0 metamask-six.vercel.app
@@ -572,6 +576,7 @@
 0.0.0.0 roblox.com.bo
 0.0.0.0 roblox.com.ee
 0.0.0.0 roblox.com.et
+0.0.0.0 roblox.com.gr
 0.0.0.0 roblox.com.kg
 0.0.0.0 roblox.com.kz
 0.0.0.0 roblox.com.pt
@@ -586,6 +591,8 @@
 0.0.0.0 santander-dev-week.vercel.app
 0.0.0.0 santanderarena.cl
 0.0.0.0 santandercitas.com
+0.0.0.0 santanderentingcitaprevia.es
+0.0.0.0 santanderuk.replit.app
 0.0.0.0 saque-instagram.com
 0.0.0.0 schubert-kamphausen.de
 0.0.0.0 search.er.in
@@ -641,8 +648,10 @@
 0.0.0.0 tb-facebook.blogspot.com
 0.0.0.0 teams-google.com
 0.0.0.0 temporary.site
+0.0.0.0 test198.icu
 0.0.0.0 theamazon.vercel.app
 0.0.0.0 therelayservice.com
+0.0.0.0 tlmco.org
 0.0.0.0 trackingnumbers.org
 0.0.0.0 trezo-webs.zapier.app
 0.0.0.0 trezo.shop
@@ -679,7 +688,6 @@
 0.0.0.0 verifytoken.com
 0.0.0.0 viewclass.com
 0.0.0.0 viewpackagetracking.com
-0.0.0.0 vinted-0ffer.com
 0.0.0.0 vinted-order453.com
 0.0.0.0 vodafone-ar.netlify.app
 0.0.0.0 vodafone-business-berlin.store
@@ -726,7 +734,7 @@
 0.0.0.0 www.www.www.www.netflix-dashboard-login.8-219-97-148.cpanel.site
 0.0.0.0 www.www.www.www.www.appleid-support-security-verify.8-219-97-148.cpanel.site
 0.0.0.0 wwwroblox.com.pl
-0.0.0.0 xfinityinfoltdorgltd.weebly.com
+0.0.0.0 xcellservices.com
 0.0.0.0 xr-amazon.com
 0.0.0.0 yahoo888.xyz
 0.0.0.0 yahool.com.cn
@@ -735,7 +743,6 @@
 0.0.0.0 z-instagram.blogspot.com
 0.0.0.0 zco.mx
 0.0.0.0 zda.com
-0.0.0.0 zellepaycare.github.io
 0.0.0.0 zeta-facebook.blogspot.com
 0.0.0.0 zh-google-chrome.com
 0.0.0.0 zoorm-lives.info

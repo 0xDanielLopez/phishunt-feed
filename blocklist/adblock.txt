@@ -1,6 +1,6 @@
 ! phishunt.io blocklist - uBlock Origin / AdGuard filter list
-! Entries: 735
-! Updated: 2026-12-22T00:36:55Z
+! Entries: 742
+! Updated: 2026-12-22T14:02:36Z
 ! License: CC0 1.0
 ! Source: https://phishunt.io/blocklist/adblock.txt
 ! https://phishunt.io
@@ -9,7 +9,6 @@
 ||02-facebook-login-page.vercel.app^
 ||0691323-coinbase.com^
 ||1056804.com^
-||162574-ledger.com^
 ||19349144-coinbase.com^
 ||1lets3.com^
 ||2017-facebook.blogspot.com^
@@ -136,13 +135,13 @@
 ||com-microsoft-onedrive.ca^
 ||com-microsoftonline-ondrive.ca^
 ||com-onedrive-folder.com^
+||com-user.cc^
 ||com.tl^
 ||connect-trezorr-io-start-us.pages.dev^
 ||correosncr.cc^
 ||creyt.cl^
 ||ct.ws^
 ||customercareassist.com^
-||cybersecure.vip^
 ||daservglobal.com^
 ||de-paypal-sec.com^
 ||delacion.com^
@@ -150,6 +149,7 @@
 ||discoveryloft.com^
 ||docs-google.com^
 ||docs-ledgrr-eng.square.site^
+||documentviewonline.com^
 ||dpd-lalnira.click^
 ||dpd-norvexa.com^
 ||dpd-packages.club^
@@ -168,6 +168,7 @@
 ||epicgtx.com^
 ||eu-facebook.blogspot.com^
 ||eventshouse.app^
+||excelsoftcorp.com^
 ||exodus-web3-saport.square.site^
 ||ext-openai.com^
 ||faceb0okk.blogspot.com^
@@ -272,6 +273,8 @@
 ||fedexairline.shop^
 ||fedexsv.com^
 ||fifa-careerpath.com^
+||firstjob.me^
+||flyingnepal.com^
 ||fmclassicos.com^
 ||fnamazon.com^
 ||forsakens-crew-teman-facebook.blogspot.com^
@@ -283,7 +286,6 @@
 ||goku8.workers.dev^
 ||google-advertising.co.za^
 ||google-alerter.com^
-||google-amazon-tesla.com^
 ||google-amazon-ultraman.cc^
 ||google-apk.com^
 ||google-contacts.email^
@@ -335,6 +337,7 @@
 ||icloud-finm.com^
 ||icloud-fotos.app^
 ||icloud.ag^
+||icloud.edu.kg^
 ||icloud.you^
 ||icloudhelp.com^
 ||info-facebook.blogspot.com^
@@ -454,6 +457,7 @@
 ||meet-googlee7823629056.pages.dev^
 ||meraksoul.com^
 ||mercadonagpt-pt.fyi^
+||metalix.pk^
 ||metamask-connect.vercel.app^
 ||metamask-login.vercel.app^
 ||metamask-six.vercel.app^
@@ -572,6 +576,7 @@
 ||roblox.com.bo^
 ||roblox.com.ee^
 ||roblox.com.et^
+||roblox.com.gr^
 ||roblox.com.kg^
 ||roblox.com.kz^
 ||roblox.com.pt^
@@ -586,6 +591,8 @@
 ||santander-dev-week.vercel.app^
 ||santanderarena.cl^
 ||santandercitas.com^
+||santanderentingcitaprevia.es^
+||santanderuk.replit.app^
 ||saque-instagram.com^
 ||schubert-kamphausen.de^
 ||search.er.in^
@@ -641,8 +648,10 @@
 ||tb-facebook.blogspot.com^
 ||teams-google.com^
 ||temporary.site^
+||test198.icu^
 ||theamazon.vercel.app^
 ||therelayservice.com^
+||tlmco.org^
 ||trackingnumbers.org^
 ||trezo-webs.zapier.app^
 ||trezo.shop^
@@ -679,7 +688,6 @@
 ||verifytoken.com^
 ||viewclass.com^
 ||viewpackagetracking.com^
-||vinted-0ffer.com^
 ||vinted-order453.com^
 ||vodafone-ar.netlify.app^
 ||vodafone-business-berlin.store^
@@ -726,7 +734,7 @@
 ||www.www.www.www.netflix-dashboard-login.8-219-97-148.cpanel.site^
 ||www.www.www.www.www.appleid-support-security-verify.8-219-97-148.cpanel.site^
 ||wwwroblox.com.pl^
-||xfinityinfoltdorgltd.weebly.com^
+||xcellservices.com^
 ||xr-amazon.com^
 ||yahoo888.xyz^
 ||yahool.com.cn^
@@ -735,7 +743,6 @@
 ||z-instagram.blogspot.com^
 ||zco.mx^
 ||zda.com^
-||zellepaycare.github.io^
 ||zeta-facebook.blogspot.com^
 ||zh-google-chrome.com^
 ||zoorm-lives.info^
