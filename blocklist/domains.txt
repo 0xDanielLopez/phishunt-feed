@@ -1,6 +1,6 @@
 # phishunt.io blocklist - plain domain list (Pi-hole compatible)
-# Entries: 752
-# Updated: 2026-12-21T15:18:00Z
+# Entries: 735
+# Updated: 2026-12-22T00:30:58Z
 # License: CC0 1.0
 # Source: https://phishunt.io/blocklist/domains.txt
 # https://phishunt.io
@@ -14,6 +14,7 @@
 1lets3.com
 2017-facebook.blogspot.com
 267-65.top
+8331202-coinbase.com
 838328-coinbase.com
 a2zapk.co
 a2zapk.dev
@@ -25,12 +26,10 @@ adobeinthepalms.com
 afkmacro.com
 agentforce.cc
 alibabamobaile.ir
-alibabatradeonline.com
 all-music-spotify-vnzx.netlify.app
 allegro.works
 amaz0n.com-verification-need-update.162-222-205-219.cpanel.site
 amaz0n.com-verification-need-updateam4r.162-222-205-219.cpanel.site
-amaz0n.com-verification-need-updateouay.162-222-205-219.cpanel.site
 amazon-game-online.life
 amazon-harshdeep.vercel.app
 amazon-order-827b23.netlify.app
@@ -50,7 +49,6 @@ apple-account-check.com
 apple-cl0ud.com
 appleid-icloudmac.com
 appleinc-support.info
-application-coinbase.com
 appweb-wetransfer-assurances.world
 aramazon.yachts
 arbisoft.pk
@@ -62,7 +60,6 @@ attmailerupdate-108544.square.site
 authaccess-control.com
 avaturefed.net
 b35159-facebookebertlangcom-3133.site.rb-hosting.io
-bankofamerica-tx.com
 bankofamericatreasury.info
 barclaysea.com
 bbvalues.uk
@@ -86,7 +83,6 @@ binanceuz.co
 binancewallett.blogspot.com
 binancezhongwenguanwangdd.org.cn
 bluewinggallery.com
-bncs.co.mz
 bnext.es
 boost-coinbase-verify.firebaseapp.com
 boost-coinbase-verify.web.app
@@ -99,7 +95,6 @@ bradesconvitecenturion.com
 bradescoprincipalinvestimentos.com
 brasil-facebook.blogspot.com
 buscarmi-icloud.app
-canadadaddadadadaa.github.io
 case-1346247-coinbase.com
 cashapp-account-recovery-verify.165-154-255-254.cpanel.site
 cashapp-account-security-check.165-154-255-254.cpanel.site
@@ -155,7 +150,6 @@ dhl-express-dev.firebaseapp.com
 discoveryloft.com
 docs-google.com
 docs-ledgrr-eng.square.site
-dow-nload-ledger-live--doc.typedream.app
 dpd-lalnira.click
 dpd-norvexa.com
 dpd-packages.club
@@ -226,7 +220,6 @@ facebook-profile-login.blogspot.com
 facebook-pt.blogspot.com
 facebook-rus.blogspot.com
 facebook-services-login.blogspot.com
-facebook-seven-lovat.vercel.app
 facebook-seven-xi.vercel.app
 facebook-six-delta.vercel.app
 facebook-space.blogspot.com
@@ -279,7 +272,6 @@ facebookwebsite9.blogspot.com
 fedexairline.shop
 fedexsv.com
 fifa-careerpath.com
-find-icloud-app.click
 fmclassicos.com
 fnamazon.com
 forsakens-crew-teman-facebook.blogspot.com
@@ -289,7 +281,6 @@ gestorweb.cl
 ggzh-google.com.cn
 gls-protect.pro
 goku8.workers.dev
-google-accounts-support.com
 google-advertising.co.za
 google-alerter.com
 google-amazon-tesla.com
@@ -300,7 +291,6 @@ google-k12-alert.com
 google1208.com
 google1308.com
 googleapps.lk
-googlecloudportal.com
 googlecloudservices.com
 googlecontacts.email
 googleepkay.com
@@ -341,6 +331,7 @@ hsbc-sec.com
 hsbcukswift.net
 ic1oud-id.click
 icloud-a-in.com
+icloud-find.us
 icloud-finm.com
 icloud-fotos.app
 icloud.ag
@@ -429,11 +420,9 @@ kucoinrewards.blogspot.com
 kucoinspro.com
 ld-icloud.com
 ld-icloud.info
-ledger-live-download-sso-conect.typedream.app
 ledger-live-login-web.square.site
 ledzer-live.square.site
 leia-santander.vercel.app
-libreriavidalatam.tech
 livepackagetracking.com
 lobster-cloud.com
 log-in-facebook.blogspot.com
@@ -535,7 +524,6 @@ opensea-six.vercel.app
 openseadeals.shop
 opensealogin1.blogspot.com
 openseavxr.vercel.app
-oreon.sbs
 orientethanol.com
 ossama-instagram.vercel.app
 outlook-mailer.com
@@ -551,13 +539,13 @@ pagina-inicial-instagram-anesoledar.vercel.app
 pagina-inicial-instagram.vercel.app
 pagina-instagram.vercel.app
 paykmc.com
+payment-verify-amazon.com
 paypal-com-aspi-dll.us
 paypal-password.blogspot.com
 paypal-sicherheits-check.com
 paypal-verify.vercel.app
 paypalcorp.blogspot.com
 paypall.shop
-paypallpaymentlinks-oss.github.io
 perfectgiftchoice.life
 ph-whatsapp.com
 photos-instagram.vercel.app
@@ -581,7 +569,6 @@ recreate-instagrampage.vercel.app
 remboursement-confirmation-vinted.bolt.host
 reserveringenavonturenboerderij.nl
 rev.it
-roblox-log-inn.github.io
 roblox.com.bo
 roblox.com.ee
 roblox.com.et
@@ -605,6 +592,7 @@ search.er.in
 secure-inbox.com
 securedsupport-coinbase.com
 securelinkvault.com
+security-google.my.id
 service-microsoft.info
 seurespana2.wpenginepowered.com
 seurexpress.wpenginepowered.com
@@ -631,7 +619,6 @@ steuerquimica.cl
 strutsupportsystems.com
 sue-wellsfargo.com
 sugar-outlook.com
-suite-app-docs-trezr.typedream.app
 support-apple.help
 support-appleld.info
 support-coinbase-help.vercel.app
@@ -665,7 +652,6 @@ trezor-bridge--sso.pages.dev
 trezor-eo-startd.pages.dev
 trezor-io--guide-us.pages.dev
 trezorguide.vercel.app
-trezorsecurityreport.live
 trezorsuite-app.gitbook.io
 truegamefishing.com
 trust-wallet-eligibility.vercel.app
@@ -678,6 +664,7 @@ twitterkk.com
 undian-whatsapp58.blogspot.com
 updata.net.cn
 us-trezr-start.pages.dev
+us-us05web-id2721.workers.dev
 us35zoom.us
 usps-vmts.azurewebsites.net
 uspsaunitedworkforce.com
@@ -700,9 +687,6 @@ vpnuse.eu.org
 wap--whatsapp.com
 waplusapks.net
 wapstatic--whatsapp.com
-wasmer.app
-web-ledger-live-desktop-cdn.typedream.app
-web-trezor-io-start-us.vercel.app
 webaccess-alert.com
 webpage-edge-start-trezo.pages.dev
 weeblysite.com
@@ -729,7 +713,6 @@ whatsappseprint.shop
 whatsappwebred.blogspot.com
 whatsappwebtop.blogspot.com
 whatsappzen.com
-windows-ledger-live.typedream.app
 wise-transfer.com
 ww-facebook.blogspot.com
 www-uspstracking.com
