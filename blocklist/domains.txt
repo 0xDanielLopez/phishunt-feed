@@ -1,6 +1,6 @@
 # phishunt.io blocklist - plain domain list (Pi-hole compatible)
-# Entries: 738
-# Updated: 2026-12-22T23:04:24Z
+# Entries: 747
+# Updated: 2026-12-23T05:47:31Z
 # License: CC0 1.0
 # Source: https://phishunt.io/blocklist/domains.txt
 # https://phishunt.io
@@ -41,6 +41,7 @@ amazon-slots.buzz
 amazon-slots.digital
 americanexpresstransportation.com
 amnesiacuracao.com
+anthropic-ipo.live
 app-facebook.vercel.app
 app-whatsapp-hl.com
 app81-facebook.blogspot.com
@@ -69,13 +70,11 @@ bidimensionalstudios.com
 bill-account-netflix-dashboard.15-204-230-53.cpanel.site
 bill-account-netflix-dashboard.8-219-97-148.cpanel.site
 bill-netflix-dashboard-account.03-022-22-000.cpanel.site
-binance-medias.com
 binance-pnl.vercel.app
 binance-promo-code.vercel.app
 binance-red-packet.vercel.app
 binance-referral-code-btcbonus.vercel.app
 binance-register.blogspot.com
-binance-trends.com
 binanceii.com
 binancelivetrade.blogspot.com
 binancereferralid.github.io
@@ -99,6 +98,7 @@ case-1346247-coinbase.com
 cashapp-account-recovery-verify.165-154-255-254.cpanel.site
 cashapp-account-security-check.165-154-255-254.cpanel.site
 cashappps.com
+cb18e51be1ada7af017b86dbbc3db0c32eb6fd59.ph
 cek-profil-facebook-com1fgv234vdxytr6.blogspot.com
 celalnuriakgun.com
 centre-google.com
@@ -137,6 +137,7 @@ com-microsoftonline-ondrive.ca
 com-onedrive-folder.com
 com-user.cc
 com.tl
+confirm-icloud.com
 connect-trezorr-io-start-us.pages.dev
 correosncr.cc
 creyt.cl
@@ -150,6 +151,7 @@ discoveryloft.com
 docs-google.com
 docs-ledgrr-eng.square.site
 documentviewonline.com
+dpd-comat.cc
 dpd-lalnira.click
 dpd-norvexa.com
 dpd-packages.club
@@ -196,7 +198,6 @@ facebook-facebook45sr.blogspot.com
 facebook-fansdanssapage.blogspot.com
 facebook-fati.blogspot.com
 facebook-fb-com.blogspot.com
-facebook-five-gamma.vercel.app
 facebook-germany.blogspot.com
 facebook-groups-new.blogspot.com
 facebook-hack-accounts.blogspot.com
@@ -401,6 +402,7 @@ isha-dev.com
 itau-cassino.com
 itau-snowy.vercel.app
 jayaram0550.github.io
+jc-bianance.cn
 kcucoin-login.gitbook.io
 kraken--17att.net
 kraken-cc.com
@@ -441,11 +443,16 @@ m-microsoft.com
 m365cloud-microsoft.com
 m4ntapaset.ink
 ma-amazon.com
+mail.amaz0n.com-verification-need-update.162-222-205-219.cpanel.site
 mail.cashapp-account-security-check.165-154-255-254.cpanel.site
 mail.cashapp-secure-account-access.165-154-255-254.cpanel.site
 mail.cashapp-verify-payment-info.165-154-255-254.cpanel.site
 mail.manage-cashapp-accountinformation.165-154-255-254.cpanel.site
+mail.verification-amaz0n-u6tl5.162-222-205-219.cpanel.site
 mail.verification-amaz0n-u8aw2.162-222-205-219.cpanel.site
+mail.verification-amaz0n-u8tk6.162-222-205-219.cpanel.site
+mail.verification-amaz0n-udebx.162-222-205-219.cpanel.site
+mail.verification-amaz0n-usysg.162-222-205-219.cpanel.site
 manage-cashapp-accountinformation.165-154-255-254.cpanel.site
 map-findmy-signin.live
 mb-facebook.blogspot.com
@@ -453,6 +460,7 @@ meet-google.xyz
 meet-googlee46347975696.pages.dev
 meet-googlee7563454656.pages.dev
 meet-googlee7823629056.pages.dev
+mentallevel.es
 meraksoul.com
 mercadonagpt-pt.fyi
 metalix.pk
@@ -520,14 +528,12 @@ noreply-icloud.app
 office365licensingsupport.com
 onedrive-live-shared-folder-attachment-microsoft365.com
 onedrive.business
-open-instagram.vercel.app
 openanthropic.com
 opensea-six.vercel.app
 openseadeals.shop
 opensealogin1.blogspot.com
 openseavxr.vercel.app
 orientethanol.com
-ossama-instagram.vercel.app
 outlook-mailer.com
 outlook-notifications.com
 outlook1.cc
@@ -553,6 +559,7 @@ ph-whatsapp.com
 photos-instagram.vercel.app
 pivotino.com
 pl-6435523432.shop
+plat-forme.com
 platform-kraken.cc
 play-amazon.site
 playstore-google.click
@@ -562,7 +569,6 @@ prestamo-santander-cliente.vercel.app
 prodrivers.eu
 profil-facebook-saya.blogspot.com
 pt-instagram.blogspot.com
-ptcl-gov-pk.workers.dev
 pub-0cfebde8c0e84b7c8d3ca8168e9e7217.r2.dev
 qubetracker.com
 r-facebook.blogspot.com
@@ -591,9 +597,9 @@ santander-dev-week.vercel.app
 santanderarena.cl
 santandercitas.com
 santanderentingcitaprevia.es
-santanderuk.replit.app
 saque-instagram.com
 schubert-kamphausen.de
+sckraken.com
 search.er.in
 secure-inbox.com
 securedsupport-coinbase.com
@@ -685,6 +691,7 @@ verification-amaz0n-u8aw2.162-222-205-219.cpanel.site
 verify-google-app.netlify.app
 verify-instagram-account.vercel.app
 verifytoken.com
+view-microsoft.com
 viewclass.com
 viewpackagetracking.com
 vinted-order453.com
@@ -710,6 +717,7 @@ whatsapp11-cnj.pages.dev
 whatsapp724.blogspot.com
 whatsappai.co.il
 whatsappapk.org
+whatsappbrz.pages.dev
 whatsappcampaign.online
 whatsappfreewhatsapp.blogspot.com
 whatsappo-ten.vercel.app
@@ -733,6 +741,7 @@ www.www.www.www.www.appleid-support-security-verify.8-219-97-148.cpanel.site
 wwwroblox.com.pl
 xcellservices.com
 xr-amazon.com
+yahoo-messenger-vn.pages.dev
 yahoo888.xyz
 yahool.com.cn
 ylpt5-6u4-dpdb-dl6vz-10122026-aa.pages.dev

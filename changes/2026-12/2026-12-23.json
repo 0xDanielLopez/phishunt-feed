@@ -1,0 +1,38 @@
+{
+ "date": "2026-12-23",
+ "updated": "2026-12-23T06:01:24Z",
+ "source": "https://phishunt.io/feed.txt",
+ "license": "CC0-1.0",
+ "counts": {
+  "added": 17,
+  "removed": 7
+ },
+ "added": [
+  "http://kraken.plat-forme.com/api/auth/google/callback",
+  "http://mentallevel.es/downloadpath/adobenstaller.html",
+  "https://amazon.account-update.amazon.co.jp.cb18e51be1ada7af017b86dbbc3db0c32eb6fd59.ph",
+  "https://anthropic-ipo.live",
+  "https://app.jc-bianance.cn",
+  "https://confirm-icloud.com",
+  "https://dpd-comat.cc",
+  "https://mail.amaz0n.com-verification-need-update.162-222-205-219.cpanel.site",
+  "https://mail.verification-amaz0n-u6tl5.162-222-205-219.cpanel.site",
+  "https://mail.verification-amaz0n-u8tk6.162-222-205-219.cpanel.site",
+  "https://mail.verification-amaz0n-udebx.162-222-205-219.cpanel.site",
+  "https://mail.verification-amaz0n-usysg.162-222-205-219.cpanel.site",
+  "https://pro.view-microsoft.com",
+  "https://sckraken.com",
+  "https://trade.view-microsoft.com",
+  "https://whatsappbrz.pages.dev",
+  "https://yahoo-messenger-vn.pages.dev"
+ ],
+ "removed": [
+  "http://santanderuk.replit.app",
+  "https://binance-medias.com",
+  "https://binance-trends.com",
+  "https://facebook-five-gamma.vercel.app",
+  "https://microsoft-pakistan.ptcl-gov-pk.workers.dev",
+  "https://open-instagram.vercel.app",
+  "https://ossama-instagram.vercel.app"
+ ]
+}

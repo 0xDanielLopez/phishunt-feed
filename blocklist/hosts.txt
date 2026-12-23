@@ -1,6 +1,6 @@
 # phishunt.io blocklist - hosts file format
-# Entries: 738
-# Updated: 2026-12-22T23:08:14Z
+# Entries: 735
+# Updated: 2026-12-23T06:01:23Z
 # License: CC0 1.0
 # Source: https://phishunt.io/blocklist/hosts.txt
 # https://phishunt.io
@@ -41,6 +41,7 @@
 0.0.0.0 amazon-slots.digital
 0.0.0.0 americanexpresstransportation.com
 0.0.0.0 amnesiacuracao.com
+0.0.0.0 anthropic-ipo.live
 0.0.0.0 app-facebook.vercel.app
 0.0.0.0 app-whatsapp-hl.com
 0.0.0.0 app81-facebook.blogspot.com
@@ -69,13 +70,11 @@
 0.0.0.0 bill-account-netflix-dashboard.15-204-230-53.cpanel.site
 0.0.0.0 bill-account-netflix-dashboard.8-219-97-148.cpanel.site
 0.0.0.0 bill-netflix-dashboard-account.03-022-22-000.cpanel.site
-0.0.0.0 binance-medias.com
 0.0.0.0 binance-pnl.vercel.app
 0.0.0.0 binance-promo-code.vercel.app
 0.0.0.0 binance-red-packet.vercel.app
 0.0.0.0 binance-referral-code-btcbonus.vercel.app
 0.0.0.0 binance-register.blogspot.com
-0.0.0.0 binance-trends.com
 0.0.0.0 binanceii.com
 0.0.0.0 binancelivetrade.blogspot.com
 0.0.0.0 binancereferralid.github.io
@@ -196,7 +195,6 @@
 0.0.0.0 facebook-fansdanssapage.blogspot.com
 0.0.0.0 facebook-fati.blogspot.com
 0.0.0.0 facebook-fb-com.blogspot.com
-0.0.0.0 facebook-five-gamma.vercel.app
 0.0.0.0 facebook-germany.blogspot.com
 0.0.0.0 facebook-groups-new.blogspot.com
 0.0.0.0 facebook-hack-accounts.blogspot.com
@@ -339,7 +337,6 @@
 0.0.0.0 images--google.com
 0.0.0.0 info-facebook.blogspot.com
 0.0.0.0 iniciamazon.com.br
-0.0.0.0 innapreston544306gwtjh64s.workers.dev
 0.0.0.0 instagram-2-blond.vercel.app
 0.0.0.0 instagram-account-verify.vercel.app
 0.0.0.0 instagram-baittouts-login.blogspot.com
@@ -401,6 +398,7 @@
 0.0.0.0 itau-cassino.com
 0.0.0.0 itau-snowy.vercel.app
 0.0.0.0 jayaram0550.github.io
+0.0.0.0 jc-bianance.cn
 0.0.0.0 kcucoin-login.gitbook.io
 0.0.0.0 kraken--17att.net
 0.0.0.0 kraken-cc.com
@@ -441,11 +439,15 @@
 0.0.0.0 m365cloud-microsoft.com
 0.0.0.0 m4ntapaset.ink
 0.0.0.0 ma-amazon.com
+0.0.0.0 mail.amaz0n.com-verification-need-update.162-222-205-219.cpanel.site
 0.0.0.0 mail.cashapp-account-security-check.165-154-255-254.cpanel.site
 0.0.0.0 mail.cashapp-secure-account-access.165-154-255-254.cpanel.site
 0.0.0.0 mail.cashapp-verify-payment-info.165-154-255-254.cpanel.site
 0.0.0.0 mail.manage-cashapp-accountinformation.165-154-255-254.cpanel.site
+0.0.0.0 mail.verification-amaz0n-u6tl5.162-222-205-219.cpanel.site
 0.0.0.0 mail.verification-amaz0n-u8aw2.162-222-205-219.cpanel.site
+0.0.0.0 mail.verification-amaz0n-u8tk6.162-222-205-219.cpanel.site
+0.0.0.0 mail.verification-amaz0n-usysg.162-222-205-219.cpanel.site
 0.0.0.0 manage-cashapp-accountinformation.165-154-255-254.cpanel.site
 0.0.0.0 map-findmy-signin.live
 0.0.0.0 mb-facebook.blogspot.com
@@ -453,6 +455,7 @@
 0.0.0.0 meet-googlee46347975696.pages.dev
 0.0.0.0 meet-googlee7563454656.pages.dev
 0.0.0.0 meet-googlee7823629056.pages.dev
+0.0.0.0 mentallevel.es
 0.0.0.0 meraksoul.com
 0.0.0.0 mercadonagpt-pt.fyi
 0.0.0.0 metalix.pk
@@ -520,14 +523,12 @@
 0.0.0.0 office365licensingsupport.com
 0.0.0.0 onedrive-live-shared-folder-attachment-microsoft365.com
 0.0.0.0 onedrive.business
-0.0.0.0 open-instagram.vercel.app
 0.0.0.0 openanthropic.com
 0.0.0.0 opensea-six.vercel.app
 0.0.0.0 openseadeals.shop
 0.0.0.0 opensealogin1.blogspot.com
 0.0.0.0 openseavxr.vercel.app
 0.0.0.0 orientethanol.com
-0.0.0.0 ossama-instagram.vercel.app
 0.0.0.0 outlook-mailer.com
 0.0.0.0 outlook-notifications.com
 0.0.0.0 outlook1.cc
@@ -553,6 +554,7 @@
 0.0.0.0 photos-instagram.vercel.app
 0.0.0.0 pivotino.com
 0.0.0.0 pl-6435523432.shop
+0.0.0.0 plat-forme.com
 0.0.0.0 platform-kraken.cc
 0.0.0.0 play-amazon.site
 0.0.0.0 playstore-google.click
@@ -562,7 +564,6 @@
 0.0.0.0 prodrivers.eu
 0.0.0.0 profil-facebook-saya.blogspot.com
 0.0.0.0 pt-instagram.blogspot.com
-0.0.0.0 ptcl-gov-pk.workers.dev
 0.0.0.0 pub-0cfebde8c0e84b7c8d3ca8168e9e7217.r2.dev
 0.0.0.0 qubetracker.com
 0.0.0.0 r-facebook.blogspot.com
@@ -591,7 +592,6 @@
 0.0.0.0 santanderarena.cl
 0.0.0.0 santandercitas.com
 0.0.0.0 santanderentingcitaprevia.es
-0.0.0.0 santanderuk.replit.app
 0.0.0.0 saque-instagram.com
 0.0.0.0 schubert-kamphausen.de
 0.0.0.0 search.er.in
@@ -647,10 +647,8 @@
 0.0.0.0 tb-facebook.blogspot.com
 0.0.0.0 teams-google.com
 0.0.0.0 temporary.site
-0.0.0.0 test198.icu
 0.0.0.0 theamazon.vercel.app
 0.0.0.0 therelayservice.com
-0.0.0.0 tlmco.org
 0.0.0.0 trackingnumbers.org
 0.0.0.0 trezo-webs.zapier.app
 0.0.0.0 trezo.shop
@@ -730,7 +728,6 @@
 0.0.0.0 www.www.www.www.appleid-support-security-verify.8-219-97-148.cpanel.site
 0.0.0.0 www.www.www.www.netflix-dashboard-login.8-219-97-148.cpanel.site
 0.0.0.0 www.www.www.www.www.appleid-support-security-verify.8-219-97-148.cpanel.site
-0.0.0.0 wwwroblox.com.pl
 0.0.0.0 xcellservices.com
 0.0.0.0 xr-amazon.com
 0.0.0.0 yahoo888.xyz
