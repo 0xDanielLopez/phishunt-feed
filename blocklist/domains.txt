@@ -1,6 +1,6 @@
 # phishunt.io blocklist - plain domain list (Pi-hole compatible)
-# Entries: 747
-# Updated: 2026-12-23T05:47:31Z
+# Entries: 726
+# Updated: 2026-12-23T13:49:03Z
 # License: CC0 1.0
 # Source: https://phishunt.io/blocklist/domains.txt
 # https://phishunt.io
@@ -12,7 +12,6 @@
 19349144-coinbase.com
 1lets3.com
 2017-facebook.blogspot.com
-267-65.top
 8331202-coinbase.com
 838328-coinbase.com
 a2zapk.co
@@ -48,7 +47,6 @@ app81-facebook.blogspot.com
 apple-account-check.com
 apple-cl0ud.com
 appleid-icloudmac.com
-appleinc-support.info
 appweb-wetransfer-assurances.world
 aramazon.yachts
 arbisoft.pk
@@ -98,7 +96,6 @@ case-1346247-coinbase.com
 cashapp-account-recovery-verify.165-154-255-254.cpanel.site
 cashapp-account-security-check.165-154-255-254.cpanel.site
 cashappps.com
-cb18e51be1ada7af017b86dbbc3db0c32eb6fd59.ph
 cek-profil-facebook-com1fgv234vdxytr6.blogspot.com
 celalnuriakgun.com
 centre-google.com
@@ -118,6 +115,7 @@ coinbase-invest.com
 coinbase-redirector.web.app
 coinbase-rewards.weebly.com
 coinbase-signin.firebaseapp.com
+coinbase-signin.web.app
 coinbase-supportdesk.vercel.app
 coinbase-vault.onrender.com
 coinbase.am.in
@@ -130,17 +128,16 @@ coinbaseupdate.weebly.com
 coinbasevault.onrender.com
 coinbasewalletsupport.vercel.app
 coinbaseweb3wallet.com
-colemancarlo418htj2.workers.dev
 com-login.cc
 com-microsoft-onedrive.ca
 com-microsoftonline-ondrive.ca
 com-onedrive-folder.com
 com-user.cc
 com.tl
-confirm-icloud.com
 connect-trezorr-io-start-us.pages.dev
 correosncr.cc
 creyt.cl
+cryptoagent.top
 ct.ws
 customercareassist.com
 daservglobal.com
@@ -151,7 +148,6 @@ discoveryloft.com
 docs-google.com
 docs-ledgrr-eng.square.site
 documentviewonline.com
-dpd-comat.cc
 dpd-lalnira.click
 dpd-norvexa.com
 dpd-packages.club
@@ -268,6 +264,7 @@ facebookpageslinkk.blogspot.com
 facebooksecurityhelp.blogspot.com
 facebookshops.best
 facebooksociallink.blogspot.com
+facebookteamhelp.blogspot.com
 facebookverifyyouraccount.blogspot.com
 facebookwebsite9.blogspot.com
 fedexairline.shop
@@ -278,7 +275,6 @@ flyingnepal.com
 fmclassicos.com
 fnamazon.com
 forsakens-crew-teman-facebook.blogspot.com
-fotos-icloud.info
 fwh.is
 gestorweb.cl
 ggzh-google.com.cn
@@ -340,7 +336,6 @@ icloudhelp.com
 images--google.com
 info-facebook.blogspot.com
 iniciamazon.com.br
-innapreston544306gwtjh64s.workers.dev
 instagram-2-blond.vercel.app
 instagram-account-verify.vercel.app
 instagram-baittouts-login.blogspot.com
@@ -354,6 +349,7 @@ instagram-groupe-invite.vercel.app
 instagram-inky.vercel.app
 instagram-jennifer.blogspot.com
 instagram-login-account.vercel.app
+instagram-login-page-navy.vercel.app
 instagram-login-pi-seven.vercel.app
 instagram-new-version.vercel.app
 instagram-one-alpha.vercel.app
@@ -402,7 +398,6 @@ isha-dev.com
 itau-cassino.com
 itau-snowy.vercel.app
 jayaram0550.github.io
-jc-bianance.cn
 kcucoin-login.gitbook.io
 kraken--17att.net
 kraken-cc.com
@@ -420,22 +415,18 @@ kucoinnxlogis.gitbook.io
 kucoinprologin.gitbook.io
 kucoinrewards.blogspot.com
 kucoinspro.com
-ld-icloud.com
-ld-icloud.info
 ledger-live-login-web.square.site
 ledzer-live.square.site
 leia-santander.vercel.app
 livepackagetracking.com
 lobster-cloud.com
 log-in-facebook.blogspot.com
-login-appleid.info
 login-coinbase.net
 login-facebookaccount.blogspot.com
 login-my-facebook.blogspot.com
 login-page-instagram.blogspot.com
 login-page-instagram.vercel.app
 lovefive-facebook.blogspot.com
-lulitagood544305gw10tr7g.workers.dev
 ly-facebook.blogspot.com
 m--whatsapp.com
 m-facebookk.com.vn
@@ -451,8 +442,6 @@ mail.manage-cashapp-accountinformation.165-154-255-254.cpanel.site
 mail.verification-amaz0n-u6tl5.162-222-205-219.cpanel.site
 mail.verification-amaz0n-u8aw2.162-222-205-219.cpanel.site
 mail.verification-amaz0n-u8tk6.162-222-205-219.cpanel.site
-mail.verification-amaz0n-udebx.162-222-205-219.cpanel.site
-mail.verification-amaz0n-usysg.162-222-205-219.cpanel.site
 manage-cashapp-accountinformation.165-154-255-254.cpanel.site
 map-findmy-signin.live
 mb-facebook.blogspot.com
@@ -572,6 +561,7 @@ pt-instagram.blogspot.com
 pub-0cfebde8c0e84b7c8d3ca8168e9e7217.r2.dev
 qubetracker.com
 r-facebook.blogspot.com
+ratereset.net
 rbxprime.vip
 recover-paypal-p73809.com
 recreate-instagrampage.vercel.app
@@ -596,10 +586,8 @@ samplel-ks6yxvur5-instagramm.vercel.app
 santander-dev-week.vercel.app
 santanderarena.cl
 santandercitas.com
-santanderentingcitaprevia.es
 saque-instagram.com
 schubert-kamphausen.de
-sckraken.com
 search.er.in
 secure-inbox.com
 securedsupport-coinbase.com
@@ -612,6 +600,7 @@ sexy-whatsapp.blogspot.com
 signin-myspace.com
 sk-facebook.blogspot.com
 smallflyingarts.net
+spcx14f.com
 spotify-client-beta.vercel.app
 spotify-ggx2.onrender.com
 spotify-login-teal.vercel.app
@@ -631,8 +620,6 @@ steuerquimica.cl
 strutsupportsystems.com
 sue-wellsfargo.com
 sugar-outlook.com
-support-apple.help
-support-appleld.info
 support-coinbase-help.vercel.app
 support-konto-netflix.com
 support-netflix-konto.com
@@ -643,7 +630,6 @@ support.zoom.us.on1.d165.dpdns.org
 support.zoom.us.trojan.d165.dpdns.org
 support.zoom.us.vless.d165.dpdns.org
 support24h.app
-supporte-icloud.com
 swatantradisha.com
 swift-hsbc.com
 systeme.io
@@ -653,10 +639,8 @@ tara-facebook.blogspot.com
 tb-facebook.blogspot.com
 teams-google.com
 temporary.site
-test198.icu
 theamazon.vercel.app
 therelayservice.com
-tlmco.org
 trackingnumbers.org
 trezo-webs.zapier.app
 trezo.shop
@@ -691,14 +675,12 @@ verification-amaz0n-u8aw2.162-222-205-219.cpanel.site
 verify-google-app.netlify.app
 verify-instagram-account.vercel.app
 verifytoken.com
-view-microsoft.com
 viewclass.com
 viewpackagetracking.com
 vinted-order453.com
 vodafone-business-berlin.store
 vpnuse.eu.org
 wap--whatsapp.com
-waplusapks.net
 wapstatic--whatsapp.com
 webaccess-alert.com
 webpage-edge-start-trezo.pages.dev
@@ -717,7 +699,6 @@ whatsapp11-cnj.pages.dev
 whatsapp724.blogspot.com
 whatsappai.co.il
 whatsappapk.org
-whatsappbrz.pages.dev
 whatsappcampaign.online
 whatsappfreewhatsapp.blogspot.com
 whatsappo-ten.vercel.app
@@ -738,10 +719,8 @@ www.www.www.login.microsoftonline-billing-verification-secured-help.8-219-97-148
 www.www.www.www.appleid-support-security-verify.8-219-97-148.cpanel.site
 www.www.www.www.netflix-dashboard-login.8-219-97-148.cpanel.site
 www.www.www.www.www.appleid-support-security-verify.8-219-97-148.cpanel.site
-wwwroblox.com.pl
 xcellservices.com
 xr-amazon.com
-yahoo-messenger-vn.pages.dev
 yahoo888.xyz
 yahool.com.cn
 ylpt5-6u4-dpdb-dl6vz-10122026-aa.pages.dev
