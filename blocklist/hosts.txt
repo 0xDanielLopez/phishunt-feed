@@ -1,6 +1,6 @@
 # phishunt.io blocklist - hosts file format
-# Entries: 726
-# Updated: 2026-12-23T13:50:30Z
+# Entries: 725
+# Updated: 2026-12-23T22:57:33Z
 # License: CC0 1.0
 # Source: https://phishunt.io/blocklist/hosts.txt
 # https://phishunt.io
@@ -113,7 +113,6 @@
 0.0.0.0 coinbase-help.onrender.com
 0.0.0.0 coinbase-invest.com
 0.0.0.0 coinbase-redirector.web.app
-0.0.0.0 coinbase-rewards.weebly.com
 0.0.0.0 coinbase-signin.firebaseapp.com
 0.0.0.0 coinbase-signin.web.app
 0.0.0.0 coinbase-supportdesk.vercel.app
@@ -135,11 +134,13 @@
 0.0.0.0 com-user.cc
 0.0.0.0 com.tl
 0.0.0.0 connect-trezorr-io-start-us.pages.dev
+0.0.0.0 coretechstructure.com
 0.0.0.0 correosncr.cc
 0.0.0.0 creyt.cl
 0.0.0.0 cryptoagent.top
 0.0.0.0 ct.ws
 0.0.0.0 customercareassist.com
+0.0.0.0 customersupport-bankofamerica.com
 0.0.0.0 daservglobal.com
 0.0.0.0 de-paypal-sec.com
 0.0.0.0 delacion.com
@@ -147,7 +148,6 @@
 0.0.0.0 discoveryloft.com
 0.0.0.0 docs-google.com
 0.0.0.0 docs-ledgrr-eng.square.site
-0.0.0.0 documentviewonline.com
 0.0.0.0 dpd-lalnira.click
 0.0.0.0 dpd-norvexa.com
 0.0.0.0 dpd-packages.club
@@ -300,12 +300,10 @@
 0.0.0.0 googlemapp.com
 0.0.0.0 googleme-cc.duckdns.org
 0.0.0.0 googlemeets.live
-0.0.0.0 googleoa.com
 0.0.0.0 googleplaiby.com
 0.0.0.0 googleplaydown.com
 0.0.0.0 googleplsky.com
 0.0.0.0 googlerelayinbox.blogspot.com
-0.0.0.0 googlesupportt.netlify.app
 0.0.0.0 googleyahooaol.com
 0.0.0.0 granometrics.io
 0.0.0.0 grupodns.com.br
@@ -327,6 +325,7 @@
 0.0.0.0 ic1oud-id.click
 0.0.0.0 icloud-a-in.com
 0.0.0.0 icloud-find.us
+0.0.0.0 icloud-findmy.dev
 0.0.0.0 icloud-finm.com
 0.0.0.0 icloud-fotos.app
 0.0.0.0 icloud.ag
@@ -615,7 +614,6 @@
 0.0.0.0 sso-auth-login.net
 0.0.0.0 start-faq-trezr.pages.dev
 0.0.0.0 steamcommunity.ing
-0.0.0.0 steampoweredq.com
 0.0.0.0 steuerquimica.cl
 0.0.0.0 strutsupportsystems.com
 0.0.0.0 sue-wellsfargo.com
@@ -630,7 +628,6 @@
 0.0.0.0 support.zoom.us.trojan.d165.dpdns.org
 0.0.0.0 support.zoom.us.vless.d165.dpdns.org
 0.0.0.0 support24h.app
-0.0.0.0 swatantradisha.com
 0.0.0.0 swift-hsbc.com
 0.0.0.0 systeme.io
 0.0.0.0 t4-kraken.com
@@ -639,6 +636,7 @@
 0.0.0.0 tb-facebook.blogspot.com
 0.0.0.0 teams-google.com
 0.0.0.0 temporary.site
+0.0.0.0 test198.icu
 0.0.0.0 theamazon.vercel.app
 0.0.0.0 therelayservice.com
 0.0.0.0 trackingnumbers.org
@@ -663,6 +661,7 @@
 0.0.0.0 updata.net.cn
 0.0.0.0 us-trezr-start.pages.dev
 0.0.0.0 us-us05web-id2721.workers.dev
+0.0.0.0 us73zoom.us
 0.0.0.0 usps-vmts.azurewebsites.net
 0.0.0.0 uspsaunitedworkforce.com
 0.0.0.0 uspssmartparcellocker.tech
@@ -672,7 +671,6 @@
 0.0.0.0 v0-trezor-suite-website.vercel.app
 0.0.0.0 verificaordine-vinted.com
 0.0.0.0 verification-amaz0n-u8aw2.162-222-205-219.cpanel.site
-0.0.0.0 verify-google-app.netlify.app
 0.0.0.0 verify-instagram-account.vercel.app
 0.0.0.0 verifytoken.com
 0.0.0.0 viewclass.com
@@ -720,6 +718,7 @@
 0.0.0.0 www.www.www.www.netflix-dashboard-login.8-219-97-148.cpanel.site
 0.0.0.0 www.www.www.www.www.appleid-support-security-verify.8-219-97-148.cpanel.site
 0.0.0.0 xcellservices.com
+0.0.0.0 xfinitylog.mywire.org
 0.0.0.0 xr-amazon.com
 0.0.0.0 yahoo888.xyz
 0.0.0.0 yahool.com.cn
