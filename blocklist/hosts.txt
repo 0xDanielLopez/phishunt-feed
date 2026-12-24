@@ -1,6 +1,6 @@
 # phishunt.io blocklist - hosts file format
-# Entries: 725
-# Updated: 2026-12-23T22:57:33Z
+# Entries: 721
+# Updated: 2026-12-24T06:06:18Z
 # License: CC0 1.0
 # Source: https://phishunt.io/blocklist/hosts.txt
 # https://phishunt.io
@@ -40,7 +40,6 @@
 0.0.0.0 amazon-slots.digital
 0.0.0.0 americanexpresstransportation.com
 0.0.0.0 amnesiacuracao.com
-0.0.0.0 anthropic-ipo.live
 0.0.0.0 app-facebook.vercel.app
 0.0.0.0 app-whatsapp-hl.com
 0.0.0.0 app81-facebook.blogspot.com
@@ -96,6 +95,7 @@
 0.0.0.0 cashapp-account-recovery-verify.165-154-255-254.cpanel.site
 0.0.0.0 cashapp-account-security-check.165-154-255-254.cpanel.site
 0.0.0.0 cashappps.com
+0.0.0.0 cc-binance.hl.cn
 0.0.0.0 cek-profil-facebook-com1fgv234vdxytr6.blogspot.com
 0.0.0.0 celalnuriakgun.com
 0.0.0.0 centre-google.com
@@ -119,9 +119,11 @@
 0.0.0.0 coinbase-vault.onrender.com
 0.0.0.0 coinbase.am.in
 0.0.0.0 coinbaseassets.com
+0.0.0.0 coinbaseguard.com
 0.0.0.0 coinbasehelpmgmt.com
 0.0.0.0 coinbaseplogininin.gitbook.io
 0.0.0.0 coinbaseprotect.com
+0.0.0.0 coinbaserescue.com
 0.0.0.0 coinbases-support.vercel.app
 0.0.0.0 coinbaseupdate.weebly.com
 0.0.0.0 coinbasevault.onrender.com
@@ -137,7 +139,6 @@
 0.0.0.0 coretechstructure.com
 0.0.0.0 correosncr.cc
 0.0.0.0 creyt.cl
-0.0.0.0 cryptoagent.top
 0.0.0.0 ct.ws
 0.0.0.0 customercareassist.com
 0.0.0.0 customersupport-bankofamerica.com
@@ -275,14 +276,15 @@
 0.0.0.0 fmclassicos.com
 0.0.0.0 fnamazon.com
 0.0.0.0 forsakens-crew-teman-facebook.blogspot.com
+0.0.0.0 fort-google.live
 0.0.0.0 fwh.is
 0.0.0.0 gestorweb.cl
 0.0.0.0 ggzh-google.com.cn
 0.0.0.0 gls-protect.pro
+0.0.0.0 goaexplocation.com
 0.0.0.0 goku8.workers.dev
 0.0.0.0 google-advertising.co.za
 0.0.0.0 google-alerter.com
-0.0.0.0 google-amazon-ultraman.cc
 0.0.0.0 google-apk.com
 0.0.0.0 google-k12-alert.com
 0.0.0.0 google1208.com
@@ -339,7 +341,6 @@
 0.0.0.0 instagram-account-verify.vercel.app
 0.0.0.0 instagram-baittouts-login.blogspot.com
 0.0.0.0 instagram-change-password.blogspot.com
-0.0.0.0 instagram-chi.vercel.app
 0.0.0.0 instagram-copy.vercel.app
 0.0.0.0 instagram-fe.vercel.app
 0.0.0.0 instagram-five-gamma.vercel.app
@@ -448,7 +449,6 @@
 0.0.0.0 meet-googlee46347975696.pages.dev
 0.0.0.0 meet-googlee7563454656.pages.dev
 0.0.0.0 meet-googlee7823629056.pages.dev
-0.0.0.0 mentallevel.es
 0.0.0.0 meraksoul.com
 0.0.0.0 mercadonagpt-pt.fyi
 0.0.0.0 metalix.pk
@@ -582,11 +582,13 @@
 0.0.0.0 sa-onedrive.com
 0.0.0.0 sagers.com
 0.0.0.0 samplel-ks6yxvur5-instagramm.vercel.app
+0.0.0.0 samuell334.github.io
 0.0.0.0 santander-dev-week.vercel.app
 0.0.0.0 santanderarena.cl
 0.0.0.0 santandercitas.com
 0.0.0.0 saque-instagram.com
 0.0.0.0 schubert-kamphausen.de
+0.0.0.0 scotiaonline-preventfraud-scotiabank.com
 0.0.0.0 search.er.in
 0.0.0.0 secure-inbox.com
 0.0.0.0 securedsupport-coinbase.com
@@ -599,12 +601,10 @@
 0.0.0.0 signin-myspace.com
 0.0.0.0 sk-facebook.blogspot.com
 0.0.0.0 smallflyingarts.net
-0.0.0.0 spcx14f.com
 0.0.0.0 spotify-client-beta.vercel.app
 0.0.0.0 spotify-ggx2.onrender.com
 0.0.0.0 spotify-login-teal.vercel.app
 0.0.0.0 spotify-prasum.netlify.app
-0.0.0.0 spotifybd.netlify.app
 0.0.0.0 spotifycareerswebsite.com
 0.0.0.0 spotifypremium.sh
 0.0.0.0 spotifypremiumapk.pk
@@ -665,13 +665,11 @@
 0.0.0.0 usps-vmts.azurewebsites.net
 0.0.0.0 uspsaunitedworkforce.com
 0.0.0.0 uspssmartparcellocker.tech
-0.0.0.0 uspsstampcollectors.com
 0.0.0.0 uspstamps.top
 0.0.0.0 v0-rebrand-to-coinbase.vercel.app
 0.0.0.0 v0-trezor-suite-website.vercel.app
 0.0.0.0 verificaordine-vinted.com
 0.0.0.0 verification-amaz0n-u8aw2.162-222-205-219.cpanel.site
-0.0.0.0 verify-instagram-account.vercel.app
 0.0.0.0 verifytoken.com
 0.0.0.0 viewclass.com
 0.0.0.0 viewpackagetracking.com
@@ -680,6 +678,7 @@
 0.0.0.0 vpnuse.eu.org
 0.0.0.0 wap--whatsapp.com
 0.0.0.0 wapstatic--whatsapp.com
+0.0.0.0 wasmer.app
 0.0.0.0 webaccess-alert.com
 0.0.0.0 webpage-edge-start-trezo.pages.dev
 0.0.0.0 weeblysite.com
@@ -688,8 +687,6 @@
 0.0.0.0 whats-web-whatsapp.com
 0.0.0.0 whatsapp-adeline-amara-angelica.vercel.app
 0.0.0.0 whatsapp-dp-images.in
-0.0.0.0 whatsapp-fast.vercel.app
-0.0.0.0 whatsapp-iamsuyash.vercel.app
 0.0.0.0 whatsapp-verify.blogspot.com
 0.0.0.0 whatsapp.blogspot.com
 0.0.0.0 whatsapp.my.canvasite.cn
@@ -718,7 +715,6 @@
 0.0.0.0 www.www.www.www.netflix-dashboard-login.8-219-97-148.cpanel.site
 0.0.0.0 www.www.www.www.www.appleid-support-security-verify.8-219-97-148.cpanel.site
 0.0.0.0 xcellservices.com
-0.0.0.0 xfinitylog.mywire.org
 0.0.0.0 xr-amazon.com
 0.0.0.0 yahoo888.xyz
 0.0.0.0 yahool.com.cn

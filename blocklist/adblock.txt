@@ -1,6 +1,6 @@
 ! phishunt.io blocklist - uBlock Origin / AdGuard filter list
-! Entries: 725
-! Updated: 2026-12-23T22:57:33Z
+! Entries: 721
+! Updated: 2026-12-24T06:06:18Z
 ! License: CC0 1.0
 ! Source: https://phishunt.io/blocklist/adblock.txt
 ! https://phishunt.io
@@ -40,7 +40,6 @@
 ||amazon-slots.digital^
 ||americanexpresstransportation.com^
 ||amnesiacuracao.com^
-||anthropic-ipo.live^
 ||app-facebook.vercel.app^
 ||app-whatsapp-hl.com^
 ||app81-facebook.blogspot.com^
@@ -96,6 +95,7 @@
 ||cashapp-account-recovery-verify.165-154-255-254.cpanel.site^
 ||cashapp-account-security-check.165-154-255-254.cpanel.site^
 ||cashappps.com^
+||cc-binance.hl.cn^
 ||cek-profil-facebook-com1fgv234vdxytr6.blogspot.com^
 ||celalnuriakgun.com^
 ||centre-google.com^
@@ -119,9 +119,11 @@
 ||coinbase-vault.onrender.com^
 ||coinbase.am.in^
 ||coinbaseassets.com^
+||coinbaseguard.com^
 ||coinbasehelpmgmt.com^
 ||coinbaseplogininin.gitbook.io^
 ||coinbaseprotect.com^
+||coinbaserescue.com^
 ||coinbases-support.vercel.app^
 ||coinbaseupdate.weebly.com^
 ||coinbasevault.onrender.com^
@@ -137,7 +139,6 @@
 ||coretechstructure.com^
 ||correosncr.cc^
 ||creyt.cl^
-||cryptoagent.top^
 ||ct.ws^
 ||customercareassist.com^
 ||customersupport-bankofamerica.com^
@@ -275,14 +276,15 @@
 ||fmclassicos.com^
 ||fnamazon.com^
 ||forsakens-crew-teman-facebook.blogspot.com^
+||fort-google.live^
 ||fwh.is^
 ||gestorweb.cl^
 ||ggzh-google.com.cn^
 ||gls-protect.pro^
+||goaexplocation.com^
 ||goku8.workers.dev^
 ||google-advertising.co.za^
 ||google-alerter.com^
-||google-amazon-ultraman.cc^
 ||google-apk.com^
 ||google-k12-alert.com^
 ||google1208.com^
@@ -339,7 +341,6 @@
 ||instagram-account-verify.vercel.app^
 ||instagram-baittouts-login.blogspot.com^
 ||instagram-change-password.blogspot.com^
-||instagram-chi.vercel.app^
 ||instagram-copy.vercel.app^
 ||instagram-fe.vercel.app^
 ||instagram-five-gamma.vercel.app^
@@ -448,7 +449,6 @@
 ||meet-googlee46347975696.pages.dev^
 ||meet-googlee7563454656.pages.dev^
 ||meet-googlee7823629056.pages.dev^
-||mentallevel.es^
 ||meraksoul.com^
 ||mercadonagpt-pt.fyi^
 ||metalix.pk^
@@ -582,11 +582,13 @@
 ||sa-onedrive.com^
 ||sagers.com^
 ||samplel-ks6yxvur5-instagramm.vercel.app^
+||samuell334.github.io^
 ||santander-dev-week.vercel.app^
 ||santanderarena.cl^
 ||santandercitas.com^
 ||saque-instagram.com^
 ||schubert-kamphausen.de^
+||scotiaonline-preventfraud-scotiabank.com^
 ||search.er.in^
 ||secure-inbox.com^
 ||securedsupport-coinbase.com^
@@ -599,12 +601,10 @@
 ||signin-myspace.com^
 ||sk-facebook.blogspot.com^
 ||smallflyingarts.net^
-||spcx14f.com^
 ||spotify-client-beta.vercel.app^
 ||spotify-ggx2.onrender.com^
 ||spotify-login-teal.vercel.app^
 ||spotify-prasum.netlify.app^
-||spotifybd.netlify.app^
 ||spotifycareerswebsite.com^
 ||spotifypremium.sh^
 ||spotifypremiumapk.pk^
@@ -665,13 +665,11 @@
 ||usps-vmts.azurewebsites.net^
 ||uspsaunitedworkforce.com^
 ||uspssmartparcellocker.tech^
-||uspsstampcollectors.com^
 ||uspstamps.top^
 ||v0-rebrand-to-coinbase.vercel.app^
 ||v0-trezor-suite-website.vercel.app^
 ||verificaordine-vinted.com^
 ||verification-amaz0n-u8aw2.162-222-205-219.cpanel.site^
-||verify-instagram-account.vercel.app^
 ||verifytoken.com^
 ||viewclass.com^
 ||viewpackagetracking.com^
@@ -680,6 +678,7 @@
 ||vpnuse.eu.org^
 ||wap--whatsapp.com^
 ||wapstatic--whatsapp.com^
+||wasmer.app^
 ||webaccess-alert.com^
 ||webpage-edge-start-trezo.pages.dev^
 ||weeblysite.com^
@@ -688,8 +687,6 @@
 ||whats-web-whatsapp.com^
 ||whatsapp-adeline-amara-angelica.vercel.app^
 ||whatsapp-dp-images.in^
-||whatsapp-fast.vercel.app^
-||whatsapp-iamsuyash.vercel.app^
 ||whatsapp-verify.blogspot.com^
 ||whatsapp.blogspot.com^
 ||whatsapp.my.canvasite.cn^
@@ -718,7 +715,6 @@
 ||www.www.www.www.netflix-dashboard-login.8-219-97-148.cpanel.site^
 ||www.www.www.www.www.appleid-support-security-verify.8-219-97-148.cpanel.site^
 ||xcellservices.com^
-||xfinitylog.mywire.org^
 ||xr-amazon.com^
 ||yahoo888.xyz^
 ||yahool.com.cn^
