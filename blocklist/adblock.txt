@@ -1,6 +1,6 @@
 ! phishunt.io blocklist - uBlock Origin / AdGuard filter list
-! Entries: 724
-! Updated: 2026-12-24T13:54:32Z
+! Entries: 734
+! Updated: 2026-12-24T22:56:20Z
 ! License: CC0 1.0
 ! Source: https://phishunt.io/blocklist/adblock.txt
 ! https://phishunt.io
@@ -12,6 +12,7 @@
 ||19349144-coinbase.com^
 ||1lets3.com^
 ||2017-facebook.blogspot.com^
+||32.microsofth.com^
 ||8331202-coinbase.com^
 ||838328-coinbase.com^
 ||a2zapk.co^
@@ -40,6 +41,7 @@
 ||amazon-slots.digital^
 ||americanexpresstransportation.com^
 ||amnesiacuracao.com^
+||api.icloudhelp.com^
 ||app-facebook.vercel.app^
 ||app-whatsapp-hl.com^
 ||app81-facebook.blogspot.com^
@@ -79,6 +81,7 @@
 ||binanceuz.co^
 ||binancewallett.blogspot.com^
 ||binancezhongwenguanwangdd.org.cn^
+||blog.ww6.icloudhelp.com^
 ||bluewinggallery.com^
 ||bnext.es^
 ||boost-coinbase-verify.firebaseapp.com^
@@ -98,7 +101,6 @@
 ||cc-binance.hl.cn^
 ||cek-profil-facebook-com1fgv234vdxytr6.blogspot.com^
 ||celalnuriakgun.com^
-||centre-google.com^
 ||chat-whatsapp-phi.vercel.app^
 ||chatgpt-breaf.com^
 ||chatgpt-vwas-us.com^
@@ -137,6 +139,7 @@
 ||connect-trezorr-io-start-us.pages.dev^
 ||coretechstructure.com^
 ||correosncr.cc^
+||cpcontacts.icloudhelp.com^
 ||creyt.cl^
 ||ct.ws^
 ||customercareassist.com^
@@ -236,7 +239,6 @@
 ||facebookaccountsmanager.blogspot.com^
 ||facebookbfacebook.blogspot.com^
 ||facebookctf.vercel.app^
-||facebookes.com^
 ||facebookfakelogin.blogspot.com^
 ||facebookhints.blogspot.com^
 ||facebookk.blogspot.com^
@@ -332,7 +334,6 @@
 ||icloud.ag^
 ||icloud.edu.kg^
 ||icloud.you^
-||icloudhelp.com^
 ||images--google.com^
 ||info-facebook.blogspot.com^
 ||iniciamazon.com.br^
@@ -397,6 +398,7 @@
 ||itau-cassino.com^
 ||itau-snowy.vercel.app^
 ||jayaram0550.github.io^
+||js-binance.cn^
 ||kcucoin-login.gitbook.io^
 ||kraken--17att.net^
 ||kraken-cc.com^
@@ -414,6 +416,7 @@
 ||kucoinprologin.gitbook.io^
 ||kucoinrewards.blogspot.com^
 ||kucoinspro.com^
+||kunden-revolut.online^
 ||ledger-live-login-web.square.site^
 ||ledzer-live.square.site^
 ||leia-santander.vercel.app^
@@ -425,6 +428,7 @@
 ||login-my-facebook.blogspot.com^
 ||login-page-instagram.blogspot.com^
 ||login-page-instagram.vercel.app^
+||login.icloudhelp.com^
 ||lovefive-facebook.blogspot.com^
 ||ly-facebook.blogspot.com^
 ||m--whatsapp.com^
@@ -520,6 +524,7 @@
 ||opensealogin1.blogspot.com^
 ||openseavxr.vercel.app^
 ||orientethanol.com^
+||outlook-0ffice365.com^
 ||outlook-mailer.com^
 ||outlook-notifications.com^
 ||outlook1.cc^
@@ -599,6 +604,7 @@
 ||seurexpress.wpenginepowered.com^
 ||sexy-whatsapp.blogspot.com^
 ||shm.to^
+||shop.ww6.icloudhelp.com^
 ||signin-myspace.com^
 ||sk-facebook.blogspot.com^
 ||smallflyingarts.net^
@@ -609,7 +615,6 @@
 ||spotifycareerswebsite.com^
 ||spotifypremium.sh^
 ||spotifypremiumapk.pk^
-||spotifypremiummodapk.com.co^
 ||spotifypremiumz.net^
 ||sslip.io^
 ||sso-auth-login.net^
@@ -636,6 +641,8 @@
 ||tara-facebook.blogspot.com^
 ||tb-facebook.blogspot.com^
 ||teams-google.com^
+||teams.microsofth.com^
+||technet.microsofth.com^
 ||temporary.site^
 ||test198.icu^
 ||theamazon.vercel.app^
@@ -662,9 +669,9 @@
 ||twitterkk.com^
 ||undian-whatsapp58.blogspot.com^
 ||updata.net.cn^
+||update.microsofth.com^
 ||us-trezr-start.pages.dev^
 ||us-us05web-id2721.workers.dev^
-||us73zoom.us^
 ||usps-vmts.azurewebsites.net^
 ||uspsaunitedworkforce.com^
 ||uspssmartparcellocker.tech^
@@ -685,6 +692,7 @@
 ||webaccess-alert.com^
 ||webpage-edge-start-trezo.pages.dev^
 ||weeblysite.com^
+||wellsfargo-finance.com^
 ||wellsfargobanking.app^
 ||wellsfargopayments.com^
 ||whats-web-whatsapp.com^
@@ -705,7 +713,9 @@
 ||whatsappwebred.blogspot.com^
 ||whatsappwebtop.blogspot.com^
 ||whatsappzen.com^
+||winget.microsofth.com^
 ||wise-transfer.com^
+||wvd.microsofth.com^
 ||ww-facebook.blogspot.com^
 ||www-uspstracking.com^
 ||www.dashboard-netflix-en-us-verification.8-219-97-148.cpanel.site^
