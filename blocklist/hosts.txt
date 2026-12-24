@@ -1,6 +1,6 @@
 # phishunt.io blocklist - hosts file format
-# Entries: 721
-# Updated: 2026-12-24T06:06:18Z
+# Entries: 724
+# Updated: 2026-12-24T13:54:32Z
 # License: CC0 1.0
 # Source: https://phishunt.io/blocklist/hosts.txt
 # https://phishunt.io
@@ -55,6 +55,7 @@
 0.0.0.0 att-mail-com-110087.square.site
 0.0.0.0 attmailerupdate-108544.square.site
 0.0.0.0 authaccess-control.com
+0.0.0.0 authorised-support.com
 0.0.0.0 avaturefed.net
 0.0.0.0 b35159-facebookebertlangcom-3133.site.rb-hosting.io
 0.0.0.0 bankofamericatreasury.info
@@ -87,7 +88,6 @@
 0.0.0.0 bradesco-principalconvite.world
 0.0.0.0 bradescoconviteblackclub.world
 0.0.0.0 bradescodigital-american.express
-0.0.0.0 bradesconvitecenturion.com
 0.0.0.0 bradescoprincipalinvestimentos.com
 0.0.0.0 brasil-facebook.blogspot.com
 0.0.0.0 buscarmi-icloud.app
@@ -129,7 +129,6 @@
 0.0.0.0 coinbasevault.onrender.com
 0.0.0.0 coinbasewalletsupport.vercel.app
 0.0.0.0 coinbaseweb3wallet.com
-0.0.0.0 com-login.cc
 0.0.0.0 com-microsoft-onedrive.ca
 0.0.0.0 com-microsoftonline-ondrive.ca
 0.0.0.0 com-onedrive-folder.com
@@ -234,10 +233,10 @@
 0.0.0.0 facebook-xi-coral.vercel.app
 0.0.0.0 facebook1019key.blogspot.com
 0.0.0.0 facebook24-facebook.blogspot.com
-0.0.0.0 facebookaccount.net
 0.0.0.0 facebookaccountsmanager.blogspot.com
 0.0.0.0 facebookbfacebook.blogspot.com
 0.0.0.0 facebookctf.vercel.app
+0.0.0.0 facebookes.com
 0.0.0.0 facebookfakelogin.blogspot.com
 0.0.0.0 facebookhints.blogspot.com
 0.0.0.0 facebookk.blogspot.com
@@ -460,7 +459,6 @@
 0.0.0.0 metamask-web.vercel.app
 0.0.0.0 metamaskdiuxtension.gitbook.io
 0.0.0.0 metamaskemailverification.com
-0.0.0.0 metamaskeswallet.gitbook.io
 0.0.0.0 metamaskextensionnn.gitbook.io
 0.0.0.0 metamaskiologii.gitbook.io
 0.0.0.0 metamasksdiohrome.gitbook.io
@@ -556,8 +554,10 @@
 0.0.0.0 prestamo-santander-cliente.vercel.app
 0.0.0.0 prodrivers.eu
 0.0.0.0 profil-facebook-saya.blogspot.com
+0.0.0.0 proxy-gateway.pages.dev
 0.0.0.0 pt-instagram.blogspot.com
 0.0.0.0 pub-0cfebde8c0e84b7c8d3ca8168e9e7217.r2.dev
+0.0.0.0 pub-d7a50a1b6759481fb72019684b23f207.r2.dev
 0.0.0.0 qubetracker.com
 0.0.0.0 r-facebook.blogspot.com
 0.0.0.0 ratereset.net
@@ -598,6 +598,7 @@
 0.0.0.0 seurespana2.wpenginepowered.com
 0.0.0.0 seurexpress.wpenginepowered.com
 0.0.0.0 sexy-whatsapp.blogspot.com
+0.0.0.0 shm.to
 0.0.0.0 signin-myspace.com
 0.0.0.0 sk-facebook.blogspot.com
 0.0.0.0 smallflyingarts.net
@@ -647,8 +648,10 @@
 0.0.0.0 trezor-bridge--sso.pages.dev
 0.0.0.0 trezor-eo-startd.pages.dev
 0.0.0.0 trezor-io--guide-us.pages.dev
+0.0.0.0 trezor-support.dynv6.net
 0.0.0.0 trezorguide.vercel.app
 0.0.0.0 trezorsuite-app.gitbook.io
+0.0.0.0 trezorwlthrds.gitbook.io
 0.0.0.0 truegamefishing.com
 0.0.0.0 trust-wallet-eligibility.vercel.app
 0.0.0.0 trust-wallet-omega.vercel.app

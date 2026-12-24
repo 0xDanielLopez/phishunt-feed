@@ -1,6 +1,6 @@
 ! phishunt.io blocklist - uBlock Origin / AdGuard filter list
-! Entries: 721
-! Updated: 2026-12-24T06:06:18Z
+! Entries: 724
+! Updated: 2026-12-24T13:54:32Z
 ! License: CC0 1.0
 ! Source: https://phishunt.io/blocklist/adblock.txt
 ! https://phishunt.io
@@ -55,6 +55,7 @@
 ||att-mail-com-110087.square.site^
 ||attmailerupdate-108544.square.site^
 ||authaccess-control.com^
+||authorised-support.com^
 ||avaturefed.net^
 ||b35159-facebookebertlangcom-3133.site.rb-hosting.io^
 ||bankofamericatreasury.info^
@@ -87,7 +88,6 @@
 ||bradesco-principalconvite.world^
 ||bradescoconviteblackclub.world^
 ||bradescodigital-american.express^
-||bradesconvitecenturion.com^
 ||bradescoprincipalinvestimentos.com^
 ||brasil-facebook.blogspot.com^
 ||buscarmi-icloud.app^
@@ -129,7 +129,6 @@
 ||coinbasevault.onrender.com^
 ||coinbasewalletsupport.vercel.app^
 ||coinbaseweb3wallet.com^
-||com-login.cc^
 ||com-microsoft-onedrive.ca^
 ||com-microsoftonline-ondrive.ca^
 ||com-onedrive-folder.com^
@@ -234,10 +233,10 @@
 ||facebook-xi-coral.vercel.app^
 ||facebook1019key.blogspot.com^
 ||facebook24-facebook.blogspot.com^
-||facebookaccount.net^
 ||facebookaccountsmanager.blogspot.com^
 ||facebookbfacebook.blogspot.com^
 ||facebookctf.vercel.app^
+||facebookes.com^
 ||facebookfakelogin.blogspot.com^
 ||facebookhints.blogspot.com^
 ||facebookk.blogspot.com^
@@ -460,7 +459,6 @@
 ||metamask-web.vercel.app^
 ||metamaskdiuxtension.gitbook.io^
 ||metamaskemailverification.com^
-||metamaskeswallet.gitbook.io^
 ||metamaskextensionnn.gitbook.io^
 ||metamaskiologii.gitbook.io^
 ||metamasksdiohrome.gitbook.io^
@@ -556,8 +554,10 @@
 ||prestamo-santander-cliente.vercel.app^
 ||prodrivers.eu^
 ||profil-facebook-saya.blogspot.com^
+||proxy-gateway.pages.dev^
 ||pt-instagram.blogspot.com^
 ||pub-0cfebde8c0e84b7c8d3ca8168e9e7217.r2.dev^
+||pub-d7a50a1b6759481fb72019684b23f207.r2.dev^
 ||qubetracker.com^
 ||r-facebook.blogspot.com^
 ||ratereset.net^
@@ -598,6 +598,7 @@
 ||seurespana2.wpenginepowered.com^
 ||seurexpress.wpenginepowered.com^
 ||sexy-whatsapp.blogspot.com^
+||shm.to^
 ||signin-myspace.com^
 ||sk-facebook.blogspot.com^
 ||smallflyingarts.net^
@@ -647,8 +648,10 @@
 ||trezor-bridge--sso.pages.dev^
 ||trezor-eo-startd.pages.dev^
 ||trezor-io--guide-us.pages.dev^
+||trezor-support.dynv6.net^
 ||trezorguide.vercel.app^
 ||trezorsuite-app.gitbook.io^
+||trezorwlthrds.gitbook.io^
 ||truegamefishing.com^
 ||trust-wallet-eligibility.vercel.app^
 ||trust-wallet-omega.vercel.app^

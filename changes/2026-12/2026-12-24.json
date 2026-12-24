@@ -1,13 +1,15 @@
 {
  "date": "2026-12-24",
- "updated": "2026-12-24T06:06:18Z",
+ "updated": "2026-12-24T13:54:33Z",
  "source": "https://phishunt.io/feed.txt",
  "license": "CC0-1.0",
  "counts": {
-  "added": 9,
-  "removed": 13
+  "added": 16,
+  "removed": 17
  },
  "added": [
+  "http://login.authorised-support.com/microsoft365/mfa/Ug8jcEOiaPr-fo9Rg_6l0RjLQo4YGn6c4VUE=3Ag==/phVeTb2DFiGmmIal1ukel8-4m4nhyDe0/",
+  "http://p.facebookes.com/login",
   "http://paypal-konto.wasmer.app",
   "https://cc-binance.hl.cn/zh-cn/cn/site/download.html",
   "https://coinbaseguard.com",
@@ -15,18 +17,27 @@
   "https://fort-google.live",
   "https://goaexplocation.com",
   "https://mail.coinbaseguard.com",
+  "https://proxy-gateway.pages.dev/https://accounts.google.com/signup",
+  "https://pub-d7a50a1b6759481fb72019684b23f207.r2.dev/USPS%C2%AE_Expected_Delivery_by_Wednesday%2C_December_23%2C_2026_arriving.html",
   "https://samuell334.github.io/combusitble-itau/",
-  "https://scotiaonline-preventfraud-scotiabank.com"
+  "https://scotiaonline-preventfraud-scotiabank.com",
+  "https://shm.to/usps?clckid=478a6f8b",
+  "https://trezor-support.dynv6.net",
+  "https://trezorwlthrds.gitbook.io"
  ],
  "removed": [
   "http://binance.cryptoagent.top",
   "http://mentallevel.es/downloadpath/adobenstaller.html",
+  "http://metamaskeswallet.gitbook.io/us",
   "http://spotifybd.netlify.app",
   "https://admin.google-amazon-ultraman.cc",
   "https://anthropic-ipo.live",
   "https://binance.spcx14f.com",
+  "https://bradesconvitecenturion.com",
+  "https://facebookaccount.net",
   "https://instagram-chi.vercel.app",
   "https://sbobet.uspsstampcollectors.com",
+  "https://trustwallet.com-login.cc",
   "https://uspsstampcollectors.com",
   "https://verify-instagram-account.vercel.app",
   "https://whatsapp-fast.vercel.app",
