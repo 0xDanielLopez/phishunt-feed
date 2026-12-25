@@ -1,6 +1,6 @@
 ! phishunt.io blocklist - uBlock Origin / AdGuard filter list
-! Entries: 734
-! Updated: 2026-12-24T22:56:20Z
+! Entries: 726
+! Updated: 2026-12-25T06:01:07Z
 ! License: CC0 1.0
 ! Source: https://phishunt.io/blocklist/adblock.txt
 ! https://phishunt.io
@@ -13,6 +13,7 @@
 ||1lets3.com^
 ||2017-facebook.blogspot.com^
 ||32.microsofth.com^
+||394394-coinbase.com^
 ||8331202-coinbase.com^
 ||838328-coinbase.com^
 ||a2zapk.co^
@@ -48,6 +49,7 @@
 ||apple-account-check.com^
 ||apple-cl0ud.com^
 ||appleid-icloudmac.com^
+||appleid.icloudhelp.com^
 ||appweb-wetransfer-assurances.world^
 ||aramazon.yachts^
 ||arbisoft.pk^
@@ -82,7 +84,6 @@
 ||binancewallett.blogspot.com^
 ||binancezhongwenguanwangdd.org.cn^
 ||blog.ww6.icloudhelp.com^
-||bluewinggallery.com^
 ||bnext.es^
 ||boost-coinbase-verify.firebaseapp.com^
 ||boost-coinbase-verify.web.app^
@@ -119,6 +120,7 @@
 ||coinbase-signin.web.app^
 ||coinbase-supportdesk.vercel.app^
 ||coinbase-vault.onrender.com^
+||coinbase-wallet-login.org^
 ||coinbase.am.in^
 ||coinbaseassets.com^
 ||coinbaseguard.com^
@@ -134,10 +136,7 @@
 ||com-microsoft-onedrive.ca^
 ||com-microsoftonline-ondrive.ca^
 ||com-onedrive-folder.com^
-||com-user.cc^
-||com.tl^
 ||connect-trezorr-io-start-us.pages.dev^
-||coretechstructure.com^
 ||correosncr.cc^
 ||cpcontacts.icloudhelp.com^
 ||creyt.cl^
@@ -233,6 +232,7 @@
 ||facebook-visitantes.blogspot.com^
 ||facebook-vn-com.blogspot.com^
 ||facebook-vu.blogspot.com^
+||facebook-work.pages.dev^
 ||facebook-xi-coral.vercel.app^
 ||facebook1019key.blogspot.com^
 ||facebook24-facebook.blogspot.com^
@@ -313,12 +313,14 @@
 ||gruposuplidores.com^
 ||hashnode.dev^
 ||hellzing.my.id^
+||help-ledger-live-login-wallet-suppo-two.vercel.app^
 ||help-ledger-live-loginwallet-suppor.vercel.app^
 ||help-trezo-en-docs.pages.dev^
 ||hk-whatsapp-live.com^
 ||hk-whatsapp-now.com^
 ||hk-whatsapp-talk.com^
 ||home-suite-trezor-io.pages.dev^
+||homezh-binance.com.cn^
 ||hopkinstrusted-onedrive.com^
 ||hopkintrusted-onedrive.com^
 ||hotmail-two.vercel.app^
@@ -327,11 +329,8 @@
 ||hsbcukswift.net^
 ||ic1oud-id.click^
 ||icloud-a-in.com^
-||icloud-find.us^
-||icloud-findmy.dev^
 ||icloud-finm.com^
 ||icloud-fotos.app^
-||icloud.ag^
 ||icloud.edu.kg^
 ||icloud.you^
 ||images--google.com^
@@ -412,7 +411,6 @@
 ||kucoinlogin.blogspot.com^
 ||kucoinloginii-1.gitbook.io^
 ||kucoinloign.gitbook.io^
-||kucoinnxlogis.gitbook.io^
 ||kucoinprologin.gitbook.io^
 ||kucoinrewards.blogspot.com^
 ||kucoinspro.com^
@@ -428,7 +426,6 @@
 ||login-my-facebook.blogspot.com^
 ||login-page-instagram.blogspot.com^
 ||login-page-instagram.vercel.app^
-||login.icloudhelp.com^
 ||lovefive-facebook.blogspot.com^
 ||ly-facebook.blogspot.com^
 ||m--whatsapp.com^
@@ -464,7 +461,6 @@
 ||metamaskdiuxtension.gitbook.io^
 ||metamaskemailverification.com^
 ||metamaskextensionnn.gitbook.io^
-||metamaskiologii.gitbook.io^
 ||metamasksdiohrome.gitbook.io^
 ||metamaskuxlogen.gitbook.io^
 ||mi-santander.com^
@@ -482,7 +478,6 @@
 ||microsoftsafety.com^
 ||microsoftsignin.azurewebsites.net^
 ||microsoftwordob.blogspot.com^
-||mirror-google.com^
 ||monjaro-amazon.com^
 ||moonstream-instagram-com.vercel.app^
 ||my-coinbase.vercel.app^
@@ -553,6 +548,7 @@
 ||plat-forme.com^
 ||platform-kraken.cc^
 ||play-amazon.site^
+||play-google.sk^
 ||playstore-google.click^
 ||playstore-google.info^
 ||premio-instagram.com^
@@ -562,7 +558,6 @@
 ||proxy-gateway.pages.dev^
 ||pt-instagram.blogspot.com^
 ||pub-0cfebde8c0e84b7c8d3ca8168e9e7217.r2.dev^
-||pub-d7a50a1b6759481fb72019684b23f207.r2.dev^
 ||qubetracker.com^
 ||r-facebook.blogspot.com^
 ||ratereset.net^
@@ -576,7 +571,6 @@
 ||roblox.com.ee^
 ||roblox.com.et^
 ||roblox.com.gr^
-||roblox.com.kg^
 ||roblox.com.kz^
 ||roblox.com.pt^
 ||roblox.com.ss^
@@ -603,7 +597,6 @@
 ||seurespana2.wpenginepowered.com^
 ||seurexpress.wpenginepowered.com^
 ||sexy-whatsapp.blogspot.com^
-||shm.to^
 ||shop.ww6.icloudhelp.com^
 ||signin-myspace.com^
 ||sk-facebook.blogspot.com^
@@ -671,7 +664,6 @@
 ||updata.net.cn^
 ||update.microsofth.com^
 ||us-trezr-start.pages.dev^
-||us-us05web-id2721.workers.dev^
 ||usps-vmts.azurewebsites.net^
 ||uspsaunitedworkforce.com^
 ||uspssmartparcellocker.tech^

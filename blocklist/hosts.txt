@@ -1,6 +1,6 @@
 # phishunt.io blocklist - hosts file format
-# Entries: 734
-# Updated: 2026-12-24T22:56:19Z
+# Entries: 726
+# Updated: 2026-12-25T06:01:07Z
 # License: CC0 1.0
 # Source: https://phishunt.io/blocklist/hosts.txt
 # https://phishunt.io
@@ -13,6 +13,7 @@
 0.0.0.0 1lets3.com
 0.0.0.0 2017-facebook.blogspot.com
 0.0.0.0 32.microsofth.com
+0.0.0.0 394394-coinbase.com
 0.0.0.0 8331202-coinbase.com
 0.0.0.0 838328-coinbase.com
 0.0.0.0 a2zapk.co
@@ -48,6 +49,7 @@
 0.0.0.0 apple-account-check.com
 0.0.0.0 apple-cl0ud.com
 0.0.0.0 appleid-icloudmac.com
+0.0.0.0 appleid.icloudhelp.com
 0.0.0.0 appweb-wetransfer-assurances.world
 0.0.0.0 aramazon.yachts
 0.0.0.0 arbisoft.pk
@@ -82,7 +84,6 @@
 0.0.0.0 binancewallett.blogspot.com
 0.0.0.0 binancezhongwenguanwangdd.org.cn
 0.0.0.0 blog.ww6.icloudhelp.com
-0.0.0.0 bluewinggallery.com
 0.0.0.0 bnext.es
 0.0.0.0 boost-coinbase-verify.firebaseapp.com
 0.0.0.0 boost-coinbase-verify.web.app
@@ -119,6 +120,7 @@
 0.0.0.0 coinbase-signin.web.app
 0.0.0.0 coinbase-supportdesk.vercel.app
 0.0.0.0 coinbase-vault.onrender.com
+0.0.0.0 coinbase-wallet-login.org
 0.0.0.0 coinbase.am.in
 0.0.0.0 coinbaseassets.com
 0.0.0.0 coinbaseguard.com
@@ -134,10 +136,7 @@
 0.0.0.0 com-microsoft-onedrive.ca
 0.0.0.0 com-microsoftonline-ondrive.ca
 0.0.0.0 com-onedrive-folder.com
-0.0.0.0 com-user.cc
-0.0.0.0 com.tl
 0.0.0.0 connect-trezorr-io-start-us.pages.dev
-0.0.0.0 coretechstructure.com
 0.0.0.0 correosncr.cc
 0.0.0.0 cpcontacts.icloudhelp.com
 0.0.0.0 creyt.cl
@@ -233,6 +232,7 @@
 0.0.0.0 facebook-visitantes.blogspot.com
 0.0.0.0 facebook-vn-com.blogspot.com
 0.0.0.0 facebook-vu.blogspot.com
+0.0.0.0 facebook-work.pages.dev
 0.0.0.0 facebook-xi-coral.vercel.app
 0.0.0.0 facebook1019key.blogspot.com
 0.0.0.0 facebook24-facebook.blogspot.com
@@ -313,12 +313,14 @@
 0.0.0.0 gruposuplidores.com
 0.0.0.0 hashnode.dev
 0.0.0.0 hellzing.my.id
+0.0.0.0 help-ledger-live-login-wallet-suppo-two.vercel.app
 0.0.0.0 help-ledger-live-loginwallet-suppor.vercel.app
 0.0.0.0 help-trezo-en-docs.pages.dev
 0.0.0.0 hk-whatsapp-live.com
 0.0.0.0 hk-whatsapp-now.com
 0.0.0.0 hk-whatsapp-talk.com
 0.0.0.0 home-suite-trezor-io.pages.dev
+0.0.0.0 homezh-binance.com.cn
 0.0.0.0 hopkinstrusted-onedrive.com
 0.0.0.0 hopkintrusted-onedrive.com
 0.0.0.0 hotmail-two.vercel.app
@@ -327,11 +329,8 @@
 0.0.0.0 hsbcukswift.net
 0.0.0.0 ic1oud-id.click
 0.0.0.0 icloud-a-in.com
-0.0.0.0 icloud-find.us
-0.0.0.0 icloud-findmy.dev
 0.0.0.0 icloud-finm.com
 0.0.0.0 icloud-fotos.app
-0.0.0.0 icloud.ag
 0.0.0.0 icloud.edu.kg
 0.0.0.0 icloud.you
 0.0.0.0 images--google.com
@@ -412,7 +411,6 @@
 0.0.0.0 kucoinlogin.blogspot.com
 0.0.0.0 kucoinloginii-1.gitbook.io
 0.0.0.0 kucoinloign.gitbook.io
-0.0.0.0 kucoinnxlogis.gitbook.io
 0.0.0.0 kucoinprologin.gitbook.io
 0.0.0.0 kucoinrewards.blogspot.com
 0.0.0.0 kucoinspro.com
@@ -428,7 +426,6 @@
 0.0.0.0 login-my-facebook.blogspot.com
 0.0.0.0 login-page-instagram.blogspot.com
 0.0.0.0 login-page-instagram.vercel.app
-0.0.0.0 login.icloudhelp.com
 0.0.0.0 lovefive-facebook.blogspot.com
 0.0.0.0 ly-facebook.blogspot.com
 0.0.0.0 m--whatsapp.com
@@ -464,7 +461,6 @@
 0.0.0.0 metamaskdiuxtension.gitbook.io
 0.0.0.0 metamaskemailverification.com
 0.0.0.0 metamaskextensionnn.gitbook.io
-0.0.0.0 metamaskiologii.gitbook.io
 0.0.0.0 metamasksdiohrome.gitbook.io
 0.0.0.0 metamaskuxlogen.gitbook.io
 0.0.0.0 mi-santander.com
@@ -482,7 +478,6 @@
 0.0.0.0 microsoftsafety.com
 0.0.0.0 microsoftsignin.azurewebsites.net
 0.0.0.0 microsoftwordob.blogspot.com
-0.0.0.0 mirror-google.com
 0.0.0.0 monjaro-amazon.com
 0.0.0.0 moonstream-instagram-com.vercel.app
 0.0.0.0 my-coinbase.vercel.app
@@ -553,6 +548,7 @@
 0.0.0.0 plat-forme.com
 0.0.0.0 platform-kraken.cc
 0.0.0.0 play-amazon.site
+0.0.0.0 play-google.sk
 0.0.0.0 playstore-google.click
 0.0.0.0 playstore-google.info
 0.0.0.0 premio-instagram.com
@@ -562,7 +558,6 @@
 0.0.0.0 proxy-gateway.pages.dev
 0.0.0.0 pt-instagram.blogspot.com
 0.0.0.0 pub-0cfebde8c0e84b7c8d3ca8168e9e7217.r2.dev
-0.0.0.0 pub-d7a50a1b6759481fb72019684b23f207.r2.dev
 0.0.0.0 qubetracker.com
 0.0.0.0 r-facebook.blogspot.com
 0.0.0.0 ratereset.net
@@ -576,7 +571,6 @@
 0.0.0.0 roblox.com.ee
 0.0.0.0 roblox.com.et
 0.0.0.0 roblox.com.gr
-0.0.0.0 roblox.com.kg
 0.0.0.0 roblox.com.kz
 0.0.0.0 roblox.com.pt
 0.0.0.0 roblox.com.ss
@@ -603,7 +597,6 @@
 0.0.0.0 seurespana2.wpenginepowered.com
 0.0.0.0 seurexpress.wpenginepowered.com
 0.0.0.0 sexy-whatsapp.blogspot.com
-0.0.0.0 shm.to
 0.0.0.0 shop.ww6.icloudhelp.com
 0.0.0.0 signin-myspace.com
 0.0.0.0 sk-facebook.blogspot.com
@@ -671,7 +664,6 @@
 0.0.0.0 updata.net.cn
 0.0.0.0 update.microsofth.com
 0.0.0.0 us-trezr-start.pages.dev
-0.0.0.0 us-us05web-id2721.workers.dev
 0.0.0.0 usps-vmts.azurewebsites.net
 0.0.0.0 uspsaunitedworkforce.com
 0.0.0.0 uspssmartparcellocker.tech

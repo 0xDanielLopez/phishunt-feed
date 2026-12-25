@@ -1,0 +1,41 @@
+{
+ "date": "2026-12-25",
+ "updated": "2026-12-25T06:01:07Z",
+ "source": "https://phishunt.io/feed.txt",
+ "license": "CC0-1.0",
+ "counts": {
+  "added": 8,
+  "removed": 19
+ },
+ "added": [
+  "https://394394-coinbase.com",
+  "https://appleid.icloudhelp.com",
+  "https://coinbase-wallet-login.org",
+  "https://facebook-work.pages.dev",
+  "https://help-ledger-live-login-wallet-suppo-two.vercel.app/ledger%20form/verify.html",
+  "https://home.homezh-binance.com.cn",
+  "https://homezh-binance.com.cn",
+  "https://play-google.sk"
+ ],
+ "removed": [
+  "http://metamaskiologii.gitbook.io/us",
+  "https://accounts.google.coretechstructure.com",
+  "https://autoconfig.icloud-find.us",
+  "https://autoconfig.icloud-findmy.dev",
+  "https://bluewinggallery.com/tpy/google.html",
+  "https://cpanel.icloud-find.us",
+  "https://cpanel.icloud-findmy.dev",
+  "https://icloud.ag",
+  "https://kucoinnxlogis.gitbook.io",
+  "https://login.icloudhelp.com",
+  "https://mirror-google.com",
+  "https://pub-d7a50a1b6759481fb72019684b23f207.r2.dev/USPS%C2%AE_Expected_Delivery_by_Wednesday%2C_December_23%2C_2026_arriving.html",
+  "https://roblox.com.kg/games/5780210072/Meet-neko?privateServerLinkCode=54488095683126158497358385909252",
+  "https://roblox.com.tl/users/948806420/profile",
+  "https://shm.to/usps?clckid=478a6f8b",
+  "https://trustwallet.com-user.cc",
+  "https://webmail.icloud-find.us",
+  "https://webmail.icloud-findmy.dev",
+  "https://zoom.us-us05web-id2721.workers.dev/x.msi"
+ ]
+}
