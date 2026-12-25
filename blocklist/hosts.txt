@@ -1,6 +1,6 @@
 # phishunt.io blocklist - hosts file format
-# Entries: 726
-# Updated: 2026-12-25T06:01:07Z
+# Entries: 719
+# Updated: 2026-12-25T13:48:59Z
 # License: CC0 1.0
 # Source: https://phishunt.io/blocklist/hosts.txt
 # https://phishunt.io
@@ -13,13 +13,13 @@
 0.0.0.0 1lets3.com
 0.0.0.0 2017-facebook.blogspot.com
 0.0.0.0 32.microsofth.com
-0.0.0.0 394394-coinbase.com
 0.0.0.0 8331202-coinbase.com
 0.0.0.0 838328-coinbase.com
 0.0.0.0 a2zapk.co
 0.0.0.0 a2zapk.dev
 0.0.0.0 account-g00gle-docsign-views.com
 0.0.0.0 acct-goog1e.com
+0.0.0.0 acessoseuemail.com
 0.0.0.0 add-tx2-kraken.com
 0.0.0.0 adobegivesthanks.com
 0.0.0.0 adobeinthepalms.com
@@ -95,7 +95,6 @@
 0.0.0.0 bradescoprincipalinvestimentos.com
 0.0.0.0 brasil-facebook.blogspot.com
 0.0.0.0 buscarmi-icloud.app
-0.0.0.0 case-1346247-coinbase.com
 0.0.0.0 cashapp-account-recovery-verify.165-154-255-254.cpanel.site
 0.0.0.0 cashapp-account-security-check.165-154-255-254.cpanel.site
 0.0.0.0 cashappps.com
@@ -103,7 +102,6 @@
 0.0.0.0 cek-profil-facebook-com1fgv234vdxytr6.blogspot.com
 0.0.0.0 celalnuriakgun.com
 0.0.0.0 chat-whatsapp-phi.vercel.app
-0.0.0.0 chatgpt-breaf.com
 0.0.0.0 chatgpt-vwas-us.com
 0.0.0.0 chatgptown.cn
 0.0.0.0 chatgptuser.cloud
@@ -164,6 +162,7 @@
 0.0.0.0 ec-apple.com
 0.0.0.0 email-microsoft.com
 0.0.0.0 en-trezor-hardware-wallets.pages.dev
+0.0.0.0 eng-starts-trezor-io.pages.dev
 0.0.0.0 epicgenetics.com
 0.0.0.0 epicgtx.com
 0.0.0.0 eu-facebook.blogspot.com
@@ -232,7 +231,6 @@
 0.0.0.0 facebook-visitantes.blogspot.com
 0.0.0.0 facebook-vn-com.blogspot.com
 0.0.0.0 facebook-vu.blogspot.com
-0.0.0.0 facebook-work.pages.dev
 0.0.0.0 facebook-xi-coral.vercel.app
 0.0.0.0 facebook1019key.blogspot.com
 0.0.0.0 facebook24-facebook.blogspot.com
@@ -397,12 +395,10 @@
 0.0.0.0 itau-cassino.com
 0.0.0.0 itau-snowy.vercel.app
 0.0.0.0 jayaram0550.github.io
+0.0.0.0 jobaid.shop
 0.0.0.0 js-binance.cn
 0.0.0.0 kcucoin-login.gitbook.io
-0.0.0.0 kraken--17att.net
-0.0.0.0 kraken-cc.com
 0.0.0.0 kraken-tor.co.com
-0.0.0.0 kraken-v2tor.info
 0.0.0.0 kuc0inlgin2.gitbook.io
 0.0.0.0 kuc0inlgin5.gitbook.io
 0.0.0.0 kucoin-referral-code-pt.vercel.app
@@ -439,7 +435,6 @@
 0.0.0.0 mail.cashapp-secure-account-access.165-154-255-254.cpanel.site
 0.0.0.0 mail.cashapp-verify-payment-info.165-154-255-254.cpanel.site
 0.0.0.0 mail.manage-cashapp-accountinformation.165-154-255-254.cpanel.site
-0.0.0.0 mail.verification-amaz0n-u6tl5.162-222-205-219.cpanel.site
 0.0.0.0 mail.verification-amaz0n-u8aw2.162-222-205-219.cpanel.site
 0.0.0.0 mail.verification-amaz0n-u8tk6.162-222-205-219.cpanel.site
 0.0.0.0 manage-cashapp-accountinformation.165-154-255-254.cpanel.site
@@ -628,7 +623,6 @@
 0.0.0.0 support.zoom.us.vless.d165.dpdns.org
 0.0.0.0 support24h.app
 0.0.0.0 swift-hsbc.com
-0.0.0.0 systeme.io
 0.0.0.0 t4-kraken.com
 0.0.0.0 tamil.bid
 0.0.0.0 tara-facebook.blogspot.com
@@ -648,7 +642,6 @@
 0.0.0.0 trezor-bridge--sso.pages.dev
 0.0.0.0 trezor-eo-startd.pages.dev
 0.0.0.0 trezor-io--guide-us.pages.dev
-0.0.0.0 trezor-support.dynv6.net
 0.0.0.0 trezorguide.vercel.app
 0.0.0.0 trezorsuite-app.gitbook.io
 0.0.0.0 trezorwlthrds.gitbook.io

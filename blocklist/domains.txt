@@ -1,6 +1,6 @@
 # phishunt.io blocklist - plain domain list (Pi-hole compatible)
-# Entries: 726
-# Updated: 2026-12-25T05:51:29Z
+# Entries: 719
+# Updated: 2026-12-25T13:48:17Z
 # License: CC0 1.0
 # Source: https://phishunt.io/blocklist/domains.txt
 # https://phishunt.io
@@ -13,13 +13,13 @@
 1lets3.com
 2017-facebook.blogspot.com
 32.microsofth.com
-394394-coinbase.com
 8331202-coinbase.com
 838328-coinbase.com
 a2zapk.co
 a2zapk.dev
 account-g00gle-docsign-views.com
 acct-goog1e.com
+acessoseuemail.com
 add-tx2-kraken.com
 adobegivesthanks.com
 adobeinthepalms.com
@@ -95,7 +95,6 @@ bradescodigital-american.express
 bradescoprincipalinvestimentos.com
 brasil-facebook.blogspot.com
 buscarmi-icloud.app
-case-1346247-coinbase.com
 cashapp-account-recovery-verify.165-154-255-254.cpanel.site
 cashapp-account-security-check.165-154-255-254.cpanel.site
 cashappps.com
@@ -103,7 +102,6 @@ cc-binance.hl.cn
 cek-profil-facebook-com1fgv234vdxytr6.blogspot.com
 celalnuriakgun.com
 chat-whatsapp-phi.vercel.app
-chatgpt-breaf.com
 chatgpt-vwas-us.com
 chatgptown.cn
 chatgptuser.cloud
@@ -164,6 +162,7 @@ ebayoverseaonline.shop
 ec-apple.com
 email-microsoft.com
 en-trezor-hardware-wallets.pages.dev
+eng-starts-trezor-io.pages.dev
 epicgenetics.com
 epicgtx.com
 eu-facebook.blogspot.com
@@ -232,7 +231,6 @@ facebook-verification-system5.blogspot.com
 facebook-visitantes.blogspot.com
 facebook-vn-com.blogspot.com
 facebook-vu.blogspot.com
-facebook-work.pages.dev
 facebook-xi-coral.vercel.app
 facebook1019key.blogspot.com
 facebook24-facebook.blogspot.com
@@ -397,12 +395,10 @@ isha-dev.com
 itau-cassino.com
 itau-snowy.vercel.app
 jayaram0550.github.io
+jobaid.shop
 js-binance.cn
 kcucoin-login.gitbook.io
-kraken--17att.net
-kraken-cc.com
 kraken-tor.co.com
-kraken-v2tor.info
 kuc0inlgin2.gitbook.io
 kuc0inlgin5.gitbook.io
 kucoin-referral-code-pt.vercel.app
@@ -439,7 +435,6 @@ mail.cashapp-account-security-check.165-154-255-254.cpanel.site
 mail.cashapp-secure-account-access.165-154-255-254.cpanel.site
 mail.cashapp-verify-payment-info.165-154-255-254.cpanel.site
 mail.manage-cashapp-accountinformation.165-154-255-254.cpanel.site
-mail.verification-amaz0n-u6tl5.162-222-205-219.cpanel.site
 mail.verification-amaz0n-u8aw2.162-222-205-219.cpanel.site
 mail.verification-amaz0n-u8tk6.162-222-205-219.cpanel.site
 manage-cashapp-accountinformation.165-154-255-254.cpanel.site
@@ -628,7 +623,6 @@ support.zoom.us.trojan.d165.dpdns.org
 support.zoom.us.vless.d165.dpdns.org
 support24h.app
 swift-hsbc.com
-systeme.io
 t4-kraken.com
 tamil.bid
 tara-facebook.blogspot.com
@@ -648,7 +642,6 @@ trezor---hardwar-wallet.pages.dev
 trezor-bridge--sso.pages.dev
 trezor-eo-startd.pages.dev
 trezor-io--guide-us.pages.dev
-trezor-support.dynv6.net
 trezorguide.vercel.app
 trezorsuite-app.gitbook.io
 trezorwlthrds.gitbook.io
