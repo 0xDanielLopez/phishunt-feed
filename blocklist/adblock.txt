@@ -1,6 +1,6 @@
 ! phishunt.io blocklist - uBlock Origin / AdGuard filter list
-! Entries: 719
-! Updated: 2026-12-25T13:48:59Z
+! Entries: 724
+! Updated: 2026-12-25T22:56:33Z
 ! License: CC0 1.0
 ! Source: https://phishunt.io/blocklist/adblock.txt
 ! https://phishunt.io
@@ -9,7 +9,6 @@
 ||02-facebook-login-page.vercel.app^
 ||0691323-coinbase.com^
 ||1056804.com^
-||19349144-coinbase.com^
 ||1lets3.com^
 ||2017-facebook.blogspot.com^
 ||32.microsofth.com^
@@ -18,8 +17,14 @@
 ||a2zapk.co^
 ||a2zapk.dev^
 ||account-g00gle-docsign-views.com^
+||accounts-co-uk.openai.supertest.icu^
+||accounts-com-ua.openai.supertest.icu^
+||accounts-de.openai.supertest.icu^
+||accounts.google.co.uk.openai.supertest.icu^
+||accounts.google.com.ua.openai.supertest.icu^
+||accounts.google.openai.supertest.icu^
+||accounts.youtube.openai.supertest.icu^
 ||acct-goog1e.com^
-||acessoseuemail.com^
 ||add-tx2-kraken.com^
 ||adobegivesthanks.com^
 ||adobeinthepalms.com^
@@ -123,6 +128,7 @@
 ||coinbaseassets.com^
 ||coinbaseguard.com^
 ||coinbasehelpmgmt.com^
+||coinbasepayment.company^
 ||coinbaseplogininin.gitbook.io^
 ||coinbaseprotect.com^
 ||coinbaserescue.com^
@@ -264,7 +270,6 @@
 ||facebooksecurityhelp.blogspot.com^
 ||facebookshops.best^
 ||facebooksociallink.blogspot.com^
-||facebookteamhelp.blogspot.com^
 ||facebookverifyyouraccount.blogspot.com^
 ||facebookwebsite9.blogspot.com^
 ||fedexairline.shop^
@@ -501,6 +506,7 @@
 ||netflixmedia.com^
 ||netflixquebec.blogspot.com^
 ||netflixsupport.help^
+||netflixvpn.asia^
 ||netflixzap.com^
 ||network-facebook.blogspot.com^
 ||new-netflix-eight.vercel.app^
@@ -565,7 +571,6 @@
 ||roblox.com.bo^
 ||roblox.com.ee^
 ||roblox.com.et^
-||roblox.com.gr^
 ||roblox.com.kz^
 ||roblox.com.pt^
 ||roblox.com.ss^
