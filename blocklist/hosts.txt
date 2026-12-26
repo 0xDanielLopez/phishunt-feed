@@ -1,6 +1,6 @@
 # phishunt.io blocklist - hosts file format
-# Entries: 719
-# Updated: 2026-12-26T13:05:36Z
+# Entries: 715
+# Updated: 2026-12-26T21:51:07Z
 # License: CC0 1.0
 # Source: https://phishunt.io/blocklist/hosts.txt
 # https://phishunt.io
@@ -10,8 +10,6 @@
 0.0.0.0 1056804.com
 0.0.0.0 1lets3.com
 0.0.0.0 2017-facebook.blogspot.com
-0.0.0.0 32.microsofth.com
-0.0.0.0 8331202-coinbase.com
 0.0.0.0 838328-coinbase.com
 0.0.0.0 a2zapk.co
 0.0.0.0 a2zapk.dev
@@ -140,6 +138,7 @@
 0.0.0.0 com-microsoft-onedrive.ca
 0.0.0.0 com-microsoftonline-ondrive.ca
 0.0.0.0 com-onedrive-folder.com
+0.0.0.0 comcastflbulkmarketing.com
 0.0.0.0 connect-trezorr-io-start-us.pages.dev
 0.0.0.0 correosncr.cc
 0.0.0.0 cpcontacts.icloudhelp.com
@@ -286,10 +285,10 @@
 0.0.0.0 gls-protect.pro
 0.0.0.0 goaexplocation.com
 0.0.0.0 goku8.workers.dev
-0.0.0.0 google-advertising.co.za
 0.0.0.0 google-alerter.com
 0.0.0.0 google-apk.com
 0.0.0.0 google-k12-alert.com
+0.0.0.0 google.xn--80ao21a
 0.0.0.0 google1208.com
 0.0.0.0 google1308.com
 0.0.0.0 googleapps.lk
@@ -328,7 +327,6 @@
 0.0.0.0 hotmail-two.vercel.app
 0.0.0.0 hotmail666.com
 0.0.0.0 hsbc-sec.com
-0.0.0.0 ic1oud-id.click
 0.0.0.0 icloud-a-in.com
 0.0.0.0 icloud-finm.com
 0.0.0.0 icloud.edu.kg
@@ -508,13 +506,13 @@
 0.0.0.0 office365licensingsupport.com
 0.0.0.0 onedrive-live-shared-folder-attachment-microsoft365.com
 0.0.0.0 onedrive.business
+0.0.0.0 open-login.io
 0.0.0.0 openanthropic.com
 0.0.0.0 opensea-six.vercel.app
 0.0.0.0 openseadeals.shop
 0.0.0.0 opensealogin1.blogspot.com
 0.0.0.0 openseavxr.vercel.app
 0.0.0.0 orientethanol.com
-0.0.0.0 outlook-0ffice365.com
 0.0.0.0 outlook-mailer.com
 0.0.0.0 outlook-notifications.com
 0.0.0.0 outlook1.cc
@@ -533,6 +531,7 @@
 0.0.0.0 paypal-password.blogspot.com
 0.0.0.0 paypal-sicherheits-check.com
 0.0.0.0 paypal-verify.vercel.app
+0.0.0.0 paypalbusterguanwangrukou.com.cn
 0.0.0.0 paypalcorp.blogspot.com
 0.0.0.0 paypall.shop
 0.0.0.0 perfectgiftchoice.life
@@ -609,6 +608,7 @@
 0.0.0.0 start-faq-trezr.pages.dev
 0.0.0.0 steamcommunity.ing
 0.0.0.0 steuerquimica.cl
+0.0.0.0 strong-whatsapp.hk.cn
 0.0.0.0 strutsupportsystems.com
 0.0.0.0 sue-wellsfargo.com
 0.0.0.0 sugar-outlook.com
@@ -627,8 +627,6 @@
 0.0.0.0 tara-facebook.blogspot.com
 0.0.0.0 tb-facebook.blogspot.com
 0.0.0.0 teams-google.com
-0.0.0.0 teams.microsofth.com
-0.0.0.0 technet.microsofth.com
 0.0.0.0 temporary.site
 0.0.0.0 test198.icu
 0.0.0.0 theamazon.vercel.app
@@ -650,13 +648,12 @@
 0.0.0.0 trustwallet-lime.vercel.app
 0.0.0.0 trustwallet-tokentwtowner.vercel.app
 0.0.0.0 trustwalletindia-beta.vercel.app
-0.0.0.0 trustwalletkart.com
 0.0.0.0 tunishopia.tn
 0.0.0.0 twitterkk.com
 0.0.0.0 undian-whatsapp58.blogspot.com
 0.0.0.0 updata.net.cn
-0.0.0.0 update.microsofth.com
 0.0.0.0 us-trezr-start.pages.dev
+0.0.0.0 us82zoom.us
 0.0.0.0 usps-vmts.azurewebsites.net
 0.0.0.0 uspsaunitedworkforce.com
 0.0.0.0 uspssmartparcellocker.tech
@@ -698,9 +695,7 @@
 0.0.0.0 whatsappwebred.blogspot.com
 0.0.0.0 whatsappwebtop.blogspot.com
 0.0.0.0 whatsappzen.com
-0.0.0.0 winget.microsofth.com
 0.0.0.0 wise-transfer.com
-0.0.0.0 wvd.microsofth.com
 0.0.0.0 ww-facebook.blogspot.com
 0.0.0.0 www-uspstracking.com
 0.0.0.0 www.dashboard-netflix-en-us-verification.8-219-97-148.cpanel.site
@@ -713,6 +708,7 @@
 0.0.0.0 www.www.www.www.netflix-dashboard-login.8-219-97-148.cpanel.site
 0.0.0.0 www.www.www.www.www.appleid-support-security-verify.8-219-97-148.cpanel.site
 0.0.0.0 xcellservices.com
+0.0.0.0 xfinity-internetdeals.com
 0.0.0.0 xr-amazon.com
 0.0.0.0 yahoo888.xyz
 0.0.0.0 yahool.com.cn

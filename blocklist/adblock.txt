@@ -1,6 +1,6 @@
 ! phishunt.io blocklist - uBlock Origin / AdGuard filter list
-! Entries: 719
-! Updated: 2026-12-26T13:05:36Z
+! Entries: 715
+! Updated: 2026-12-26T21:51:07Z
 ! License: CC0 1.0
 ! Source: https://phishunt.io/blocklist/adblock.txt
 ! https://phishunt.io
@@ -10,8 +10,6 @@
 ||1056804.com^
 ||1lets3.com^
 ||2017-facebook.blogspot.com^
-||32.microsofth.com^
-||8331202-coinbase.com^
 ||838328-coinbase.com^
 ||a2zapk.co^
 ||a2zapk.dev^
@@ -140,6 +138,7 @@
 ||com-microsoft-onedrive.ca^
 ||com-microsoftonline-ondrive.ca^
 ||com-onedrive-folder.com^
+||comcastflbulkmarketing.com^
 ||connect-trezorr-io-start-us.pages.dev^
 ||correosncr.cc^
 ||cpcontacts.icloudhelp.com^
@@ -286,10 +285,10 @@
 ||gls-protect.pro^
 ||goaexplocation.com^
 ||goku8.workers.dev^
-||google-advertising.co.za^
 ||google-alerter.com^
 ||google-apk.com^
 ||google-k12-alert.com^
+||google.xn--80ao21a^
 ||google1208.com^
 ||google1308.com^
 ||googleapps.lk^
@@ -328,7 +327,6 @@
 ||hotmail-two.vercel.app^
 ||hotmail666.com^
 ||hsbc-sec.com^
-||ic1oud-id.click^
 ||icloud-a-in.com^
 ||icloud-finm.com^
 ||icloud.edu.kg^
@@ -508,13 +506,13 @@
 ||office365licensingsupport.com^
 ||onedrive-live-shared-folder-attachment-microsoft365.com^
 ||onedrive.business^
+||open-login.io^
 ||openanthropic.com^
 ||opensea-six.vercel.app^
 ||openseadeals.shop^
 ||opensealogin1.blogspot.com^
 ||openseavxr.vercel.app^
 ||orientethanol.com^
-||outlook-0ffice365.com^
 ||outlook-mailer.com^
 ||outlook-notifications.com^
 ||outlook1.cc^
@@ -533,6 +531,7 @@
 ||paypal-password.blogspot.com^
 ||paypal-sicherheits-check.com^
 ||paypal-verify.vercel.app^
+||paypalbusterguanwangrukou.com.cn^
 ||paypalcorp.blogspot.com^
 ||paypall.shop^
 ||perfectgiftchoice.life^
@@ -609,6 +608,7 @@
 ||start-faq-trezr.pages.dev^
 ||steamcommunity.ing^
 ||steuerquimica.cl^
+||strong-whatsapp.hk.cn^
 ||strutsupportsystems.com^
 ||sue-wellsfargo.com^
 ||sugar-outlook.com^
@@ -627,8 +627,6 @@
 ||tara-facebook.blogspot.com^
 ||tb-facebook.blogspot.com^
 ||teams-google.com^
-||teams.microsofth.com^
-||technet.microsofth.com^
 ||temporary.site^
 ||test198.icu^
 ||theamazon.vercel.app^
@@ -650,13 +648,12 @@
 ||trustwallet-lime.vercel.app^
 ||trustwallet-tokentwtowner.vercel.app^
 ||trustwalletindia-beta.vercel.app^
-||trustwalletkart.com^
 ||tunishopia.tn^
 ||twitterkk.com^
 ||undian-whatsapp58.blogspot.com^
 ||updata.net.cn^
-||update.microsofth.com^
 ||us-trezr-start.pages.dev^
+||us82zoom.us^
 ||usps-vmts.azurewebsites.net^
 ||uspsaunitedworkforce.com^
 ||uspssmartparcellocker.tech^
@@ -698,9 +695,7 @@
 ||whatsappwebred.blogspot.com^
 ||whatsappwebtop.blogspot.com^
 ||whatsappzen.com^
-||winget.microsofth.com^
 ||wise-transfer.com^
-||wvd.microsofth.com^
 ||ww-facebook.blogspot.com^
 ||www-uspstracking.com^
 ||www.dashboard-netflix-en-us-verification.8-219-97-148.cpanel.site^
@@ -713,6 +708,7 @@
 ||www.www.www.www.netflix-dashboard-login.8-219-97-148.cpanel.site^
 ||www.www.www.www.www.appleid-support-security-verify.8-219-97-148.cpanel.site^
 ||xcellservices.com^
+||xfinity-internetdeals.com^
 ||xr-amazon.com^
 ||yahoo888.xyz^
 ||yahool.com.cn^

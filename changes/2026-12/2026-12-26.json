@@ -1,36 +1,53 @@
 {
  "date": "2026-12-26",
- "updated": "2026-12-26T13:05:37Z",
+ "updated": "2026-12-26T21:51:07Z",
  "source": "https://phishunt.io/feed.txt",
  "license": "CC0-1.0",
  "counts": {
-  "added": 10,
-  "removed": 12
+  "added": 15,
+  "removed": 24
  },
  "added": [
   "https://accounts-google.site",
   "https://by-binance.cn",
   "https://chat-whatsapp-verif.vercel.app",
+  "https://comcastflbulkmarketing.com",
   "https://estudioballester.com",
   "https://m.by-binance.cn",
-  "https://netflix.ativapp.us",
-  "https://o.outlook-0ffice365.com",
+  "https://mx.google.xn--80ao21a",
+  "https://netflix.ativapp.us/login.php",
+  "https://paypalbusterguanwangrukou.com.cn",
   "https://roblox.com.ag/users/6617/profile",
-  "https://trustwalletkart.com",
-  "https://wap.by-binance.cn"
+  "https://spotify.open-login.io",
+  "https://strong-whatsapp.hk.cn",
+  "https://us82zoom.us",
+  "https://wap.by-binance.cn",
+  "https://xfinity-internetdeals.com"
  ],
  "removed": [
   "http://metalix.pk/wp-includes/z/pdf/AdobeEnglish/index.html",
   "https://0691323-coinbase.com",
+  "https://32.microsofth.com",
+  "https://assets.8331202-coinbase.com",
+  "https://autoconfig.8331202-coinbase.com",
   "https://bradescoconviteblackclub.world",
   "https://bradescoprincipalinvestimentos.com",
   "https://coinbasepayment.company",
   "https://facebook-login-page-kappa.vercel.app",
   "https://fedex.jobaid.shop/query",
+  "https://google-advertising.co.za",
   "https://hsbcukswift.net",
+  "https://ic1oud-id.click",
   "https://icloud-fotos.app",
   "https://icloud-maps.ec-apple.com",
   "https://metamaskuxlogen.gitbook.io",
-  "https://support-konto-netflix.com/antibot/captcha.php"
+  "https://microsoft.outlook-0ffice365.com",
+  "https://outlook-0ffice365.com",
+  "https://support-konto-netflix.com/antibot/captcha.php",
+  "https://teams.microsofth.com",
+  "https://technet.microsofth.com",
+  "https://update.microsofth.com",
+  "https://winget.microsofth.com",
+  "https://wvd.microsofth.com"
  ]
 }
