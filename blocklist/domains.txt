@@ -1,13 +1,12 @@
 # phishunt.io blocklist - plain domain list (Pi-hole compatible)
-# Entries: 729
-# Updated: 2026-12-26T05:39:44Z
+# Entries: 718
+# Updated: 2026-12-26T12:53:56Z
 # License: CC0 1.0
 # Source: https://phishunt.io/blocklist/domains.txt
 # https://phishunt.io
 # Community-reported phishing domains. Use at your own risk.
 
 02-facebook-login-page.vercel.app
-0691323-coinbase.com
 1056804.com
 1lets3.com
 2017-facebook.blogspot.com
@@ -48,7 +47,6 @@ amazon-slots.buzz
 amazon-slots.digital
 americanexpresstransportation.com
 amnesiacuracao.com
-antimoney-laundering.org
 api.icloudhelp.com
 app-facebook.vercel.app
 app-whatsapp-hl.com
@@ -98,7 +96,6 @@ boost-coinbase-verify.web.app
 bradesco-conviteprincipal.com
 bradesco-netempresa.digital
 bradesco-principalconvite.world
-bradescoconviteblackclub.world
 bradescodigital-american.express
 brasil-facebook.blogspot.com
 buscarmi-icloud.app
@@ -168,7 +165,6 @@ e-docssign.net
 ebay-phone-number.blogspot.com
 ebay-seller-center-managedpayments.vercel.app
 ebayoverseaonline.shop
-ec-apple.com
 email-microsoft.com
 en-trezor-hardware-wallets.pages.dev
 eng-starts-trezor-io.pages.dev
@@ -215,7 +211,6 @@ facebook-links.blogspot.com
 facebook-login-be.blogspot.com
 facebook-login-center.vercel.app
 facebook-login-it.blogspot.com
-facebook-login-page-kappa.vercel.app
 facebook-login-page.blogspot.com
 facebook-login-pages.blogspot.com
 facebook-login.vercel.app
@@ -333,11 +328,9 @@ hopkintrusted-onedrive.com
 hotmail-two.vercel.app
 hotmail666.com
 hsbc-sec.com
-hsbcukswift.net
 ic1oud-id.click
 icloud-a-in.com
 icloud-finm.com
-icloud-fotos.app
 icloud.edu.kg
 icloud.you
 images--google.com
@@ -372,7 +365,6 @@ instagram90sedition.vercel.app
 instagramaccount.info
 instagramchatsview999.blogspot.com
 instagramcoverrbrasilinstagram.blogspot.com
-instagramfeed.pages.dev
 instagramfollowers146.blogspot.com
 instagramfollowers7894.blogspot.com
 instagramfollowersfake.blogspot.com
@@ -405,7 +397,6 @@ isha-dev.com
 itau-cassino.com
 itau-snowy.vercel.app
 jayaram0550.github.io
-jobaid.shop
 js-binance.cn
 kcucoin-login.gitbook.io
 kraken-tor.co.com
@@ -456,7 +447,6 @@ meet-googlee7563454656.pages.dev
 meet-googlee7823629056.pages.dev
 meraksoul.com
 mercadonagpt-pt.fyi
-metalix.pk
 metamask-connect.vercel.app
 metamask-login.vercel.app
 metamask-six.vercel.app
@@ -467,7 +457,6 @@ metamaskdiuxtension.gitbook.io
 metamaskemailverification.com
 metamaskextensionnn.gitbook.io
 metamasksdiohrome.gitbook.io
-metamaskuxlogen.gitbook.io
 mi-santander.com
 microsoft-alerts.org
 microsoft-customer-center.gitbook.io

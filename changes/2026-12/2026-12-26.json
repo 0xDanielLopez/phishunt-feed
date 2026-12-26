@@ -1,15 +1,13 @@
 {
  "date": "2026-12-26",
- "updated": "2026-12-26T05:54:31Z",
+ "updated": "2026-12-26T13:05:37Z",
  "source": "https://phishunt.io/feed.txt",
  "license": "CC0-1.0",
  "counts": {
-  "added": 12,
-  "removed": 3
+  "added": 10,
+  "removed": 12
  },
  "added": [
-  "http://instagramfeed.pages.dev",
-  "https://73a2370016b7.paypal-supported.antimoney-laundering.org",
   "https://accounts-google.site",
   "https://by-binance.cn",
   "https://chat-whatsapp-verif.vercel.app",
@@ -17,13 +15,22 @@
   "https://m.by-binance.cn",
   "https://netflix.ativapp.us",
   "https://o.outlook-0ffice365.com",
+  "https://roblox.com.ag/users/6617/profile",
   "https://trustwalletkart.com",
-  "https://wap.by-binance.cn",
-  "https://www27t6.account-paypal.antimoney-laundering.org"
+  "https://wap.by-binance.cn"
  ],
  "removed": [
+  "http://metalix.pk/wp-includes/z/pdf/AdobeEnglish/index.html",
+  "https://0691323-coinbase.com",
+  "https://bradescoconviteblackclub.world",
   "https://bradescoprincipalinvestimentos.com",
   "https://coinbasepayment.company",
+  "https://facebook-login-page-kappa.vercel.app",
+  "https://fedex.jobaid.shop/query",
+  "https://hsbcukswift.net",
+  "https://icloud-fotos.app",
+  "https://icloud-maps.ec-apple.com",
+  "https://metamaskuxlogen.gitbook.io",
   "https://support-konto-netflix.com/antibot/captcha.php"
  ]
 }
