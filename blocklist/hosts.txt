@@ -1,6 +1,6 @@
 # phishunt.io blocklist - hosts file format
 # Entries: 724
-# Updated: 2026-12-25T22:56:33Z
+# Updated: 2026-12-26T05:54:30Z
 # License: CC0 1.0
 # Source: https://phishunt.io/blocklist/hosts.txt
 # https://phishunt.io
@@ -20,6 +20,7 @@
 0.0.0.0 accounts-co-uk.openai.supertest.icu
 0.0.0.0 accounts-com-ua.openai.supertest.icu
 0.0.0.0 accounts-de.openai.supertest.icu
+0.0.0.0 accounts-google.site
 0.0.0.0 accounts.google.co.uk.openai.supertest.icu
 0.0.0.0 accounts.google.com.ua.openai.supertest.icu
 0.0.0.0 accounts.google.openai.supertest.icu
@@ -60,6 +61,7 @@
 0.0.0.0 arbisoft.pk
 0.0.0.0 argocts.com
 0.0.0.0 asso-entrautres.fr
+0.0.0.0 ativapp.us
 0.0.0.0 att-mail-108282.square.site
 0.0.0.0 att-mail-com-110087.square.site
 0.0.0.0 attmailerupdate-108544.square.site
@@ -97,9 +99,9 @@
 0.0.0.0 bradesco-principalconvite.world
 0.0.0.0 bradescoconviteblackclub.world
 0.0.0.0 bradescodigital-american.express
-0.0.0.0 bradescoprincipalinvestimentos.com
 0.0.0.0 brasil-facebook.blogspot.com
 0.0.0.0 buscarmi-icloud.app
+0.0.0.0 by-binance.cn
 0.0.0.0 cashapp-account-recovery-verify.165-154-255-254.cpanel.site
 0.0.0.0 cashapp-account-security-check.165-154-255-254.cpanel.site
 0.0.0.0 cashappps.com
@@ -107,6 +109,7 @@
 0.0.0.0 cek-profil-facebook-com1fgv234vdxytr6.blogspot.com
 0.0.0.0 celalnuriakgun.com
 0.0.0.0 chat-whatsapp-phi.vercel.app
+0.0.0.0 chat-whatsapp-verif.vercel.app
 0.0.0.0 chatgpt-vwas-us.com
 0.0.0.0 chatgptown.cn
 0.0.0.0 chatgptuser.cloud
@@ -128,7 +131,6 @@
 0.0.0.0 coinbaseassets.com
 0.0.0.0 coinbaseguard.com
 0.0.0.0 coinbasehelpmgmt.com
-0.0.0.0 coinbasepayment.company
 0.0.0.0 coinbaseplogininin.gitbook.io
 0.0.0.0 coinbaseprotect.com
 0.0.0.0 coinbaserescue.com
@@ -171,6 +173,7 @@
 0.0.0.0 eng-starts-trezor-io.pages.dev
 0.0.0.0 epicgenetics.com
 0.0.0.0 epicgtx.com
+0.0.0.0 estudioballester.com
 0.0.0.0 eu-facebook.blogspot.com
 0.0.0.0 eventshouse.app
 0.0.0.0 excelsoftcorp.com
@@ -211,7 +214,6 @@
 0.0.0.0 facebook-login-be.blogspot.com
 0.0.0.0 facebook-login-center.vercel.app
 0.0.0.0 facebook-login-it.blogspot.com
-0.0.0.0 facebook-login-page-kappa.vercel.app
 0.0.0.0 facebook-login-page.blogspot.com
 0.0.0.0 facebook-login-pages.blogspot.com
 0.0.0.0 facebook-login.vercel.app
@@ -329,11 +331,9 @@
 0.0.0.0 hotmail-two.vercel.app
 0.0.0.0 hotmail666.com
 0.0.0.0 hsbc-sec.com
-0.0.0.0 hsbcukswift.net
 0.0.0.0 ic1oud-id.click
 0.0.0.0 icloud-a-in.com
 0.0.0.0 icloud-finm.com
-0.0.0.0 icloud-fotos.app
 0.0.0.0 icloud.edu.kg
 0.0.0.0 icloud.you
 0.0.0.0 images--google.com
@@ -618,7 +618,6 @@
 0.0.0.0 sue-wellsfargo.com
 0.0.0.0 sugar-outlook.com
 0.0.0.0 support-coinbase-help.vercel.app
-0.0.0.0 support-konto-netflix.com
 0.0.0.0 support-netflix-konto.com
 0.0.0.0 support-wallet-ledger-live-login-cd-five.vercel.app
 0.0.0.0 support-wallet-ledger-live-login-cd-lyart.vercel.app
@@ -656,6 +655,7 @@
 0.0.0.0 trustwallet-lime.vercel.app
 0.0.0.0 trustwallet-tokentwtowner.vercel.app
 0.0.0.0 trustwalletindia-beta.vercel.app
+0.0.0.0 trustwalletkart.com
 0.0.0.0 tunishopia.tn
 0.0.0.0 twitterkk.com
 0.0.0.0 undian-whatsapp58.blogspot.com

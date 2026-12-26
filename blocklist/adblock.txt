@@ -1,6 +1,6 @@
 ! phishunt.io blocklist - uBlock Origin / AdGuard filter list
 ! Entries: 724
-! Updated: 2026-12-25T22:56:33Z
+! Updated: 2026-12-26T05:54:31Z
 ! License: CC0 1.0
 ! Source: https://phishunt.io/blocklist/adblock.txt
 ! https://phishunt.io
@@ -20,6 +20,7 @@
 ||accounts-co-uk.openai.supertest.icu^
 ||accounts-com-ua.openai.supertest.icu^
 ||accounts-de.openai.supertest.icu^
+||accounts-google.site^
 ||accounts.google.co.uk.openai.supertest.icu^
 ||accounts.google.com.ua.openai.supertest.icu^
 ||accounts.google.openai.supertest.icu^
@@ -60,6 +61,7 @@
 ||arbisoft.pk^
 ||argocts.com^
 ||asso-entrautres.fr^
+||ativapp.us^
 ||att-mail-108282.square.site^
 ||att-mail-com-110087.square.site^
 ||attmailerupdate-108544.square.site^
@@ -97,9 +99,9 @@
 ||bradesco-principalconvite.world^
 ||bradescoconviteblackclub.world^
 ||bradescodigital-american.express^
-||bradescoprincipalinvestimentos.com^
 ||brasil-facebook.blogspot.com^
 ||buscarmi-icloud.app^
+||by-binance.cn^
 ||cashapp-account-recovery-verify.165-154-255-254.cpanel.site^
 ||cashapp-account-security-check.165-154-255-254.cpanel.site^
 ||cashappps.com^
@@ -107,6 +109,7 @@
 ||cek-profil-facebook-com1fgv234vdxytr6.blogspot.com^
 ||celalnuriakgun.com^
 ||chat-whatsapp-phi.vercel.app^
+||chat-whatsapp-verif.vercel.app^
 ||chatgpt-vwas-us.com^
 ||chatgptown.cn^
 ||chatgptuser.cloud^
@@ -128,7 +131,6 @@
 ||coinbaseassets.com^
 ||coinbaseguard.com^
 ||coinbasehelpmgmt.com^
-||coinbasepayment.company^
 ||coinbaseplogininin.gitbook.io^
 ||coinbaseprotect.com^
 ||coinbaserescue.com^
@@ -171,6 +173,7 @@
 ||eng-starts-trezor-io.pages.dev^
 ||epicgenetics.com^
 ||epicgtx.com^
+||estudioballester.com^
 ||eu-facebook.blogspot.com^
 ||eventshouse.app^
 ||excelsoftcorp.com^
@@ -211,7 +214,6 @@
 ||facebook-login-be.blogspot.com^
 ||facebook-login-center.vercel.app^
 ||facebook-login-it.blogspot.com^
-||facebook-login-page-kappa.vercel.app^
 ||facebook-login-page.blogspot.com^
 ||facebook-login-pages.blogspot.com^
 ||facebook-login.vercel.app^
@@ -329,11 +331,9 @@
 ||hotmail-two.vercel.app^
 ||hotmail666.com^
 ||hsbc-sec.com^
-||hsbcukswift.net^
 ||ic1oud-id.click^
 ||icloud-a-in.com^
 ||icloud-finm.com^
-||icloud-fotos.app^
 ||icloud.edu.kg^
 ||icloud.you^
 ||images--google.com^
@@ -618,7 +618,6 @@
 ||sue-wellsfargo.com^
 ||sugar-outlook.com^
 ||support-coinbase-help.vercel.app^
-||support-konto-netflix.com^
 ||support-netflix-konto.com^
 ||support-wallet-ledger-live-login-cd-five.vercel.app^
 ||support-wallet-ledger-live-login-cd-lyart.vercel.app^
@@ -656,6 +655,7 @@
 ||trustwallet-lime.vercel.app^
 ||trustwallet-tokentwtowner.vercel.app^
 ||trustwalletindia-beta.vercel.app^
+||trustwalletkart.com^
 ||tunishopia.tn^
 ||twitterkk.com^
 ||undian-whatsapp58.blogspot.com^

@@ -1,0 +1,29 @@
+{
+ "date": "2026-12-26",
+ "updated": "2026-12-26T05:54:31Z",
+ "source": "https://phishunt.io/feed.txt",
+ "license": "CC0-1.0",
+ "counts": {
+  "added": 12,
+  "removed": 3
+ },
+ "added": [
+  "http://instagramfeed.pages.dev",
+  "https://73a2370016b7.paypal-supported.antimoney-laundering.org",
+  "https://accounts-google.site",
+  "https://by-binance.cn",
+  "https://chat-whatsapp-verif.vercel.app",
+  "https://estudioballester.com",
+  "https://m.by-binance.cn",
+  "https://netflix.ativapp.us",
+  "https://o.outlook-0ffice365.com",
+  "https://trustwalletkart.com",
+  "https://wap.by-binance.cn",
+  "https://www27t6.account-paypal.antimoney-laundering.org"
+ ],
+ "removed": [
+  "https://bradescoprincipalinvestimentos.com",
+  "https://coinbasepayment.company",
+  "https://support-konto-netflix.com/antibot/captcha.php"
+ ]
+}
