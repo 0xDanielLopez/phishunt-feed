@@ -1,6 +1,6 @@
 ! phishunt.io blocklist - uBlock Origin / AdGuard filter list
-! Entries: 725
-! Updated: 2026-12-27T05:47:06Z
+! Entries: 723
+! Updated: 2026-12-27T13:19:16Z
 ! License: CC0 1.0
 ! Source: https://phishunt.io/blocklist/adblock.txt
 ! https://phishunt.io
@@ -15,12 +15,10 @@
 ||a2zapk.co^
 ||a2zapk.dev^
 ||account-g00gle-docsign-views.com^
-||accounts-google.site^
 ||acct-goog1e.com^
 ||add-tx2-kraken.com^
 ||adobegivesthanks.com^
 ||adobeinthepalms.com^
-||aerotechnologies.site^
 ||afkmacro.com^
 ||agentforce.cc^
 ||alibabamobaile.ir^
@@ -45,8 +43,6 @@
 ||app-whatsapp-hl.com^
 ||app81-facebook.blogspot.com^
 ||apple-account-check.com^
-||apple-account-check.top^
-||apple-account-verify.top^
 ||apple-cl0ud.com^
 ||apple-mac-support-repairs-upgrades-service.gr^
 ||appleid-icloudmac.com^
@@ -67,6 +63,7 @@
 ||b35159-facebookebertlangcom-3133.site.rb-hosting.io^
 ||bankofamericatreasury.info^
 ||barclaysea.com^
+||battery-support-ledger-livelogin-e7.vercel.app^
 ||bbvalues.uk^
 ||berbagi-facebook.blogspot.com^
 ||beritanasional.eu.org^
@@ -135,9 +132,11 @@
 ||coinbasevault.onrender.com^
 ||coinbasewalletsupport.vercel.app^
 ||coinbaseweb3wallet.com^
+||com-acc.cc^
 ||com-microsoft-onedrive.ca^
 ||com-microsoftonline-ondrive.ca^
 ||com-onedrive-folder.com^
+||com.tl^
 ||comcastflbulkmarketing.com^
 ||connect-trezorr-io-start-us.pages.dev^
 ||correosncr.cc^
@@ -271,9 +270,9 @@
 ||facebooksociallink.blogspot.com^
 ||facebookverifyyouraccount.blogspot.com^
 ||facebookwebsite9.blogspot.com^
+||fedex-consignment.onrender.com^
 ||fedexairline.shop^
 ||fedexlabelcheck.site^
-||fedexsv.com^
 ||fifa-careerpath.com^
 ||firstjob.me^
 ||flyingnepal.com^
@@ -316,6 +315,7 @@
 ||granometrics.io^
 ||grupodns.com.br^
 ||gruposuplidores.com^
+||hardware-wallete7-ledger-live-login.vercel.app^
 ||hashnode.dev^
 ||hellzing.my.id^
 ||help-ledger-live-login-wallet-suppo-two.vercel.app^
@@ -325,7 +325,6 @@
 ||hk-whatsapp-now.com^
 ||hk-whatsapp-talk.com^
 ||home-suite-trezor-io.pages.dev^
-||homezh-binance.com.cn^
 ||hopkinstrusted-onedrive.com^
 ||hopkintrusted-onedrive.com^
 ||hotmail-two.vercel.app^
@@ -484,7 +483,6 @@
 ||name-chatgpt.com^
 ||neda-facebook.blogspot.com^
 ||netflix-app-u4o2.vercel.app^
-||netflix-catalogue.com^
 ||netflix-clown-blush.vercel.app^
 ||netflix-coral-zeta.vercel.app^
 ||netflix-dashboard-login.8-219-97-148.cpanel.site^
@@ -572,6 +570,7 @@
 ||roblox.com.bo^
 ||roblox.com.ee^
 ||roblox.com.et^
+||roblox.com.gr^
 ||roblox.com.kz^
 ||roblox.com.ps^
 ||roblox.com.pt^
@@ -606,6 +605,7 @@
 ||spotify-client-beta.vercel.app^
 ||spotify-ggx2.onrender.com^
 ||spotify-login-teal.vercel.app^
+||spotify-music-web-player.netlify.app^
 ||spotify-prasum.netlify.app^
 ||spotifycareerswebsite.com^
 ||spotifypremium.sh^
@@ -662,7 +662,6 @@
 ||undian-whatsapp58.blogspot.com^
 ||updata.net.cn^
 ||us-trezr-start.pages.dev^
-||us82zoom.us^
 ||usps-vmts.azurewebsites.net^
 ||uspsaunitedworkforce.com^
 ||uspssmartparcellocker.tech^
@@ -679,7 +678,6 @@
 ||vpnuse.eu.org^
 ||wap--whatsapp.com^
 ||wapstatic--whatsapp.com^
-||wasmer.app^
 ||webaccess-alert.com^
 ||webpage-edge-start-trezo.pages.dev^
 ||weeblysite.com^

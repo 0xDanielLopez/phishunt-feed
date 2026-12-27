@@ -1,6 +1,6 @@
 # phishunt.io blocklist - hosts file format
-# Entries: 725
-# Updated: 2026-12-27T05:47:06Z
+# Entries: 723
+# Updated: 2026-12-27T13:19:16Z
 # License: CC0 1.0
 # Source: https://phishunt.io/blocklist/hosts.txt
 # https://phishunt.io
@@ -15,12 +15,10 @@
 0.0.0.0 a2zapk.co
 0.0.0.0 a2zapk.dev
 0.0.0.0 account-g00gle-docsign-views.com
-0.0.0.0 accounts-google.site
 0.0.0.0 acct-goog1e.com
 0.0.0.0 add-tx2-kraken.com
 0.0.0.0 adobegivesthanks.com
 0.0.0.0 adobeinthepalms.com
-0.0.0.0 aerotechnologies.site
 0.0.0.0 afkmacro.com
 0.0.0.0 agentforce.cc
 0.0.0.0 alibabamobaile.ir
@@ -45,8 +43,6 @@
 0.0.0.0 app-whatsapp-hl.com
 0.0.0.0 app81-facebook.blogspot.com
 0.0.0.0 apple-account-check.com
-0.0.0.0 apple-account-check.top
-0.0.0.0 apple-account-verify.top
 0.0.0.0 apple-cl0ud.com
 0.0.0.0 apple-mac-support-repairs-upgrades-service.gr
 0.0.0.0 appleid-icloudmac.com
@@ -67,6 +63,7 @@
 0.0.0.0 b35159-facebookebertlangcom-3133.site.rb-hosting.io
 0.0.0.0 bankofamericatreasury.info
 0.0.0.0 barclaysea.com
+0.0.0.0 battery-support-ledger-livelogin-e7.vercel.app
 0.0.0.0 bbvalues.uk
 0.0.0.0 berbagi-facebook.blogspot.com
 0.0.0.0 beritanasional.eu.org
@@ -135,9 +132,11 @@
 0.0.0.0 coinbasevault.onrender.com
 0.0.0.0 coinbasewalletsupport.vercel.app
 0.0.0.0 coinbaseweb3wallet.com
+0.0.0.0 com-acc.cc
 0.0.0.0 com-microsoft-onedrive.ca
 0.0.0.0 com-microsoftonline-ondrive.ca
 0.0.0.0 com-onedrive-folder.com
+0.0.0.0 com.tl
 0.0.0.0 comcastflbulkmarketing.com
 0.0.0.0 connect-trezorr-io-start-us.pages.dev
 0.0.0.0 correosncr.cc
@@ -271,9 +270,9 @@
 0.0.0.0 facebooksociallink.blogspot.com
 0.0.0.0 facebookverifyyouraccount.blogspot.com
 0.0.0.0 facebookwebsite9.blogspot.com
+0.0.0.0 fedex-consignment.onrender.com
 0.0.0.0 fedexairline.shop
 0.0.0.0 fedexlabelcheck.site
-0.0.0.0 fedexsv.com
 0.0.0.0 fifa-careerpath.com
 0.0.0.0 firstjob.me
 0.0.0.0 flyingnepal.com
@@ -316,6 +315,7 @@
 0.0.0.0 granometrics.io
 0.0.0.0 grupodns.com.br
 0.0.0.0 gruposuplidores.com
+0.0.0.0 hardware-wallete7-ledger-live-login.vercel.app
 0.0.0.0 hashnode.dev
 0.0.0.0 hellzing.my.id
 0.0.0.0 help-ledger-live-login-wallet-suppo-two.vercel.app
@@ -325,7 +325,6 @@
 0.0.0.0 hk-whatsapp-now.com
 0.0.0.0 hk-whatsapp-talk.com
 0.0.0.0 home-suite-trezor-io.pages.dev
-0.0.0.0 homezh-binance.com.cn
 0.0.0.0 hopkinstrusted-onedrive.com
 0.0.0.0 hopkintrusted-onedrive.com
 0.0.0.0 hotmail-two.vercel.app
@@ -484,7 +483,6 @@
 0.0.0.0 name-chatgpt.com
 0.0.0.0 neda-facebook.blogspot.com
 0.0.0.0 netflix-app-u4o2.vercel.app
-0.0.0.0 netflix-catalogue.com
 0.0.0.0 netflix-clown-blush.vercel.app
 0.0.0.0 netflix-coral-zeta.vercel.app
 0.0.0.0 netflix-dashboard-login.8-219-97-148.cpanel.site
@@ -572,6 +570,7 @@
 0.0.0.0 roblox.com.bo
 0.0.0.0 roblox.com.ee
 0.0.0.0 roblox.com.et
+0.0.0.0 roblox.com.gr
 0.0.0.0 roblox.com.kz
 0.0.0.0 roblox.com.ps
 0.0.0.0 roblox.com.pt
@@ -606,6 +605,7 @@
 0.0.0.0 spotify-client-beta.vercel.app
 0.0.0.0 spotify-ggx2.onrender.com
 0.0.0.0 spotify-login-teal.vercel.app
+0.0.0.0 spotify-music-web-player.netlify.app
 0.0.0.0 spotify-prasum.netlify.app
 0.0.0.0 spotifycareerswebsite.com
 0.0.0.0 spotifypremium.sh
@@ -662,7 +662,6 @@
 0.0.0.0 undian-whatsapp58.blogspot.com
 0.0.0.0 updata.net.cn
 0.0.0.0 us-trezr-start.pages.dev
-0.0.0.0 us82zoom.us
 0.0.0.0 usps-vmts.azurewebsites.net
 0.0.0.0 uspsaunitedworkforce.com
 0.0.0.0 uspssmartparcellocker.tech
@@ -679,7 +678,6 @@
 0.0.0.0 vpnuse.eu.org
 0.0.0.0 wap--whatsapp.com
 0.0.0.0 wapstatic--whatsapp.com
-0.0.0.0 wasmer.app
 0.0.0.0 webaccess-alert.com
 0.0.0.0 webpage-edge-start-trezo.pages.dev
 0.0.0.0 weeblysite.com
