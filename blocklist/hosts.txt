@@ -1,6 +1,6 @@
 # phishunt.io blocklist - hosts file format
-# Entries: 723
-# Updated: 2026-12-27T13:19:16Z
+# Entries: 725
+# Updated: 2026-12-27T22:17:07Z
 # License: CC0 1.0
 # Source: https://phishunt.io/blocklist/hosts.txt
 # https://phishunt.io
@@ -10,6 +10,7 @@
 0.0.0.0 1056804.com
 0.0.0.0 1lets3.com
 0.0.0.0 2017-facebook.blogspot.com
+0.0.0.0 32173-coinbase.com
 0.0.0.0 838328-coinbase.com
 0.0.0.0 95921-kraken.com
 0.0.0.0 a2zapk.co
@@ -26,6 +27,7 @@
 0.0.0.0 allegro.works
 0.0.0.0 amaz0n.com-verification-need-update.162-222-205-219.cpanel.site
 0.0.0.0 amaz0n.com-verification-need-updateam4r.162-222-205-219.cpanel.site
+0.0.0.0 amazon-a.com
 0.0.0.0 amazon-game-online.life
 0.0.0.0 amazon-harshdeep.vercel.app
 0.0.0.0 amazon-order-827b23.netlify.app
@@ -102,6 +104,7 @@
 0.0.0.0 celalnuriakgun.com
 0.0.0.0 chat-whatsapp-phi.vercel.app
 0.0.0.0 chat-whatsapp-verif.vercel.app
+0.0.0.0 chat-whatsappgruppe.pages.dev
 0.0.0.0 chatgpt-vwas-us.com
 0.0.0.0 chatgptown.cn
 0.0.0.0 chatgptuser.cloud
@@ -274,7 +277,6 @@
 0.0.0.0 fedexairline.shop
 0.0.0.0 fedexlabelcheck.site
 0.0.0.0 fifa-careerpath.com
-0.0.0.0 firstjob.me
 0.0.0.0 flyingnepal.com
 0.0.0.0 fmclassicos.com
 0.0.0.0 fnamazon.com
@@ -289,7 +291,6 @@
 0.0.0.0 goku8.workers.dev
 0.0.0.0 google-alerter.com
 0.0.0.0 google-apk.com
-0.0.0.0 google-host-server.com
 0.0.0.0 google-k12-alert.com
 0.0.0.0 google.xn--80ao21a
 0.0.0.0 google1208.com
@@ -301,7 +302,6 @@
 0.0.0.0 googleeptay.com
 0.0.0.0 googleepway.com
 0.0.0.0 googleinboxablerelay.blogspot.com
-0.0.0.0 googlel0gin.netlify.app
 0.0.0.0 googlelikenadav.com
 0.0.0.0 googlelogos.com
 0.0.0.0 googlemapp.com
@@ -335,6 +335,7 @@
 0.0.0.0 icloud-imaps.center
 0.0.0.0 icloud.edu.kg
 0.0.0.0 icloud.you
+0.0.0.0 icloudfindmy.click
 0.0.0.0 idfind-icloud.com
 0.0.0.0 images--google.com
 0.0.0.0 info-facebook.blogspot.com
@@ -464,7 +465,6 @@
 0.0.0.0 microsoft-customer-center.gitbook.io
 0.0.0.0 microsoft-online.gr
 0.0.0.0 microsoft-ssl.com
-0.0.0.0 microsoft-storeupdater.com
 0.0.0.0 microsoft-telemetry.at
 0.0.0.0 microsoft0117.vercel.app
 0.0.0.0 microsoft365businessbasic.com
@@ -508,6 +508,7 @@
 0.0.0.0 network-facebook.blogspot.com
 0.0.0.0 new-netflix-eight.vercel.app
 0.0.0.0 noreply-icloud.app
+0.0.0.0 oa-binance.cn
 0.0.0.0 office365licensingsupport.com
 0.0.0.0 onedrive-live-shared-folder-attachment-microsoft365.com
 0.0.0.0 onedrive.business
@@ -717,6 +718,7 @@
 0.0.0.0 xcellservices.com
 0.0.0.0 xfinity-internetdeals.com
 0.0.0.0 xn--nstagram-skb.net
+0.0.0.0 xp-amazon.com
 0.0.0.0 xr-amazon.com
 0.0.0.0 yahoo888.xyz
 0.0.0.0 yahool.com.cn

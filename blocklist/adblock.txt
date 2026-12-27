@@ -1,6 +1,6 @@
 ! phishunt.io blocklist - uBlock Origin / AdGuard filter list
-! Entries: 723
-! Updated: 2026-12-27T13:19:16Z
+! Entries: 725
+! Updated: 2026-12-27T22:17:08Z
 ! License: CC0 1.0
 ! Source: https://phishunt.io/blocklist/adblock.txt
 ! https://phishunt.io
@@ -10,6 +10,7 @@
 ||1056804.com^
 ||1lets3.com^
 ||2017-facebook.blogspot.com^
+||32173-coinbase.com^
 ||838328-coinbase.com^
 ||95921-kraken.com^
 ||a2zapk.co^
@@ -26,6 +27,7 @@
 ||allegro.works^
 ||amaz0n.com-verification-need-update.162-222-205-219.cpanel.site^
 ||amaz0n.com-verification-need-updateam4r.162-222-205-219.cpanel.site^
+||amazon-a.com^
 ||amazon-game-online.life^
 ||amazon-harshdeep.vercel.app^
 ||amazon-order-827b23.netlify.app^
@@ -102,6 +104,7 @@
 ||celalnuriakgun.com^
 ||chat-whatsapp-phi.vercel.app^
 ||chat-whatsapp-verif.vercel.app^
+||chat-whatsappgruppe.pages.dev^
 ||chatgpt-vwas-us.com^
 ||chatgptown.cn^
 ||chatgptuser.cloud^
@@ -274,7 +277,6 @@
 ||fedexairline.shop^
 ||fedexlabelcheck.site^
 ||fifa-careerpath.com^
-||firstjob.me^
 ||flyingnepal.com^
 ||fmclassicos.com^
 ||fnamazon.com^
@@ -289,7 +291,6 @@
 ||goku8.workers.dev^
 ||google-alerter.com^
 ||google-apk.com^
-||google-host-server.com^
 ||google-k12-alert.com^
 ||google.xn--80ao21a^
 ||google1208.com^
@@ -301,7 +302,6 @@
 ||googleeptay.com^
 ||googleepway.com^
 ||googleinboxablerelay.blogspot.com^
-||googlel0gin.netlify.app^
 ||googlelikenadav.com^
 ||googlelogos.com^
 ||googlemapp.com^
@@ -335,6 +335,7 @@
 ||icloud-imaps.center^
 ||icloud.edu.kg^
 ||icloud.you^
+||icloudfindmy.click^
 ||idfind-icloud.com^
 ||images--google.com^
 ||info-facebook.blogspot.com^
@@ -464,7 +465,6 @@
 ||microsoft-customer-center.gitbook.io^
 ||microsoft-online.gr^
 ||microsoft-ssl.com^
-||microsoft-storeupdater.com^
 ||microsoft-telemetry.at^
 ||microsoft0117.vercel.app^
 ||microsoft365businessbasic.com^
@@ -508,6 +508,7 @@
 ||network-facebook.blogspot.com^
 ||new-netflix-eight.vercel.app^
 ||noreply-icloud.app^
+||oa-binance.cn^
 ||office365licensingsupport.com^
 ||onedrive-live-shared-folder-attachment-microsoft365.com^
 ||onedrive.business^
@@ -717,6 +718,7 @@
 ||xcellservices.com^
 ||xfinity-internetdeals.com^
 ||xn--nstagram-skb.net^
+||xp-amazon.com^
 ||xr-amazon.com^
 ||yahoo888.xyz^
 ||yahool.com.cn^

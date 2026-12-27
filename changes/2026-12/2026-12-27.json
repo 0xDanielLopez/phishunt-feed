@@ -1,29 +1,34 @@
 {
  "date": "2026-12-27",
- "updated": "2026-12-27T13:19:16Z",
+ "updated": "2026-12-27T22:17:08Z",
  "source": "https://phishunt.io/feed.txt",
  "license": "CC0-1.0",
  "counts": {
-  "added": 24,
-  "removed": 17
+  "added": 30,
+  "removed": 19
  },
  "added": [
   "http://coinbase-beryl.vercel.app",
+  "https://32173-coinbase.com",
   "https://95921-kraken.com",
+  "https://amazon-a.com",
   "https://apple-mac-support-repairs-upgrades-service.gr",
   "https://auth-sso--kucoincs.gitbook.io",
   "https://battery-support-ledger-livelogin-e7.vercel.app/ledger%20form/",
+  "https://chat-whatsappgruppe.pages.dev",
   "https://dhl-express-france.com",
   "https://fedex-consignment.onrender.com",
   "https://fedexlabelcheck.site",
-  "https://google-host-server.com",
+  "https://h5.oa-binance.cn",
   "https://hardware-wallete7-ledger-live-login.vercel.app/ledger%20form/",
   "https://icloud-imaps.center",
+  "https://icloudfindmy.click",
   "https://idfind-icloud.com",
   "https://login.38.47.116.64.sslip.io/v3/signin/identifier?continue=https://accounts.google.com/&followup=https://accounts.google.com/&passive=1209600&flowName=GlifWebSignIn&flowEntry=ServiceLogin&dsh=S1025669390:1798345891522416",
+  "https://m.oa-binance.cn",
   "https://netflix-verification.online",
+  "https://oa-binance.cn",
   "https://outlook.dhl-express-france.com",
-  "https://qaisvo8ob606ai.microsoft-storeupdater.com",
   "https://roblox.com.gr/users/784201140219/profile",
   "https://roblox.com.ps/communities/2084801537/unset",
   "https://roblox.com.tl/CreateAccount",
@@ -31,7 +36,8 @@
   "https://srv7-coinbase.com",
   "https://support.folder-onedrive-live.com",
   "https://trustwallet.com-acc.cc",
-  "https://xn--nstagram-skb.net/245679834789145/index.php?id=2284817841&date=RGVjZW1iZXIgMjY=&ts=MjAyNi0xMi0yNlQxNjowNTowMyswMzowMA=="
+  "https://xn--nstagram-skb.net/245679834789145/index.php?id=2284817841&date=RGVjZW1iZXIgMjY=&ts=MjAyNi0xMi0yNlQxNjowNTowMyswMzowMA==",
+  "https://xp-amazon.com"
  ],
  "removed": [
   "http://paypal-konto.wasmer.app",
@@ -44,11 +50,13 @@
   "https://accounts.google.openai.supertest.icu",
   "https://accounts.youtube.openai.supertest.icu",
   "https://fedexsv.com",
+  "https://googlel0gin.netlify.app",
   "https://home.homezh-binance.com.cn",
   "https://homezh-binance.com.cn",
   "https://js-binance.cn",
   "https://m.js-binance.cn",
   "https://netflix-catalogue.com",
+  "https://practicas-santander.firstjob.me",
   "https://us82zoom.us",
   "https://wap.js-binance.cn"
  ]
