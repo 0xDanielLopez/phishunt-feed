@@ -1,6 +1,6 @@
 # phishunt.io blocklist - plain domain list (Pi-hole compatible)
-# Entries: 715
-# Updated: 2026-12-26T21:37:28Z
+# Entries: 725
+# Updated: 2026-12-27T05:43:19Z
 # License: CC0 1.0
 # Source: https://phishunt.io/blocklist/domains.txt
 # https://phishunt.io
@@ -11,21 +11,16 @@
 1lets3.com
 2017-facebook.blogspot.com
 838328-coinbase.com
+95921-kraken.com
 a2zapk.co
 a2zapk.dev
 account-g00gle-docsign-views.com
-accounts-co-uk.openai.supertest.icu
-accounts-com-ua.openai.supertest.icu
-accounts-de.openai.supertest.icu
 accounts-google.site
-accounts.google.co.uk.openai.supertest.icu
-accounts.google.com.ua.openai.supertest.icu
-accounts.google.openai.supertest.icu
-accounts.youtube.openai.supertest.icu
 acct-goog1e.com
 add-tx2-kraken.com
 adobegivesthanks.com
 adobeinthepalms.com
+aerotechnologies.site
 afkmacro.com
 agentforce.cc
 alibabamobaile.ir
@@ -50,7 +45,10 @@ app-facebook.vercel.app
 app-whatsapp-hl.com
 app81-facebook.blogspot.com
 apple-account-check.com
+apple-account-check.top
+apple-account-verify.top
 apple-cl0ud.com
+apple-mac-support-repairs-upgrades-service.gr
 appleid-icloudmac.com
 appleid.icloudhelp.com
 appweb-wetransfer-assurances.world
@@ -62,6 +60,7 @@ ativapp.us
 att-mail-108282.square.site
 att-mail-com-110087.square.site
 attmailerupdate-108544.square.site
+auth-sso--kucoincs.gitbook.io
 authaccess-control.com
 authorised-support.com
 avaturefed.net
@@ -114,6 +113,7 @@ click-facebook.blogspot.com
 cnw-binance.com.cn
 coinbase-109015.square.site
 coinbase-advanced-trial.pages.dev
+coinbase-beryl.vercel.app
 coinbase-connetct.vercel.app
 coinbase-help.onrender.com
 coinbase-invest.com
@@ -150,6 +150,7 @@ daservglobal.com
 de-paypal-sec.com
 delacion.com
 dhl-express-dev.firebaseapp.com
+dhl-express-france.com
 discoveryloft.com
 docs-google.com
 docs-ledgrr-eng.square.site
@@ -271,12 +272,14 @@ facebooksociallink.blogspot.com
 facebookverifyyouraccount.blogspot.com
 facebookwebsite9.blogspot.com
 fedexairline.shop
+fedexlabelcheck.site
 fedexsv.com
 fifa-careerpath.com
 firstjob.me
 flyingnepal.com
 fmclassicos.com
 fnamazon.com
+folder-onedrive-live.com
 forsakens-crew-teman-facebook.blogspot.com
 fort-google.live
 fwh.is
@@ -287,6 +290,7 @@ goaexplocation.com
 goku8.workers.dev
 google-alerter.com
 google-apk.com
+google-host-server.com
 google-k12-alert.com
 google.xn--80ao21a
 google1208.com
@@ -329,8 +333,10 @@ hotmail666.com
 hsbc-sec.com
 icloud-a-in.com
 icloud-finm.com
+icloud-imaps.center
 icloud.edu.kg
 icloud.you
+idfind-icloud.com
 images--google.com
 info-facebook.blogspot.com
 iniciamazon.com.br
@@ -395,7 +401,6 @@ isha-dev.com
 itau-cassino.com
 itau-snowy.vercel.app
 jayaram0550.github.io
-js-binance.cn
 kcucoin-login.gitbook.io
 kraken-tor.co.com
 kuc0inlgin2.gitbook.io
@@ -460,6 +465,7 @@ microsoft-alerts.org
 microsoft-customer-center.gitbook.io
 microsoft-online.gr
 microsoft-ssl.com
+microsoft-storeupdater.com
 microsoft-telemetry.at
 microsoft0117.vercel.app
 microsoft365businessbasic.com
@@ -487,6 +493,7 @@ netflix-homepage-pi.vercel.app
 netflix-signin-update-payment-secured-billing-mainapp.8-219-97-148.cpanel.site
 netflix-updateinfo.com
 netflix-updatepayment.com
+netflix-verification.online
 netflix-web-site-three.vercel.app
 netflix.surf
 netflix6.com
@@ -566,6 +573,7 @@ roblox.com.bo
 roblox.com.ee
 roblox.com.et
 roblox.com.kz
+roblox.com.ps
 roblox.com.pt
 roblox.com.ss
 roblox.com.sy
@@ -603,6 +611,7 @@ spotifycareerswebsite.com
 spotifypremium.sh
 spotifypremiumapk.pk
 spotifypremiumz.net
+srv7-coinbase.com
 sslip.io
 sso-auth-login.net
 start-faq-trezr.pages.dev
@@ -709,6 +718,7 @@ www.www.www.www.netflix-dashboard-login.8-219-97-148.cpanel.site
 www.www.www.www.www.appleid-support-security-verify.8-219-97-148.cpanel.site
 xcellservices.com
 xfinity-internetdeals.com
+xn--nstagram-skb.net
 xr-amazon.com
 yahoo888.xyz
 yahool.com.cn

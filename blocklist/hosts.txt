@@ -1,6 +1,6 @@
 # phishunt.io blocklist - hosts file format
-# Entries: 715
-# Updated: 2026-12-26T21:51:07Z
+# Entries: 725
+# Updated: 2026-12-27T05:47:06Z
 # License: CC0 1.0
 # Source: https://phishunt.io/blocklist/hosts.txt
 # https://phishunt.io
@@ -11,21 +11,16 @@
 0.0.0.0 1lets3.com
 0.0.0.0 2017-facebook.blogspot.com
 0.0.0.0 838328-coinbase.com
+0.0.0.0 95921-kraken.com
 0.0.0.0 a2zapk.co
 0.0.0.0 a2zapk.dev
 0.0.0.0 account-g00gle-docsign-views.com
-0.0.0.0 accounts-co-uk.openai.supertest.icu
-0.0.0.0 accounts-com-ua.openai.supertest.icu
-0.0.0.0 accounts-de.openai.supertest.icu
 0.0.0.0 accounts-google.site
-0.0.0.0 accounts.google.co.uk.openai.supertest.icu
-0.0.0.0 accounts.google.com.ua.openai.supertest.icu
-0.0.0.0 accounts.google.openai.supertest.icu
-0.0.0.0 accounts.youtube.openai.supertest.icu
 0.0.0.0 acct-goog1e.com
 0.0.0.0 add-tx2-kraken.com
 0.0.0.0 adobegivesthanks.com
 0.0.0.0 adobeinthepalms.com
+0.0.0.0 aerotechnologies.site
 0.0.0.0 afkmacro.com
 0.0.0.0 agentforce.cc
 0.0.0.0 alibabamobaile.ir
@@ -50,7 +45,10 @@
 0.0.0.0 app-whatsapp-hl.com
 0.0.0.0 app81-facebook.blogspot.com
 0.0.0.0 apple-account-check.com
+0.0.0.0 apple-account-check.top
+0.0.0.0 apple-account-verify.top
 0.0.0.0 apple-cl0ud.com
+0.0.0.0 apple-mac-support-repairs-upgrades-service.gr
 0.0.0.0 appleid-icloudmac.com
 0.0.0.0 appleid.icloudhelp.com
 0.0.0.0 appweb-wetransfer-assurances.world
@@ -62,6 +60,7 @@
 0.0.0.0 att-mail-108282.square.site
 0.0.0.0 att-mail-com-110087.square.site
 0.0.0.0 attmailerupdate-108544.square.site
+0.0.0.0 auth-sso--kucoincs.gitbook.io
 0.0.0.0 authaccess-control.com
 0.0.0.0 authorised-support.com
 0.0.0.0 avaturefed.net
@@ -114,6 +113,7 @@
 0.0.0.0 cnw-binance.com.cn
 0.0.0.0 coinbase-109015.square.site
 0.0.0.0 coinbase-advanced-trial.pages.dev
+0.0.0.0 coinbase-beryl.vercel.app
 0.0.0.0 coinbase-connetct.vercel.app
 0.0.0.0 coinbase-help.onrender.com
 0.0.0.0 coinbase-invest.com
@@ -150,6 +150,7 @@
 0.0.0.0 de-paypal-sec.com
 0.0.0.0 delacion.com
 0.0.0.0 dhl-express-dev.firebaseapp.com
+0.0.0.0 dhl-express-france.com
 0.0.0.0 discoveryloft.com
 0.0.0.0 docs-google.com
 0.0.0.0 docs-ledgrr-eng.square.site
@@ -271,12 +272,14 @@
 0.0.0.0 facebookverifyyouraccount.blogspot.com
 0.0.0.0 facebookwebsite9.blogspot.com
 0.0.0.0 fedexairline.shop
+0.0.0.0 fedexlabelcheck.site
 0.0.0.0 fedexsv.com
 0.0.0.0 fifa-careerpath.com
 0.0.0.0 firstjob.me
 0.0.0.0 flyingnepal.com
 0.0.0.0 fmclassicos.com
 0.0.0.0 fnamazon.com
+0.0.0.0 folder-onedrive-live.com
 0.0.0.0 forsakens-crew-teman-facebook.blogspot.com
 0.0.0.0 fort-google.live
 0.0.0.0 fwh.is
@@ -287,6 +290,7 @@
 0.0.0.0 goku8.workers.dev
 0.0.0.0 google-alerter.com
 0.0.0.0 google-apk.com
+0.0.0.0 google-host-server.com
 0.0.0.0 google-k12-alert.com
 0.0.0.0 google.xn--80ao21a
 0.0.0.0 google1208.com
@@ -329,8 +333,10 @@
 0.0.0.0 hsbc-sec.com
 0.0.0.0 icloud-a-in.com
 0.0.0.0 icloud-finm.com
+0.0.0.0 icloud-imaps.center
 0.0.0.0 icloud.edu.kg
 0.0.0.0 icloud.you
+0.0.0.0 idfind-icloud.com
 0.0.0.0 images--google.com
 0.0.0.0 info-facebook.blogspot.com
 0.0.0.0 iniciamazon.com.br
@@ -395,7 +401,6 @@
 0.0.0.0 itau-cassino.com
 0.0.0.0 itau-snowy.vercel.app
 0.0.0.0 jayaram0550.github.io
-0.0.0.0 js-binance.cn
 0.0.0.0 kcucoin-login.gitbook.io
 0.0.0.0 kraken-tor.co.com
 0.0.0.0 kuc0inlgin2.gitbook.io
@@ -460,6 +465,7 @@
 0.0.0.0 microsoft-customer-center.gitbook.io
 0.0.0.0 microsoft-online.gr
 0.0.0.0 microsoft-ssl.com
+0.0.0.0 microsoft-storeupdater.com
 0.0.0.0 microsoft-telemetry.at
 0.0.0.0 microsoft0117.vercel.app
 0.0.0.0 microsoft365businessbasic.com
@@ -487,6 +493,7 @@
 0.0.0.0 netflix-signin-update-payment-secured-billing-mainapp.8-219-97-148.cpanel.site
 0.0.0.0 netflix-updateinfo.com
 0.0.0.0 netflix-updatepayment.com
+0.0.0.0 netflix-verification.online
 0.0.0.0 netflix-web-site-three.vercel.app
 0.0.0.0 netflix.surf
 0.0.0.0 netflix6.com
@@ -566,6 +573,7 @@
 0.0.0.0 roblox.com.ee
 0.0.0.0 roblox.com.et
 0.0.0.0 roblox.com.kz
+0.0.0.0 roblox.com.ps
 0.0.0.0 roblox.com.pt
 0.0.0.0 roblox.com.ss
 0.0.0.0 roblox.com.sy
@@ -603,6 +611,7 @@
 0.0.0.0 spotifypremium.sh
 0.0.0.0 spotifypremiumapk.pk
 0.0.0.0 spotifypremiumz.net
+0.0.0.0 srv7-coinbase.com
 0.0.0.0 sslip.io
 0.0.0.0 sso-auth-login.net
 0.0.0.0 start-faq-trezr.pages.dev
@@ -709,6 +718,7 @@
 0.0.0.0 www.www.www.www.www.appleid-support-security-verify.8-219-97-148.cpanel.site
 0.0.0.0 xcellservices.com
 0.0.0.0 xfinity-internetdeals.com
+0.0.0.0 xn--nstagram-skb.net
 0.0.0.0 xr-amazon.com
 0.0.0.0 yahoo888.xyz
 0.0.0.0 yahool.com.cn
