@@ -1,16 +1,20 @@
 ! phishunt.io blocklist - uBlock Origin / AdGuard filter list
-! Entries: 725
-! Updated: 2026-12-27T22:17:08Z
+! Entries: 737
+! Updated: 2026-12-28T06:37:15Z
 ! License: CC0 1.0
 ! Source: https://phishunt.io/blocklist/adblock.txt
 ! https://phishunt.io
 ! Community-reported phishing domains. Use at your own risk.
 
 ||02-facebook-login-page.vercel.app^
+||1010f-302.forum^
 ||1056804.com^
 ||1lets3.com^
 ||2017-facebook.blogspot.com^
+||3029310foi.surf^
 ||32173-coinbase.com^
+||43998r239.forum^
+||4i2390230f239.help^
 ||838328-coinbase.com^
 ||95921-kraken.com^
 ||a2zapk.co^
@@ -58,7 +62,7 @@
 ||att-mail-108282.square.site^
 ||att-mail-com-110087.square.site^
 ||attmailerupdate-108544.square.site^
-||auth-sso--kucoincs.gitbook.io^
+||aukcja-71457432.cfd^
 ||authaccess-control.com^
 ||authorised-support.com^
 ||avaturefed.net^
@@ -104,7 +108,6 @@
 ||celalnuriakgun.com^
 ||chat-whatsapp-phi.vercel.app^
 ||chat-whatsapp-verif.vercel.app^
-||chat-whatsappgruppe.pages.dev^
 ||chatgpt-vwas-us.com^
 ||chatgptown.cn^
 ||chatgptuser.cloud^
@@ -127,6 +130,7 @@
 ||coinbaseassets.com^
 ||coinbaseguard.com^
 ||coinbasehelpmgmt.com^
+||coinbaseow.xyz^
 ||coinbaseplogininin.gitbook.io^
 ||coinbaseprotect.com^
 ||coinbaserescue.com^
@@ -164,6 +168,7 @@
 ||drive03.com^
 ||dropboxpdf.com^
 ||e-docssign.net^
+||e7-ledger-livelogin-battery-support.vercel.app^
 ||ebay-phone-number.blogspot.com^
 ||ebay-seller-center-managedpayments.vercel.app^
 ||ebayoverseaonline.shop^
@@ -273,7 +278,6 @@
 ||facebooksociallink.blogspot.com^
 ||facebookverifyyouraccount.blogspot.com^
 ||facebookwebsite9.blogspot.com^
-||fedex-consignment.onrender.com^
 ||fedexairline.shop^
 ||fedexlabelcheck.site^
 ||fifa-careerpath.com^
@@ -288,10 +292,12 @@
 ||ggzh-google.com.cn^
 ||gls-protect.pro^
 ||goaexplocation.com^
+||goexpress.sbs^
 ||goku8.workers.dev^
 ||google-alerter.com^
 ||google-apk.com^
 ||google-k12-alert.com^
+||google-notifications.org^
 ||google.xn--80ao21a^
 ||google1208.com^
 ||google1308.com^
@@ -334,7 +340,6 @@
 ||icloud-finm.com^
 ||icloud-imaps.center^
 ||icloud.edu.kg^
-||icloud.you^
 ||icloudfindmy.click^
 ||idfind-icloud.com^
 ||images--google.com^
@@ -395,6 +400,7 @@
 ||intesa365erix.net^
 ||intesa365erixai.com^
 ||io--trezorr.pages.dev^
+||io-binance.cn^
 ||io-trezostarts.pages.dev^
 ||ionoscloud.com^
 ||isha-dev.com^
@@ -443,6 +449,7 @@
 ||mail.verification-amaz0n-u8tk6.162-222-205-219.cpanel.site^
 ||manage-cashapp-accountinformation.165-154-255-254.cpanel.site^
 ||map-findmy-signin.live^
+||mathtype.top^
 ||mb-facebook.blogspot.com^
 ||meet-google.xyz^
 ||meet-googlee46347975696.pages.dev^
@@ -450,6 +457,7 @@
 ||meet-googlee7823629056.pages.dev^
 ||meraksoul.com^
 ||mercadonagpt-pt.fyi^
+||mesontags.com^
 ||metamask-connect.vercel.app^
 ||metamask-login.vercel.app^
 ||metamask-six.vercel.app^
@@ -480,7 +488,6 @@
 ||my-coinbase.vercel.app^
 ||my-kraken.com^
 ||mydhlapp.com^
-||name-chatgpt.com^
 ||neda-facebook.blogspot.com^
 ||netflix-app-u4o2.vercel.app^
 ||netflix-clown-blush.vercel.app^
@@ -540,6 +547,7 @@
 ||paypalbusterguanwangrukou.com.cn^
 ||paypalcorp.blogspot.com^
 ||paypall.shop^
+||paypalmoneyfree.com^
 ||perfectgiftchoice.life^
 ||ph-whatsapp.com^
 ||photos-instagram.vercel.app^
@@ -551,6 +559,7 @@
 ||play-google.sk^
 ||playstore-google.click^
 ||playstore-google.info^
+||powerful-whatsapp.hk.cn^
 ||premio-instagram.com^
 ||prestamo-santander-cliente.vercel.app^
 ||prodrivers.eu^
@@ -558,6 +567,7 @@
 ||proxy-gateway.pages.dev^
 ||pt-instagram.blogspot.com^
 ||pub-0cfebde8c0e84b7c8d3ca8168e9e7217.r2.dev^
+||qgisai.cn^
 ||qubetracker.com^
 ||r-facebook.blogspot.com^
 ||ratereset.net^
@@ -573,10 +583,10 @@
 ||roblox.com.et^
 ||roblox.com.gr^
 ||roblox.com.kz^
-||roblox.com.ps^
 ||roblox.com.pt^
 ||roblox.com.ss^
 ||roblox.com.sy^
+||roblox.mw^
 ||rodjagalli.com^
 ||rricrosoft-offices.org^
 ||ruddycruzc.github.io^
@@ -588,8 +598,8 @@
 ||santanderarena.cl^
 ||santandercitas.com^
 ||saque-instagram.com^
+||satanderconsumers.ca^
 ||schubert-kamphausen.de^
-||scotiaonline-preventfraud-scotiabank.com^
 ||search.er.in^
 ||secure-inbox.com^
 ||securedsupport-coinbase.com^
@@ -622,6 +632,7 @@
 ||strutsupportsystems.com^
 ||sue-wellsfargo.com^
 ||sugar-outlook.com^
+||support-apple.xyz^
 ||support-coinbase-help.vercel.app^
 ||support-netflix-konto.com^
 ||support-wallet-ledger-live-login-cd-five.vercel.app^
@@ -641,6 +652,7 @@
 ||test198.icu^
 ||theamazon.vercel.app^
 ||therelayservice.com^
+||tpb-google.pages.dev^
 ||trackingnumbers.org^
 ||trezo-webs.zapier.app^
 ||trezo.shop^
@@ -663,6 +675,7 @@
 ||undian-whatsapp58.blogspot.com^
 ||updata.net.cn^
 ||us-trezr-start.pages.dev^
+||usps-delivery-service.duckdns.org^
 ||usps-vmts.azurewebsites.net^
 ||uspsaunitedworkforce.com^
 ||uspssmartparcellocker.tech^
@@ -716,7 +729,6 @@
 ||www.www.www.www.netflix-dashboard-login.8-219-97-148.cpanel.site^
 ||www.www.www.www.www.appleid-support-security-verify.8-219-97-148.cpanel.site^
 ||xcellservices.com^
-||xfinity-internetdeals.com^
 ||xn--nstagram-skb.net^
 ||xp-amazon.com^
 ||xr-amazon.com^

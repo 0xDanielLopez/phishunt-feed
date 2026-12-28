@@ -1,0 +1,45 @@
+{
+ "date": "2026-12-28",
+ "updated": "2026-12-28T06:37:15Z",
+ "source": "https://phishunt.io/feed.txt",
+ "license": "CC0-1.0",
+ "counts": {
+  "added": 22,
+  "removed": 9
+ },
+ "added": [
+  "http://allegro.1010f-302.forum",
+  "http://allegro.3029310foi.surf",
+  "http://allegro.43998r239.forum",
+  "http://allegro.4i2390230f239.help",
+  "http://allegrolokalnie.aukcja-71457432.cfd/oferta/2012r-sam-przyczepa-pod-koparke/83576",
+  "http://usps.goexpress.sbs",
+  "https://allegro.mathtype.top",
+  "https://allegro.qgisai.cn",
+  "https://coinbaseow.xyz",
+  "https://e7-ledger-livelogin-battery-support.vercel.app/ledger%20form/",
+  "https://google-notifications.org",
+  "https://h5.io-binance.cn",
+  "https://io-binance.cn",
+  "https://m.io-binance.cn",
+  "https://mesontags.com",
+  "https://powerful-whatsapp.hk.cn",
+  "https://roblox.mw/login",
+  "https://satanderconsumers.ca",
+  "https://support-apple.xyz",
+  "https://tpb-google.pages.dev",
+  "https://webmail.usps-delivery-service.duckdns.org",
+  "https://yandex.pay.www.youla.paypal-caseid89.paypalmoneyfree.com"
+ ],
+ "removed": [
+  "https://auth-sso--kucoincs.gitbook.io",
+  "https://chat-whatsappgruppe.pages.dev",
+  "https://fedex-consignment.onrender.com",
+  "https://icloud.you",
+  "https://login.38.47.116.64.sslip.io/v3/signin/identifier?continue=https://accounts.google.com/&followup=https://accounts.google.com/&passive=1209600&flowName=GlifWebSignIn&flowEntry=ServiceLogin&dsh=S1025669390:1798345891522416",
+  "https://name-chatgpt.com",
+  "https://roblox.com.ps/communities/2084801537/unset",
+  "https://scotiaonline-preventfraud-scotiabank.com",
+  "https://xfinity-internetdeals.com"
+ ]
+}
