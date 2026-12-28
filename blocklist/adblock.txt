@@ -1,20 +1,17 @@
 ! phishunt.io blocklist - uBlock Origin / AdGuard filter list
-! Entries: 737
-! Updated: 2026-12-28T06:37:15Z
+! Entries: 765
+! Updated: 2026-12-28T22:29:17Z
 ! License: CC0 1.0
 ! Source: https://phishunt.io/blocklist/adblock.txt
 ! https://phishunt.io
 ! Community-reported phishing domains. Use at your own risk.
 
 ||02-facebook-login-page.vercel.app^
-||1010f-302.forum^
 ||1056804.com^
 ||1lets3.com^
 ||2017-facebook.blogspot.com^
-||3029310foi.surf^
 ||32173-coinbase.com^
-||43998r239.forum^
-||4i2390230f239.help^
+||525613.click^
 ||838328-coinbase.com^
 ||95921-kraken.com^
 ||a2zapk.co^
@@ -26,9 +23,30 @@
 ||adobeinthepalms.com^
 ||afkmacro.com^
 ||agentforce.cc^
+||alibabacn.cn^
 ||alibabamobaile.ir^
 ||all-music-spotify-vnzx.netlify.app^
+||allegro-lokalnie.6fa28233c7403dbf5d5e7a868dd2b5ae.xyz^
+||allegro-lokalnie.9a678cbb6baddc8bb2f4276210096237.xyz^
+||allegro-lokalnie.f467fd6147dae91ca3e438c1286556a0.xyz^
+||allegro-lokalnie.order38131.shop^
+||allegro.6fa28233c7403dbf5d5e7a868dd2b5ae.xyz^
+||allegro.9a678cbb6baddc8bb2f4276210096237.xyz^
+||allegro.f467fd6147dae91ca3e438c1286556a0.xyz^
+||allegro.order38131.shop^
 ||allegro.works^
+||allegrolokainie.6fa28233c7403dbf5d5e7a868dd2b5ae.xyz^
+||allegrolokainie.9a678cbb6baddc8bb2f4276210096237.xyz^
+||allegrolokainie.f467fd6147dae91ca3e438c1286556a0.xyz^
+||allegrolokainie.order38131.shop^
+||allegrolokalne.6fa28233c7403dbf5d5e7a868dd2b5ae.xyz^
+||allegrolokalne.9a678cbb6baddc8bb2f4276210096237.xyz^
+||allegrolokalne.f467fd6147dae91ca3e438c1286556a0.xyz^
+||allegrolokalne.order38131.shop^
+||allegrolokalnie.6fa28233c7403dbf5d5e7a868dd2b5ae.xyz^
+||allegrolokalnie.9a678cbb6baddc8bb2f4276210096237.xyz^
+||allegrolokalnie.f467fd6147dae91ca3e438c1286556a0.xyz^
+||allegrolokalnie.order38131.shop^
 ||amaz0n.com-verification-need-update.162-222-205-219.cpanel.site^
 ||amaz0n.com-verification-need-updateam4r.162-222-205-219.cpanel.site^
 ||amazon-a.com^
@@ -38,7 +56,6 @@
 ||amazon-order-service.us^
 ||amazon-publishers.co^
 ||amazon-section-opal.vercel.app^
-||amazon-shopping-website.vercel.app^
 ||amazon-slot.live^
 ||amazon-slots.buzz^
 ||amazon-slots.digital^
@@ -58,11 +75,9 @@
 ||arbisoft.pk^
 ||argocts.com^
 ||asso-entrautres.fr^
-||ativapp.us^
 ||att-mail-108282.square.site^
 ||att-mail-com-110087.square.site^
 ||attmailerupdate-108544.square.site^
-||aukcja-71457432.cfd^
 ||authaccess-control.com^
 ||authorised-support.com^
 ||avaturefed.net^
@@ -105,7 +120,6 @@
 ||cashappps.com^
 ||cc-binance.hl.cn^
 ||cek-profil-facebook-com1fgv234vdxytr6.blogspot.com^
-||celalnuriakgun.com^
 ||chat-whatsapp-phi.vercel.app^
 ||chat-whatsapp-verif.vercel.app^
 ||chatgpt-vwas-us.com^
@@ -123,9 +137,9 @@
 ||coinbase-redirector.web.app^
 ||coinbase-signin.firebaseapp.com^
 ||coinbase-signin.web.app^
+||coinbase-support-center.com^
 ||coinbase-supportdesk.vercel.app^
 ||coinbase-vault.onrender.com^
-||coinbase-wallet-login.org^
 ||coinbase.am.in^
 ||coinbaseassets.com^
 ||coinbaseguard.com^
@@ -146,6 +160,7 @@
 ||com.tl^
 ||comcastflbulkmarketing.com^
 ||connect-trezorr-io-start-us.pages.dev^
+||connectw.com.au^
 ||correosncr.cc^
 ||cpcontacts.icloudhelp.com^
 ||creyt.cl^
@@ -154,9 +169,7 @@
 ||customersupport-bankofamerica.com^
 ||daservglobal.com^
 ||de-paypal-sec.com^
-||delacion.com^
 ||dhl-express-dev.firebaseapp.com^
-||dhl-express-france.com^
 ||discoveryloft.com^
 ||docs-google.com^
 ||docs-ledgrr-eng.square.site^
@@ -169,6 +182,7 @@
 ||dropboxpdf.com^
 ||e-docssign.net^
 ||e7-ledger-livelogin-battery-support.vercel.app^
+||e8054a405f430c1555cde7650923c00c.xyz^
 ||ebay-phone-number.blogspot.com^
 ||ebay-seller-center-managedpayments.vercel.app^
 ||ebayoverseaonline.shop^
@@ -234,6 +248,7 @@
 ||facebook-seven-xi.vercel.app^
 ||facebook-six-delta.vercel.app^
 ||facebook-space.blogspot.com^
+||facebook-support-contact.vercel.app^
 ||facebook-system.blogspot.com^
 ||facebook-theta.vercel.app^
 ||facebook-three-xi.vercel.app^
@@ -292,7 +307,6 @@
 ||ggzh-google.com.cn^
 ||gls-protect.pro^
 ||goaexplocation.com^
-||goexpress.sbs^
 ||goku8.workers.dev^
 ||google-alerter.com^
 ||google-apk.com^
@@ -317,6 +331,7 @@
 ||googleplaydown.com^
 ||googleplsky.com^
 ||googlerelayinbox.blogspot.com^
+||googlereuniao.com.br^
 ||googleyahooaol.com^
 ||granometrics.io^
 ||grupodns.com.br^
@@ -421,13 +436,13 @@
 ||kucoinrewards.blogspot.com^
 ||kucoinspro.com^
 ||kunden-revolut.online^
+||kup271.click^
 ||ledger-live-login-web.square.site^
 ||ledzer-live.square.site^
 ||leia-santander.vercel.app^
 ||livepackagetracking.com^
 ||lobster-cloud.com^
 ||log-in-facebook.blogspot.com^
-||login-coinbase.net^
 ||login-facebookaccount.blogspot.com^
 ||login-my-facebook.blogspot.com^
 ||login-page-instagram.blogspot.com^
@@ -451,6 +466,7 @@
 ||map-findmy-signin.live^
 ||mathtype.top^
 ||mb-facebook.blogspot.com^
+||meet-google.vip^
 ||meet-google.xyz^
 ||meet-googlee46347975696.pages.dev^
 ||meet-googlee7563454656.pages.dev^
@@ -516,6 +532,7 @@
 ||new-netflix-eight.vercel.app^
 ||noreply-icloud.app^
 ||oa-binance.cn^
+||oferta09232.click^
 ||office365licensingsupport.com^
 ||onedrive-live-shared-folder-attachment-microsoft365.com^
 ||onedrive.business^
@@ -541,6 +558,7 @@
 ||paykmc.com^
 ||payment-verify-amazon.com^
 ||paypal-com-aspi-dll.us^
+||paypal-flax-three.vercel.app^
 ||paypal-password.blogspot.com^
 ||paypal-sicherheits-check.com^
 ||paypal-verify.vercel.app^
@@ -551,6 +569,7 @@
 ||perfectgiftchoice.life^
 ||ph-whatsapp.com^
 ||photos-instagram.vercel.app^
+||pi-ogloszenie92452.top^
 ||pivotino.com^
 ||pl-6435523432.shop^
 ||plat-forme.com^
@@ -559,6 +578,7 @@
 ||play-google.sk^
 ||playstore-google.click^
 ||playstore-google.info^
+||potrdilo-o-placilu-narocila-order3456.shop^
 ||powerful-whatsapp.hk.cn^
 ||premio-instagram.com^
 ||prestamo-santander-cliente.vercel.app^
@@ -567,7 +587,9 @@
 ||proxy-gateway.pages.dev^
 ||pt-instagram.blogspot.com^
 ||pub-0cfebde8c0e84b7c8d3ca8168e9e7217.r2.dev^
+||puerto-rico-post-usps.site^
 ||qgisai.cn^
+||qo88930058.beer^
 ||qubetracker.com^
 ||r-facebook.blogspot.com^
 ||ratereset.net^
@@ -595,6 +617,7 @@
 ||samplel-ks6yxvur5-instagramm.vercel.app^
 ||samuell334.github.io^
 ||santander-dev-week.vercel.app^
+||santander-pt.weebly.com^
 ||santanderarena.cl^
 ||santandercitas.com^
 ||saque-instagram.com^
@@ -626,6 +649,7 @@
 ||sslip.io^
 ||sso-auth-login.net^
 ||start-faq-trezr.pages.dev^
+||start-trezra-io.pages.dev^
 ||steamcommunity.ing^
 ||steuerquimica.cl^
 ||strong-whatsapp.hk.cn^
@@ -649,9 +673,9 @@
 ||tb-facebook.blogspot.com^
 ||teams-google.com^
 ||temporary.site^
-||test198.icu^
 ||theamazon.vercel.app^
 ||therelayservice.com^
+||tlmco.org^
 ||tpb-google.pages.dev^
 ||trackingnumbers.org^
 ||trezo-webs.zapier.app^
@@ -675,6 +699,9 @@
 ||undian-whatsapp58.blogspot.com^
 ||updata.net.cn^
 ||us-trezr-start.pages.dev^
+||us86zoom.us^
+||us88zoom.us^
+||us90zoom.us^
 ||usps-delivery-service.duckdns.org^
 ||usps-vmts.azurewebsites.net^
 ||uspsaunitedworkforce.com^
@@ -685,6 +712,7 @@
 ||verificaordine-vinted.com^
 ||verification-amaz0n-u8aw2.162-222-205-219.cpanel.site^
 ||verifytoken.com^
+||view-google.com^
 ||viewclass.com^
 ||viewpackagetracking.com^
 ||vinted-order453.com^
