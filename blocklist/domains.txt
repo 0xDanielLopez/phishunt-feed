@@ -1,30 +1,24 @@
 # phishunt.io blocklist - plain domain list (Pi-hole compatible)
-# Entries: 751
-# Updated: 2026-12-29T07:05:06Z
+# Entries: 703
+# Updated: 2026-12-29T19:58:29Z
 # License: CC0 1.0
 # Source: https://phishunt.io/blocklist/domains.txt
 # https://phishunt.io
 # Community-reported phishing domains. Use at your own risk.
 
-02-facebook-login-page.vercel.app
 1056804.com
 1lets3.com
 2017-facebook.blogspot.com
 316713-kraken.com
 32173-coinbase.com
 525613.click
-543221-kraken.com
-5946282.xyz
 838328-coinbase.com
 95921-kraken.com
 a2zapk.co
 a2zapk.dev
-account-g00gle-docsign-views.com
-acct-goog1e.com
 add-tx2-kraken.com
 adobegivesthanks.com
 adobeinthepalms.com
-afkmacro.com
 agentforce.cc
 alibabacn.cn
 alibabamobaile.ir
@@ -39,20 +33,14 @@ amazon-order-827b23.netlify.app
 amazon-order-service.us
 amazon-publishers.co
 amazon-section-opal.vercel.app
-amazon-slots.buzz
 amazon-slots.digital
 americanexpresstransportation.com
 amnesiacuracao.com
-api.icloudhelp.com
 app-facebook.vercel.app
 app-whatsapp-hl.com
 app81-facebook.blogspot.com
 apple-account-check.com
-apple-cl0ud.com
-apple-mac-support-repairs-upgrades-service.gr
 appleid-icloudmac.com
-appleid.icloudhelp.com
-appweb-wetransfer-assurances.world
 aramazon.yachts
 arbisoft.pk
 argocts.com
@@ -61,7 +49,6 @@ att-mail-108282.square.site
 att-mail-com-110087.square.site
 attmailerupdate-108544.square.site
 authaccess-control.com
-authorised-support.com
 avaturefed.net
 b35159-facebookebertlangcom-3133.site.rb-hosting.io
 bankofamericatreasury.info
@@ -69,6 +56,7 @@ barclaysea.com
 battery-ledger-live-login-cdn-us-ch-nine.vercel.app
 battery-support-ledger-livelogin-e7-mu.vercel.app
 battery-support-ledger-livelogin-e7.vercel.app
+bbva-online.com
 bbvalues.uk
 berbagi-facebook.blogspot.com
 beritanasional.eu.org
@@ -88,7 +76,6 @@ binancereferralid.github.io
 binanceuz.co
 binancewallett.blogspot.com
 binancezhongwenguanwangdd.org.cn
-blog.ww6.icloudhelp.com
 bnext.es
 boost-coinbase-verify.firebaseapp.com
 boost-coinbase-verify.web.app
@@ -140,11 +127,9 @@ com-microsoftonline-ondrive.ca
 com-onedrive-folder.com
 com-security.vip
 com.tl
-comcastflbulkmarketing.com
 connect-trezorr-io-start-us.pages.dev
 connectw.com.au
 correosncr.cc
-cpcontacts.icloudhelp.com
 creyt.cl
 crsimport2-455312475075.southamerica-east1.run.app
 crsimport3-455312475075.southamerica-east1.run.app
@@ -155,7 +140,6 @@ daservglobal.com
 de-paypal-sec.com
 dhl-express-dev.firebaseapp.com
 discoveryloft.com
-docs-google.com
 docs-ledgrr-eng.square.site
 dpd-lalnira.click
 dpd-norvexa.com
@@ -164,12 +148,10 @@ dpd-polnexa.com
 drive-google.org
 drive03.com
 dropboxpdf.com
-e-docssign.net
 e7-ledger-livelogin-battery-support.vercel.app
 ebay-phone-number.blogspot.com
 ebay-seller-center-managedpayments.vercel.app
 ebayoverseaonline.shop
-email-microsoft.com
 en-trezor-hardware-wallets.pages.dev
 eng-starts-trezor-io.pages.dev
 epicgenetics.com
@@ -177,9 +159,7 @@ epicgtx.com
 estudioballester.com
 eu-facebook.blogspot.com
 eventshouse.app
-excelsoftcorp.com
 exodus-web3-saport.square.site
-ext-openai.com
 faceb0okk.blogspot.com
 facebok-facebook.blogspot.com
 facebook--br.blogspot.com
@@ -285,7 +265,6 @@ fmclassicos.com
 fnamazon.com
 folder-onedrive-live.com
 forsakens-crew-teman-facebook.blogspot.com
-fort-google.live
 fwh.is
 gestorweb.cl
 ggzh-google.com.cn
@@ -294,9 +273,6 @@ goaexplocation.com
 goku8.workers.dev
 google-alerter.com
 google-apk.com
-google-k12-alert.com
-google-notifications.org
-google.am
 google.xn--80ao21a
 google1208.com
 google1308.com
@@ -341,8 +317,8 @@ huge-whatsapp.hk.cn
 icloud-a-in.com
 icloud-finm.com
 icloud-imaps.center
-icloud.edu.kg
 icloudfindmy.click
+icloudhelp.com
 idfind-icloud.com
 images--google.com
 info-facebook.blogspot.com
@@ -359,7 +335,6 @@ instagram-groupe-invite.vercel.app
 instagram-inky.vercel.app
 instagram-jennifer.blogspot.com
 instagram-login-account.vercel.app
-instagram-login-page-navy.vercel.app
 instagram-login-pi-seven.vercel.app
 instagram-new-version.vercel.app
 instagram-one-alpha.vercel.app
@@ -398,18 +373,18 @@ instagramsnp.blogspot.com
 instagramsupporte.vercel.app
 instagramsupportverify.blogspot.com
 instagramusicabrasilinstagram.blogspot.com
-internal-alerts.com
 intesa365erix.net
 intesa365erixai.com
 io--trezorr.pages.dev
 io-binance.cn
-io-login.com
 io-trezostarts.pages.dev
 ionoscloud.com
 isha-dev.com
 itau-cassino.com
 itau-snowy.vercel.app
+itauuy.vercel.app
 jayaram0550.github.io
+jobson-whatsapp.com
 kcucoin-login.gitbook.io
 kraken-tor.co.com
 kuc0inlgin2.gitbook.io
@@ -422,9 +397,9 @@ kucoinloginii-1.gitbook.io
 kucoinloign.gitbook.io
 kucoinprologin.gitbook.io
 kucoinrewards.blogspot.com
+kucoins-logins.gitbook.io
 kucoinspro.com
 kunden-revolut.online
-kup271.click
 ledger-live-login-web.square.site
 ledzer-live.square.site
 leia-santander.vercel.app
@@ -440,7 +415,6 @@ ly-facebook.blogspot.com
 m--whatsapp.com
 m-facebookk.com.vn
 m-microsoft.com
-m365cloud-microsoft.com
 m4ntapaset.ink
 ma-amazon.com
 mail.amaz0n.com-verification-need-update.162-222-205-219.cpanel.site
@@ -521,19 +495,15 @@ network-facebook.blogspot.com
 new-netflix-eight.vercel.app
 noreply-icloud.app
 oa-binance.cn
-oferta09232.click
-oferta83921.click
 office365licensingsupport.com
 onedrive-live-shared-folder-attachment-microsoft365.com
 onedrive.business
 openanthropic.com
 opensea-six.vercel.app
-openseadeals.shop
 opensealogin1.blogspot.com
 openseavxr.vercel.app
 order38131.shop
 orientethanol.com
-outlook-mailer.com
 outlook-notifications.com
 outlook1.cc
 outlookmail.social
@@ -541,13 +511,11 @@ outlookmails.de
 padmaelectricals.com
 page-instagram.vercel.app
 page-kucoin-en-us.typedream.app
-pagina-facebook.vercel.app
 pagina-inicial-instagram-anesoledar.vercel.app
 pagina-inicial-instagram.vercel.app
 pagina-instagram.vercel.app
 paykmc.com
 payment-verify-amazon.com
-paypal-com-aspi-dll.us
 paypal-flax-three.vercel.app
 paypal-password.blogspot.com
 paypal-sicherheits-check.com
@@ -558,7 +526,6 @@ paypalmoneyfree.com
 perfectgiftchoice.life
 ph-whatsapp.com
 photos-instagram.vercel.app
-pi-ogloszenie92452.top
 pivotino.com
 pl-6435523432.shop
 plat-forme.com
@@ -567,7 +534,6 @@ play-amazon.site
 play-google.sk
 playstore-google.click
 playstore-google.info
-potrdilo-o-placilu-narocila-order3456.shop
 powerful-whatsapp.hk.cn
 premio-instagram.com
 prestamo-santander-cliente.vercel.app
@@ -576,11 +542,9 @@ profil-facebook-saya.blogspot.com
 proxy-gateway.pages.dev
 pt-instagram.blogspot.com
 pub-0cfebde8c0e84b7c8d3ca8168e9e7217.r2.dev
-puerto-rico-post-usps.site
 qgisai.cn
 qubetracker.com
 r-facebook.blogspot.com
-ratereset.net
 rbxprime.vip
 recover-paypal-p73809.com
 recreate-instagrampage.vercel.app
@@ -591,19 +555,15 @@ roblox.com.ag
 roblox.com.bo
 roblox.com.ee
 roblox.com.et
-roblox.com.gr
 roblox.com.kz
 roblox.com.pt
 roblox.com.ss
-roblox.com.sy
 roblox.mw
 rodjagalli.com
-rricrosoft-offices.org
 ruddycruzc.github.io
 sa-onedrive.com
 sagers.com
 samplel-ks6yxvur5-instagramm.vercel.app
-samuell334.github.io
 santander-dev-week.vercel.app
 santanderarena.cl
 santandercitas.com
@@ -618,21 +578,19 @@ security-google.my.id
 service-microsoft.info
 seurespana2.wpenginepowered.com
 seurexpress.wpenginepowered.com
+seurivxl.com
+seurivxl.vip
 sexy-whatsapp.blogspot.com
-shop.ww6.icloudhelp.com
 signin-myspace.com
 sk-facebook.blogspot.com
 smallflyingarts.net
 spotify-client-beta.vercel.app
 spotify-ggx2.onrender.com
 spotify-login-teal.vercel.app
-spotify-music-web-player.netlify.app
-spotify-prasum.netlify.app
 spotifycareerswebsite.com
 spotifypremium.sh
 spotifypremiumapk.pk
 spotifypremiumz.net
-srv7-coinbase.com
 sslip.io
 sso-auth-login.net
 start-faq-trezr.pages.dev
@@ -661,7 +619,6 @@ teams-google.com
 temporary.site
 theamazon.vercel.app
 therelayservice.com
-tpb-google.pages.dev
 trackingnumbers.org
 trezo-webs.zapier.app
 trezo.shop
@@ -683,10 +640,8 @@ tunishopia.tn
 twitterkk.com
 undian-whatsapp58.blogspot.com
 updata.net.cn
+us-coinbase-pro-login.gitbook.io
 us-trezr-start.pages.dev
-us86zoom.us
-us88zoom.us
-us90zoom.us
 usps-delivery-service.duckdns.org
 usps-vmts.azurewebsites.net
 uspsaunitedworkforce.com
@@ -697,7 +652,6 @@ v0-trezor-suite-website.vercel.app
 vaultforlegacy.com
 verificaordine-vinted.com
 verification-amaz0n-u8aw2.162-222-205-219.cpanel.site
-verifytoken.com
 view-google.com
 viewclass.com
 viewpackagetracking.com
@@ -706,7 +660,6 @@ vodafone-business-berlin.store
 vpnuse.eu.org
 wap--whatsapp.com
 wapstatic--whatsapp.com
-webaccess-alert.com
 webpage-edge-start-trezo.pages.dev
 weeblysite.com
 wellsfargo-finance.com
@@ -720,7 +673,6 @@ whatsapp.blogspot.com
 whatsapp.my.canvasite.cn
 whatsapp11-cnj.pages.dev
 whatsapp724.blogspot.com
-whatsappai.co.il
 whatsappapk.org
 whatsappcampaign.online
 whatsappfreewhatsapp.blogspot.com
@@ -749,11 +701,11 @@ xr-amazon.com
 yahoo888.xyz
 yahool.com.cn
 ylpt5-6u4-dpdb-dl6vz-10122026-aa.pages.dev
+ytopenai.eu.org
 z-facebook.blogspot.com
 z-instagram.blogspot.com
 zco.mx
 zda.com
 zeta-facebook.blogspot.com
 zh-google-chrome.com
-zsoon.eu
 zya.me
