@@ -1,11 +1,12 @@
 # phishunt.io blocklist - hosts file format
-# Entries: 705
-# Updated: 2026-12-30T06:30:30Z
+# Entries: 716
+# Updated: 2026-12-30T19:33:05Z
 # License: CC0 1.0
 # Source: https://phishunt.io/blocklist/hosts.txt
 # https://phishunt.io
 # Community-reported phishing domains. Use at your own risk.
 
+0.0.0.0 064951-coinbase.com
 0.0.0.0 1056804.com
 0.0.0.0 1lets3.com
 0.0.0.0 2017-facebook.blogspot.com
@@ -15,6 +16,8 @@
 0.0.0.0 95921-kraken.com
 0.0.0.0 a2zapk.co
 0.0.0.0 a2zapk.dev
+0.0.0.0 account-apple.app
+0.0.0.0 accounts.notifice-google.pro
 0.0.0.0 add-tx2-kraken.com
 0.0.0.0 adobegivesthanks.com
 0.0.0.0 adobeinthepalms.com
@@ -32,9 +35,9 @@
 0.0.0.0 amazon-publishers.co
 0.0.0.0 amazon-section-opal.vercel.app
 0.0.0.0 amazon-slots.digital
-0.0.0.0 amazon-us-1k.netlify.app
 0.0.0.0 americanexpresstransportation.com
 0.0.0.0 amnesiacuracao.com
+0.0.0.0 apis.notifice-google.pro
 0.0.0.0 app-facebook.vercel.app
 0.0.0.0 app-whatsapp-hl.com
 0.0.0.0 app81-facebook.blogspot.com
@@ -78,15 +81,12 @@
 0.0.0.0 bnext.es
 0.0.0.0 boost-coinbase-verify.firebaseapp.com
 0.0.0.0 boost-coinbase-verify.web.app
-0.0.0.0 bradesco-conviteprincipal.com
 0.0.0.0 bradesco-netempresa.digital
-0.0.0.0 bradesco-principalconvite.world
 0.0.0.0 bradescodigital-american.express
 0.0.0.0 bradescoempresa.pro
 0.0.0.0 brasil-facebook.blogspot.com
 0.0.0.0 buscarmi-icloud.app
 0.0.0.0 by-binance.cn
-0.0.0.0 cashapp-account-recovery-verify.165-154-255-254.cpanel.site
 0.0.0.0 cashapp-account-security-check.165-154-255-254.cpanel.site
 0.0.0.0 cashappps.com
 0.0.0.0 cc-binance.hl.cn
@@ -104,6 +104,7 @@
 0.0.0.0 coinbase-beryl.vercel.app
 0.0.0.0 coinbase-connetct.vercel.app
 0.0.0.0 coinbase-invest.com
+0.0.0.0 coinbase-official.vercel.app
 0.0.0.0 coinbase-redirector.web.app
 0.0.0.0 coinbase-signin.firebaseapp.com
 0.0.0.0 coinbase-signin.web.app
@@ -130,7 +131,7 @@
 0.0.0.0 com-user.cc
 0.0.0.0 com-web3.cc
 0.0.0.0 connect-trezorr-io-start-us.pages.dev
-0.0.0.0 connectw.com.au
+0.0.0.0 content.notifice-google.pro
 0.0.0.0 correosncr.cc
 0.0.0.0 creyt.cl
 0.0.0.0 crsimport2-455312475075.southamerica-east1.run.app
@@ -259,7 +260,6 @@
 0.0.0.0 fedexairline.shop
 0.0.0.0 fedexlabelcheck.site
 0.0.0.0 fedextrackinc.vercel.app
-0.0.0.0 fifa-careerpath.com
 0.0.0.0 findiphone-icloud.com
 0.0.0.0 flyingnepal.com
 0.0.0.0 fmclassicos.com
@@ -267,6 +267,7 @@
 0.0.0.0 folder-onedrive-live.com
 0.0.0.0 forsakens-crew-teman-facebook.blogspot.com
 0.0.0.0 fwh.is
+0.0.0.0 fyqho.click
 0.0.0.0 gestorweb.cl
 0.0.0.0 ggzh-google.com.cn
 0.0.0.0 gls-protect.pro
@@ -319,6 +320,7 @@
 0.0.0.0 icloud-finm.com
 0.0.0.0 icloudfindmy.click
 0.0.0.0 icloudhelp.com
+0.0.0.0 ico-binance.com.cn
 0.0.0.0 idfind-icloud.com
 0.0.0.0 images--google.com
 0.0.0.0 info-facebook.blogspot.com
@@ -384,6 +386,7 @@
 0.0.0.0 itunes-cards.com
 0.0.0.0 jayaram0550.github.io
 0.0.0.0 jobson-whatsapp.com
+0.0.0.0 kata0003.net
 0.0.0.0 kcucoin-login.gitbook.io
 0.0.0.0 kraken-tor.co.com
 0.0.0.0 kuc0inlgin2.gitbook.io
@@ -392,6 +395,7 @@
 0.0.0.0 kucoinapp.pages.dev
 0.0.0.0 kucoindeep.com
 0.0.0.0 kucoinlogin.blogspot.com
+0.0.0.0 kucoinloginab.gitbook.io
 0.0.0.0 kucoinloginii-1.gitbook.io
 0.0.0.0 kucoinloign.gitbook.io
 0.0.0.0 kucoinprologin.gitbook.io
@@ -426,7 +430,6 @@
 0.0.0.0 mail.verification-amaz0n-u8tk6.162-222-205-219.cpanel.site
 0.0.0.0 manage-cashapp-accountinformation.165-154-255-254.cpanel.site
 0.0.0.0 map-findmy-signin.live
-0.0.0.0 mathtype.top
 0.0.0.0 mb-facebook.blogspot.com
 0.0.0.0 meet-google.vip
 0.0.0.0 meet-google.xyz
@@ -464,6 +467,7 @@
 0.0.0.0 monjaro-amazon.com
 0.0.0.0 my-coinbase.vercel.app
 0.0.0.0 my-kraken.com
+0.0.0.0 myaccount.notifice-google.pro
 0.0.0.0 mydhlapp.com
 0.0.0.0 neda-facebook.blogspot.com
 0.0.0.0 nenadic.net
@@ -473,7 +477,9 @@
 0.0.0.0 netflix-dashboard-login.8-219-97-148.cpanel.site
 0.0.0.0 netflix-dev.vercel.app
 0.0.0.0 netflix-homepage-pi.vercel.app
+0.0.0.0 netflix-secure.online
 0.0.0.0 netflix-signin-update-payment-secured-billing-mainapp.8-219-97-148.cpanel.site
+0.0.0.0 netflix-support-customer.com
 0.0.0.0 netflix-updateinfo.com
 0.0.0.0 netflix-updatepayment.com
 0.0.0.0 netflix-web-site-three.vercel.app
@@ -532,6 +538,7 @@
 0.0.0.0 platform-kraken.cc
 0.0.0.0 play-amazon.site
 0.0.0.0 play-google.sk
+0.0.0.0 play.notifice-google.pro
 0.0.0.0 playstore-google.click
 0.0.0.0 playstore-google.info
 0.0.0.0 powerful-whatsapp.hk.cn
@@ -542,7 +549,6 @@
 0.0.0.0 proxy-gateway.pages.dev
 0.0.0.0 pt-instagram.blogspot.com
 0.0.0.0 pub-0cfebde8c0e84b7c8d3ca8168e9e7217.r2.dev
-0.0.0.0 qgisai.cn
 0.0.0.0 qubetracker.com
 0.0.0.0 r-facebook.blogspot.com
 0.0.0.0 recover-paypal-p73809.com
@@ -552,9 +558,6 @@
 0.0.0.0 rev.it
 0.0.0.0 roblox-login.com
 0.0.0.0 roblox.com.ag
-0.0.0.0 roblox.com.bo
-0.0.0.0 roblox.com.ee
-0.0.0.0 roblox.com.et
 0.0.0.0 roblox.com.kz
 0.0.0.0 roblox.com.pt
 0.0.0.0 roblox.com.ss
@@ -569,6 +572,7 @@
 0.0.0.0 santandercitas.com
 0.0.0.0 saque-instagram.com
 0.0.0.0 satanderconsumers.ca
+0.0.0.0 scan-whatsapp.com.cn
 0.0.0.0 schubert-kamphausen.de
 0.0.0.0 search.er.in
 0.0.0.0 secure-inbox.com
@@ -592,10 +596,13 @@
 0.0.0.0 spotifypremium.sh
 0.0.0.0 spotifypremiumapk.pk
 0.0.0.0 spotifypremiumz.net
+0.0.0.0 ssl.notifice-google.pro
 0.0.0.0 sslip.io
 0.0.0.0 sso-auth-login.net
+0.0.0.0 stagging-server786.com
 0.0.0.0 start-faq-trezr.pages.dev
 0.0.0.0 start-trezra-io.pages.dev
+0.0.0.0 static.notifice-google.pro
 0.0.0.0 steamcommunity.ing
 0.0.0.0 steuerquimica.cl
 0.0.0.0 strong-whatsapp.hk.cn
@@ -612,6 +619,7 @@
 0.0.0.0 support.zoom.us.vless.d165.dpdns.org
 0.0.0.0 support24h.app
 0.0.0.0 swift-hsbc.com
+0.0.0.0 sylwester-2026-89953.sbs
 0.0.0.0 t4-kraken.com
 0.0.0.0 tamil.bid
 0.0.0.0 tara-facebook.blogspot.com
@@ -641,6 +649,7 @@
 0.0.0.0 twitterkk.com
 0.0.0.0 undian-whatsapp58.blogspot.com
 0.0.0.0 updata.net.cn
+0.0.0.0 update-netflix.net
 0.0.0.0 us-coinbase-pro-login.gitbook.io
 0.0.0.0 us-trezr-start.pages.dev
 0.0.0.0 usps-delivery-service.duckdns.org
@@ -651,6 +660,7 @@
 0.0.0.0 v0-rebrand-to-coinbase.vercel.app
 0.0.0.0 v0-trezor-suite-website.vercel.app
 0.0.0.0 vaultforlegacy.com
+0.0.0.0 verifica.notifice-google.pro
 0.0.0.0 verificaordine-vinted.com
 0.0.0.0 verification-amaz0n-u8aw2.162-222-205-219.cpanel.site
 0.0.0.0 view-google.com
@@ -703,6 +713,7 @@
 0.0.0.0 yahoo888.xyz
 0.0.0.0 yahool.com.cn
 0.0.0.0 ylpt5-6u4-dpdb-dl6vz-10122026-aa.pages.dev
+0.0.0.0 ytaccounts.notifice-google.pro
 0.0.0.0 ytopenai.eu.org
 0.0.0.0 z-facebook.blogspot.com
 0.0.0.0 z-instagram.blogspot.com
