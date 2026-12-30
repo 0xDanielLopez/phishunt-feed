@@ -1,0 +1,46 @@
+{
+ "date": "2026-12-30",
+ "updated": "2026-12-30T06:30:31Z",
+ "source": "https://phishunt.io/feed.txt",
+ "license": "CC0-1.0",
+ "counts": {
+  "added": 20,
+  "removed": 12
+ },
+ "added": [
+  "http://allegro.pl-offerta-72082-80280-80281-13312.sbs",
+  "http://allegrolokalnie.pl-offerta-72082-80280-80281-13312.sbs",
+  "http://amazon-us-1k.netlify.app",
+  "http://metamask.webopens.com",
+  "http://trustwallet.com-user.cc",
+  "http://trustwallet.com-web3.cc",
+  "http://vinted.pl-offerta-72082-80280-80281-13312.sbs",
+  "https://admin.kucoinu.com",
+  "https://adminapi.kucoinu.com",
+  "https://allegrolokainie.order3194.shop",
+  "https://allegrolokalnie.order3194.shop",
+  "https://apple-icloudfind.info",
+  "https://erp.bradescoempresa.pro",
+  "https://findiphone-icloud.com",
+  "https://itunes-cards.com",
+  "https://roblox-login.com",
+  "https://secure-account-paypal.update.informations.shugarts-lawn-garden.com",
+  "https://secure-account-paypalsecinfo.update.information.shugarts-lawn-garden.com",
+  "https://secure-my-account-paypalsecupdateinformation.shugarts-lawn-garden.com",
+  "https://trustwallet.com-token.cc"
+ ],
+ "removed": [
+  "http://amazon-harshdeep.vercel.app",
+  "http://instagram-seven-xi.vercel.app",
+  "http://moonstream-instagram-com.vercel.app",
+  "https://allegro.525613.click",
+  "https://bbva-online.com",
+  "https://facebook-login-center.vercel.app",
+  "https://facebook-support-contact.vercel.app",
+  "https://icloud-imaps.center",
+  "https://instagram-login-account.vercel.app",
+  "https://netflix-verification.online",
+  "https://rbxprime.vip",
+  "https://roblox.com.tl/CreateAccount"
+ ]
+}

@@ -1,6 +1,6 @@
 # phishunt.io blocklist - plain domain list (Pi-hole compatible)
-# Entries: 703
-# Updated: 2026-12-29T19:58:29Z
+# Entries: 705
+# Updated: 2026-12-30T06:30:30Z
 # License: CC0 1.0
 # Source: https://phishunt.io/blocklist/domains.txt
 # https://phishunt.io
@@ -11,7 +11,6 @@
 2017-facebook.blogspot.com
 316713-kraken.com
 32173-coinbase.com
-525613.click
 838328-coinbase.com
 95921-kraken.com
 a2zapk.co
@@ -28,18 +27,19 @@ amaz0n.com-verification-need-update.162-222-205-219.cpanel.site
 amaz0n.com-verification-need-updateam4r.162-222-205-219.cpanel.site
 amazon-a.com
 amazon-game-online.life
-amazon-harshdeep.vercel.app
 amazon-order-827b23.netlify.app
 amazon-order-service.us
 amazon-publishers.co
 amazon-section-opal.vercel.app
 amazon-slots.digital
+amazon-us-1k.netlify.app
 americanexpresstransportation.com
 amnesiacuracao.com
 app-facebook.vercel.app
 app-whatsapp-hl.com
 app81-facebook.blogspot.com
 apple-account-check.com
+apple-icloudfind.info
 appleid-icloudmac.com
 aramazon.yachts
 arbisoft.pk
@@ -56,7 +56,6 @@ barclaysea.com
 battery-ledger-live-login-cdn-us-ch-nine.vercel.app
 battery-support-ledger-livelogin-e7-mu.vercel.app
 battery-support-ledger-livelogin-e7.vercel.app
-bbva-online.com
 bbvalues.uk
 berbagi-facebook.blogspot.com
 beritanasional.eu.org
@@ -83,6 +82,7 @@ bradesco-conviteprincipal.com
 bradesco-netempresa.digital
 bradesco-principalconvite.world
 bradescodigital-american.express
+bradescoempresa.pro
 brasil-facebook.blogspot.com
 buscarmi-icloud.app
 by-binance.cn
@@ -126,7 +126,9 @@ com-microsoft-onedrive.ca
 com-microsoftonline-ondrive.ca
 com-onedrive-folder.com
 com-security.vip
-com.tl
+com-token.cc
+com-user.cc
+com-web3.cc
 connect-trezorr-io-start-us.pages.dev
 connectw.com.au
 correosncr.cc
@@ -193,7 +195,6 @@ facebook-ilham.blogspot.com
 facebook-in.blogspot.com
 facebook-links.blogspot.com
 facebook-login-be.blogspot.com
-facebook-login-center.vercel.app
 facebook-login-it.blogspot.com
 facebook-login-page.blogspot.com
 facebook-login-pages.blogspot.com
@@ -211,7 +212,6 @@ facebook-services-login.blogspot.com
 facebook-seven-xi.vercel.app
 facebook-six-delta.vercel.app
 facebook-space.blogspot.com
-facebook-support-contact.vercel.app
 facebook-system.blogspot.com
 facebook-theta.vercel.app
 facebook-three-xi.vercel.app
@@ -260,6 +260,7 @@ fedexairline.shop
 fedexlabelcheck.site
 fedextrackinc.vercel.app
 fifa-careerpath.com
+findiphone-icloud.com
 flyingnepal.com
 fmclassicos.com
 fnamazon.com
@@ -316,7 +317,6 @@ hsbc-sec.com
 huge-whatsapp.hk.cn
 icloud-a-in.com
 icloud-finm.com
-icloud-imaps.center
 icloudfindmy.click
 icloudhelp.com
 idfind-icloud.com
@@ -334,14 +334,12 @@ instagram-frontpage.vercel.app
 instagram-groupe-invite.vercel.app
 instagram-inky.vercel.app
 instagram-jennifer.blogspot.com
-instagram-login-account.vercel.app
 instagram-login-pi-seven.vercel.app
 instagram-new-version.vercel.app
 instagram-one-alpha.vercel.app
 instagram-open.blogspot.com
 instagram-register.blogspot.com
 instagram-services.com
-instagram-seven-xi.vercel.app
 instagram-teal.vercel.app
 instagram-three-xi.vercel.app
 instagram-tip.blogspot.com
@@ -383,6 +381,7 @@ isha-dev.com
 itau-cassino.com
 itau-snowy.vercel.app
 itauuy.vercel.app
+itunes-cards.com
 jayaram0550.github.io
 jobson-whatsapp.com
 kcucoin-login.gitbook.io
@@ -399,6 +398,7 @@ kucoinprologin.gitbook.io
 kucoinrewards.blogspot.com
 kucoins-logins.gitbook.io
 kucoinspro.com
+kucoinu.com
 kunden-revolut.online
 ledger-live-login-web.square.site
 ledzer-live.square.site
@@ -462,7 +462,6 @@ microsoftsafety.com
 microsoftsignin.azurewebsites.net
 microsoftwordob.blogspot.com
 monjaro-amazon.com
-moonstream-instagram-com.vercel.app
 my-coinbase.vercel.app
 my-kraken.com
 mydhlapp.com
@@ -477,7 +476,6 @@ netflix-homepage-pi.vercel.app
 netflix-signin-update-payment-secured-billing-mainapp.8-219-97-148.cpanel.site
 netflix-updateinfo.com
 netflix-updatepayment.com
-netflix-verification.online
 netflix-web-site-three.vercel.app
 netflix.surf
 netflix6.com
@@ -502,6 +500,7 @@ openanthropic.com
 opensea-six.vercel.app
 opensealogin1.blogspot.com
 openseavxr.vercel.app
+order3194.shop
 order38131.shop
 orientethanol.com
 outlook-notifications.com
@@ -528,6 +527,7 @@ ph-whatsapp.com
 photos-instagram.vercel.app
 pivotino.com
 pl-6435523432.shop
+pl-offerta-72082-80280-80281-13312.sbs
 plat-forme.com
 platform-kraken.cc
 play-amazon.site
@@ -545,12 +545,12 @@ pub-0cfebde8c0e84b7c8d3ca8168e9e7217.r2.dev
 qgisai.cn
 qubetracker.com
 r-facebook.blogspot.com
-rbxprime.vip
 recover-paypal-p73809.com
 recreate-instagrampage.vercel.app
 remboursement-confirmation-vinted.bolt.host
 reserveringenavonturenboerderij.nl
 rev.it
+roblox-login.com
 roblox.com.ag
 roblox.com.bo
 roblox.com.ee
@@ -581,6 +581,7 @@ seurexpress.wpenginepowered.com
 seurivxl.com
 seurivxl.vip
 sexy-whatsapp.blogspot.com
+shugarts-lawn-garden.com
 signin-myspace.com
 sk-facebook.blogspot.com
 smallflyingarts.net
@@ -660,6 +661,7 @@ vodafone-business-berlin.store
 vpnuse.eu.org
 wap--whatsapp.com
 wapstatic--whatsapp.com
+webopens.com
 webpage-edge-start-trezo.pages.dev
 weeblysite.com
 wellsfargo-finance.com

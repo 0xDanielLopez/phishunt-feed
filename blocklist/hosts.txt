@@ -1,6 +1,6 @@
 # phishunt.io blocklist - hosts file format
-# Entries: 703
-# Updated: 2026-12-29T19:58:29Z
+# Entries: 705
+# Updated: 2026-12-30T06:30:30Z
 # License: CC0 1.0
 # Source: https://phishunt.io/blocklist/hosts.txt
 # https://phishunt.io
@@ -11,7 +11,6 @@
 0.0.0.0 2017-facebook.blogspot.com
 0.0.0.0 316713-kraken.com
 0.0.0.0 32173-coinbase.com
-0.0.0.0 525613.click
 0.0.0.0 838328-coinbase.com
 0.0.0.0 95921-kraken.com
 0.0.0.0 a2zapk.co
@@ -28,18 +27,19 @@
 0.0.0.0 amaz0n.com-verification-need-updateam4r.162-222-205-219.cpanel.site
 0.0.0.0 amazon-a.com
 0.0.0.0 amazon-game-online.life
-0.0.0.0 amazon-harshdeep.vercel.app
 0.0.0.0 amazon-order-827b23.netlify.app
 0.0.0.0 amazon-order-service.us
 0.0.0.0 amazon-publishers.co
 0.0.0.0 amazon-section-opal.vercel.app
 0.0.0.0 amazon-slots.digital
+0.0.0.0 amazon-us-1k.netlify.app
 0.0.0.0 americanexpresstransportation.com
 0.0.0.0 amnesiacuracao.com
 0.0.0.0 app-facebook.vercel.app
 0.0.0.0 app-whatsapp-hl.com
 0.0.0.0 app81-facebook.blogspot.com
 0.0.0.0 apple-account-check.com
+0.0.0.0 apple-icloudfind.info
 0.0.0.0 appleid-icloudmac.com
 0.0.0.0 aramazon.yachts
 0.0.0.0 arbisoft.pk
@@ -56,7 +56,6 @@
 0.0.0.0 battery-ledger-live-login-cdn-us-ch-nine.vercel.app
 0.0.0.0 battery-support-ledger-livelogin-e7-mu.vercel.app
 0.0.0.0 battery-support-ledger-livelogin-e7.vercel.app
-0.0.0.0 bbva-online.com
 0.0.0.0 bbvalues.uk
 0.0.0.0 berbagi-facebook.blogspot.com
 0.0.0.0 beritanasional.eu.org
@@ -83,6 +82,7 @@
 0.0.0.0 bradesco-netempresa.digital
 0.0.0.0 bradesco-principalconvite.world
 0.0.0.0 bradescodigital-american.express
+0.0.0.0 bradescoempresa.pro
 0.0.0.0 brasil-facebook.blogspot.com
 0.0.0.0 buscarmi-icloud.app
 0.0.0.0 by-binance.cn
@@ -126,7 +126,9 @@
 0.0.0.0 com-microsoftonline-ondrive.ca
 0.0.0.0 com-onedrive-folder.com
 0.0.0.0 com-security.vip
-0.0.0.0 com.tl
+0.0.0.0 com-token.cc
+0.0.0.0 com-user.cc
+0.0.0.0 com-web3.cc
 0.0.0.0 connect-trezorr-io-start-us.pages.dev
 0.0.0.0 connectw.com.au
 0.0.0.0 correosncr.cc
@@ -193,7 +195,6 @@
 0.0.0.0 facebook-in.blogspot.com
 0.0.0.0 facebook-links.blogspot.com
 0.0.0.0 facebook-login-be.blogspot.com
-0.0.0.0 facebook-login-center.vercel.app
 0.0.0.0 facebook-login-it.blogspot.com
 0.0.0.0 facebook-login-page.blogspot.com
 0.0.0.0 facebook-login-pages.blogspot.com
@@ -211,7 +212,6 @@
 0.0.0.0 facebook-seven-xi.vercel.app
 0.0.0.0 facebook-six-delta.vercel.app
 0.0.0.0 facebook-space.blogspot.com
-0.0.0.0 facebook-support-contact.vercel.app
 0.0.0.0 facebook-system.blogspot.com
 0.0.0.0 facebook-theta.vercel.app
 0.0.0.0 facebook-three-xi.vercel.app
@@ -260,6 +260,7 @@
 0.0.0.0 fedexlabelcheck.site
 0.0.0.0 fedextrackinc.vercel.app
 0.0.0.0 fifa-careerpath.com
+0.0.0.0 findiphone-icloud.com
 0.0.0.0 flyingnepal.com
 0.0.0.0 fmclassicos.com
 0.0.0.0 fnamazon.com
@@ -316,7 +317,6 @@
 0.0.0.0 huge-whatsapp.hk.cn
 0.0.0.0 icloud-a-in.com
 0.0.0.0 icloud-finm.com
-0.0.0.0 icloud-imaps.center
 0.0.0.0 icloudfindmy.click
 0.0.0.0 icloudhelp.com
 0.0.0.0 idfind-icloud.com
@@ -334,14 +334,12 @@
 0.0.0.0 instagram-groupe-invite.vercel.app
 0.0.0.0 instagram-inky.vercel.app
 0.0.0.0 instagram-jennifer.blogspot.com
-0.0.0.0 instagram-login-account.vercel.app
 0.0.0.0 instagram-login-pi-seven.vercel.app
 0.0.0.0 instagram-new-version.vercel.app
 0.0.0.0 instagram-one-alpha.vercel.app
 0.0.0.0 instagram-open.blogspot.com
 0.0.0.0 instagram-register.blogspot.com
 0.0.0.0 instagram-services.com
-0.0.0.0 instagram-seven-xi.vercel.app
 0.0.0.0 instagram-teal.vercel.app
 0.0.0.0 instagram-three-xi.vercel.app
 0.0.0.0 instagram-tip.blogspot.com
@@ -383,6 +381,7 @@
 0.0.0.0 itau-cassino.com
 0.0.0.0 itau-snowy.vercel.app
 0.0.0.0 itauuy.vercel.app
+0.0.0.0 itunes-cards.com
 0.0.0.0 jayaram0550.github.io
 0.0.0.0 jobson-whatsapp.com
 0.0.0.0 kcucoin-login.gitbook.io
@@ -399,6 +398,7 @@
 0.0.0.0 kucoinrewards.blogspot.com
 0.0.0.0 kucoins-logins.gitbook.io
 0.0.0.0 kucoinspro.com
+0.0.0.0 kucoinu.com
 0.0.0.0 kunden-revolut.online
 0.0.0.0 ledger-live-login-web.square.site
 0.0.0.0 ledzer-live.square.site
@@ -462,7 +462,6 @@
 0.0.0.0 microsoftsignin.azurewebsites.net
 0.0.0.0 microsoftwordob.blogspot.com
 0.0.0.0 monjaro-amazon.com
-0.0.0.0 moonstream-instagram-com.vercel.app
 0.0.0.0 my-coinbase.vercel.app
 0.0.0.0 my-kraken.com
 0.0.0.0 mydhlapp.com
@@ -477,7 +476,6 @@
 0.0.0.0 netflix-signin-update-payment-secured-billing-mainapp.8-219-97-148.cpanel.site
 0.0.0.0 netflix-updateinfo.com
 0.0.0.0 netflix-updatepayment.com
-0.0.0.0 netflix-verification.online
 0.0.0.0 netflix-web-site-three.vercel.app
 0.0.0.0 netflix.surf
 0.0.0.0 netflix6.com
@@ -502,6 +500,7 @@
 0.0.0.0 opensea-six.vercel.app
 0.0.0.0 opensealogin1.blogspot.com
 0.0.0.0 openseavxr.vercel.app
+0.0.0.0 order3194.shop
 0.0.0.0 order38131.shop
 0.0.0.0 orientethanol.com
 0.0.0.0 outlook-notifications.com
@@ -528,6 +527,7 @@
 0.0.0.0 photos-instagram.vercel.app
 0.0.0.0 pivotino.com
 0.0.0.0 pl-6435523432.shop
+0.0.0.0 pl-offerta-72082-80280-80281-13312.sbs
 0.0.0.0 plat-forme.com
 0.0.0.0 platform-kraken.cc
 0.0.0.0 play-amazon.site
@@ -545,12 +545,12 @@
 0.0.0.0 qgisai.cn
 0.0.0.0 qubetracker.com
 0.0.0.0 r-facebook.blogspot.com
-0.0.0.0 rbxprime.vip
 0.0.0.0 recover-paypal-p73809.com
 0.0.0.0 recreate-instagrampage.vercel.app
 0.0.0.0 remboursement-confirmation-vinted.bolt.host
 0.0.0.0 reserveringenavonturenboerderij.nl
 0.0.0.0 rev.it
+0.0.0.0 roblox-login.com
 0.0.0.0 roblox.com.ag
 0.0.0.0 roblox.com.bo
 0.0.0.0 roblox.com.ee
@@ -581,6 +581,7 @@
 0.0.0.0 seurivxl.com
 0.0.0.0 seurivxl.vip
 0.0.0.0 sexy-whatsapp.blogspot.com
+0.0.0.0 shugarts-lawn-garden.com
 0.0.0.0 signin-myspace.com
 0.0.0.0 sk-facebook.blogspot.com
 0.0.0.0 smallflyingarts.net
@@ -660,6 +661,7 @@
 0.0.0.0 vpnuse.eu.org
 0.0.0.0 wap--whatsapp.com
 0.0.0.0 wapstatic--whatsapp.com
+0.0.0.0 webopens.com
 0.0.0.0 webpage-edge-start-trezo.pages.dev
 0.0.0.0 weeblysite.com
 0.0.0.0 wellsfargo-finance.com
