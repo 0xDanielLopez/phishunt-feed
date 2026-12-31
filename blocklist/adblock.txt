@@ -1,6 +1,6 @@
 ! phishunt.io blocklist - uBlock Origin / AdGuard filter list
-! Entries: 704
-! Updated: 2026-12-31T06:24:06Z
+! Entries: 696
+! Updated: 2026-12-31T19:51:32Z
 ! License: CC0 1.0
 ! Source: https://phishunt.io/blocklist/adblock.txt
 ! https://phishunt.io
@@ -24,14 +24,13 @@
 ||agentforce.cc^
 ||alibabacn.cn^
 ||alibabamobaile.ir^
-||all-music-spotify-vnzx.netlify.app^
 ||allegro.works^
 ||amaz0n.com-verification-need-update.162-222-205-219.cpanel.site^
 ||amaz0n.com-verification-need-updateam4r.162-222-205-219.cpanel.site^
 ||amazon-a.com^
 ||amazon-game-online.life^
 ||amazon-order-827b23.netlify.app^
-||amazon-order-service.us^
+||amazon-promocode.com^
 ||amazon-publishers.co^
 ||amazon-section-opal.vercel.app^
 ||amazon-slots.digital^
@@ -58,6 +57,7 @@
 ||b35159-facebookebertlangcom-3133.site.rb-hosting.io^
 ||bankofamericatreasury.info^
 ||barclaysea.com^
+||bbvaclub.buzz^
 ||bbvalues.uk^
 ||berbagi-facebook.blogspot.com^
 ||beritanasional.eu.org^
@@ -68,7 +68,6 @@
 ||bill-netflix-dashboard-account.03-022-22-000.cpanel.site^
 ||binance-pnl.vercel.app^
 ||binance-promo-code.vercel.app^
-||binance-red-packet.vercel.app^
 ||binance-referral-code-btcbonus.vercel.app^
 ||binance-register.blogspot.com^
 ||binanceii.com^
@@ -81,7 +80,6 @@
 ||boost-coinbase-verify.firebaseapp.com^
 ||boost-coinbase-verify.web.app^
 ||bradesco-netempresa.digital^
-||bradescodigital-american.express^
 ||bradescoempresa.pro^
 ||brasil-facebook.blogspot.com^
 ||buscarmi-icloud.app^
@@ -92,11 +90,13 @@
 ||cek-profil-facebook-com1fgv234vdxytr6.blogspot.com^
 ||chat-whatsapp-phi.vercel.app^
 ||chat-whatsapp-verif.vercel.app^
+||chatgpt-8kg.pages.dev^
 ||chatgpt-vwas-us.com^
 ||chatgptown.cn^
 ||chatgptuser.cloud^
 ||christchapel.org.ng^
 ||click-facebook.blogspot.com^
+||cloudsign.site^
 ||coinbase-109015.square.site^
 ||coinbase-advanced-trial.pages.dev^
 ||coinbase-beryl.vercel.app^
@@ -106,7 +106,6 @@
 ||coinbase-redirector.web.app^
 ||coinbase-signin.firebaseapp.com^
 ||coinbase-signin.web.app^
-||coinbase-support-center.com^
 ||coinbase-supportdesk.vercel.app^
 ||coinbase.am.in^
 ||coinbaseassets.com^
@@ -120,14 +119,9 @@
 ||coinbaseupdate.weebly.com^
 ||coinbasewalletsupport.vercel.app^
 ||coinbaseweb3wallet.com^
-||com-acc.cc^
 ||com-microsoft-onedrive.ca^
 ||com-microsoftonline-ondrive.ca^
 ||com-onedrive-folder.com^
-||com-s.cc^
-||com-token.cc^
-||com-user.cc^
-||com-web3.cc^
 ||connect-trezorr-io-start-us.pages.dev^
 ||content.notifice-google.pro^
 ||correosncr.cc^
@@ -142,6 +136,8 @@
 ||dhl-express-dev.firebaseapp.com^
 ||discoveryloft.com^
 ||docs-ledgrr-eng.square.site^
+||dpd-ie-pack.ink^
+||dpd-ie-pack.xin^
 ||dpd-lalnira.click^
 ||dpd-norvexa.com^
 ||dpd-packages.club^
@@ -209,6 +205,7 @@
 ||facebook-seven-xi.vercel.app^
 ||facebook-six-delta.vercel.app^
 ||facebook-space.blogspot.com^
+||facebook-support-189876.de^
 ||facebook-system.blogspot.com^
 ||facebook-theta.vercel.app^
 ||facebook-three-xi.vercel.app^
@@ -257,6 +254,7 @@
 ||fedexlabelcheck.site^
 ||fedextrackinc.vercel.app^
 ||findiphone-icloud.com^
+||findmysystem-icloud.site^
 ||flyingnepal.com^
 ||fmclassicos.com^
 ||fnamazon.com^
@@ -374,9 +372,11 @@
 ||isha-dev.com^
 ||itau-cassino.com^
 ||itau-snowy.vercel.app^
+||itauempresa.com^
 ||itunes-cards.com^
 ||jayaram0550.github.io^
 ||jobson-whatsapp.com^
+||join-my-group-whatsapp-13k.pages.dev^
 ||kata0003.net^
 ||kcucoin-login.gitbook.io^
 ||kraken-tor.co.com^
@@ -388,7 +388,6 @@
 ||kucoinloign.gitbook.io^
 ||kucoinprologin.gitbook.io^
 ||kucoinrewards.blogspot.com^
-||kucoins-logins.gitbook.io^
 ||kucoinspro.com^
 ||kucoinu.com^
 ||kunden-revolut.online^
@@ -401,7 +400,6 @@
 ||login-facebookaccount.blogspot.com^
 ||login-my-facebook.blogspot.com^
 ||login-page-instagram.blogspot.com^
-||login-page-instagram.vercel.app^
 ||lovefive-facebook.blogspot.com^
 ||ly-facebook.blogspot.com^
 ||m--whatsapp.com^
@@ -449,7 +447,6 @@
 ||microsoft365updates.com^
 ||microsoftjk.eu.org^
 ||microsoftonline-sharepoint.online^
-||microsoftonlinesecurity.com^
 ||microsoftsafety.com^
 ||microsoftsignin.azurewebsites.net^
 ||microsoftwordob.blogspot.com^
@@ -459,7 +456,6 @@
 ||myaccount.notifice-google.pro^
 ||mydhlapp.com^
 ||neda-facebook.blogspot.com^
-||nenadic.net^
 ||netflix-app-u4o2.vercel.app^
 ||netflix-clown-blush.vercel.app^
 ||netflix-coral-zeta.vercel.app^
@@ -508,7 +504,6 @@
 ||pagina-inicial-instagram-anesoledar.vercel.app^
 ||pagina-inicial-instagram.vercel.app^
 ||pagina-instagram.vercel.app^
-||paykmc.com^
 ||payment-verify-amazon.com^
 ||paypal-flax-three.vercel.app^
 ||paypal-password.blogspot.com^
@@ -522,7 +517,6 @@
 ||photos-instagram.vercel.app^
 ||pivotino.com^
 ||pl-6435523432.shop^
-||pl-offerta-72082-80280-80281-13312.sbs^
 ||plat-forme.com^
 ||platform-kraken.cc^
 ||play-amazon.site^
@@ -548,6 +542,7 @@
 ||roblox-login.com^
 ||roblox.com.ag^
 ||roblox.com.et^
+||roblox.com.gr^
 ||roblox.com.kz^
 ||roblox.com.pt^
 ||roblox.com.ss^
@@ -568,7 +563,6 @@
 ||securedsupport-coinbase.com^
 ||securelinkvault.com^
 ||security-google.my.id^
-||sell-roblox-accounts-for-robux-discord.pages.dev^
 ||service-microsoft.info^
 ||seurespana2.wpenginepowered.com^
 ||seurexpress.wpenginepowered.com^
@@ -650,7 +644,6 @@
 ||verifica.notifice-google.pro^
 ||verificaordine-vinted.com^
 ||verification-amaz0n-u8aw2.162-222-205-219.cpanel.site^
-||view-google.com^
 ||viewclass.com^
 ||viewpackagetracking.com^
 ||vinted-order453.com^
@@ -694,7 +687,6 @@
 ||www.www.www.www.appleid-support-security-verify.8-219-97-148.cpanel.site^
 ||www.www.www.www.netflix-dashboard-login.8-219-97-148.cpanel.site^
 ||www.www.www.www.www.appleid-support-security-verify.8-219-97-148.cpanel.site^
-||xcellservices.com^
 ||xn--nstagram-skb.net^
 ||xp-amazon.com^
 ||xr-amazon.com^

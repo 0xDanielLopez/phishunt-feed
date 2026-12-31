@@ -1,6 +1,6 @@
 # phishunt.io blocklist - hosts file format
-# Entries: 704
-# Updated: 2026-12-31T06:24:05Z
+# Entries: 696
+# Updated: 2026-12-31T19:51:31Z
 # License: CC0 1.0
 # Source: https://phishunt.io/blocklist/hosts.txt
 # https://phishunt.io
@@ -24,14 +24,13 @@
 0.0.0.0 agentforce.cc
 0.0.0.0 alibabacn.cn
 0.0.0.0 alibabamobaile.ir
-0.0.0.0 all-music-spotify-vnzx.netlify.app
 0.0.0.0 allegro.works
 0.0.0.0 amaz0n.com-verification-need-update.162-222-205-219.cpanel.site
 0.0.0.0 amaz0n.com-verification-need-updateam4r.162-222-205-219.cpanel.site
 0.0.0.0 amazon-a.com
 0.0.0.0 amazon-game-online.life
 0.0.0.0 amazon-order-827b23.netlify.app
-0.0.0.0 amazon-order-service.us
+0.0.0.0 amazon-promocode.com
 0.0.0.0 amazon-publishers.co
 0.0.0.0 amazon-section-opal.vercel.app
 0.0.0.0 amazon-slots.digital
@@ -58,6 +57,7 @@
 0.0.0.0 b35159-facebookebertlangcom-3133.site.rb-hosting.io
 0.0.0.0 bankofamericatreasury.info
 0.0.0.0 barclaysea.com
+0.0.0.0 bbvaclub.buzz
 0.0.0.0 bbvalues.uk
 0.0.0.0 berbagi-facebook.blogspot.com
 0.0.0.0 beritanasional.eu.org
@@ -68,7 +68,6 @@
 0.0.0.0 bill-netflix-dashboard-account.03-022-22-000.cpanel.site
 0.0.0.0 binance-pnl.vercel.app
 0.0.0.0 binance-promo-code.vercel.app
-0.0.0.0 binance-red-packet.vercel.app
 0.0.0.0 binance-referral-code-btcbonus.vercel.app
 0.0.0.0 binance-register.blogspot.com
 0.0.0.0 binanceii.com
@@ -81,7 +80,6 @@
 0.0.0.0 boost-coinbase-verify.firebaseapp.com
 0.0.0.0 boost-coinbase-verify.web.app
 0.0.0.0 bradesco-netempresa.digital
-0.0.0.0 bradescodigital-american.express
 0.0.0.0 bradescoempresa.pro
 0.0.0.0 brasil-facebook.blogspot.com
 0.0.0.0 buscarmi-icloud.app
@@ -92,11 +90,13 @@
 0.0.0.0 cek-profil-facebook-com1fgv234vdxytr6.blogspot.com
 0.0.0.0 chat-whatsapp-phi.vercel.app
 0.0.0.0 chat-whatsapp-verif.vercel.app
+0.0.0.0 chatgpt-8kg.pages.dev
 0.0.0.0 chatgpt-vwas-us.com
 0.0.0.0 chatgptown.cn
 0.0.0.0 chatgptuser.cloud
 0.0.0.0 christchapel.org.ng
 0.0.0.0 click-facebook.blogspot.com
+0.0.0.0 cloudsign.site
 0.0.0.0 coinbase-109015.square.site
 0.0.0.0 coinbase-advanced-trial.pages.dev
 0.0.0.0 coinbase-beryl.vercel.app
@@ -106,7 +106,6 @@
 0.0.0.0 coinbase-redirector.web.app
 0.0.0.0 coinbase-signin.firebaseapp.com
 0.0.0.0 coinbase-signin.web.app
-0.0.0.0 coinbase-support-center.com
 0.0.0.0 coinbase-supportdesk.vercel.app
 0.0.0.0 coinbase.am.in
 0.0.0.0 coinbaseassets.com
@@ -120,14 +119,9 @@
 0.0.0.0 coinbaseupdate.weebly.com
 0.0.0.0 coinbasewalletsupport.vercel.app
 0.0.0.0 coinbaseweb3wallet.com
-0.0.0.0 com-acc.cc
 0.0.0.0 com-microsoft-onedrive.ca
 0.0.0.0 com-microsoftonline-ondrive.ca
 0.0.0.0 com-onedrive-folder.com
-0.0.0.0 com-s.cc
-0.0.0.0 com-token.cc
-0.0.0.0 com-user.cc
-0.0.0.0 com-web3.cc
 0.0.0.0 connect-trezorr-io-start-us.pages.dev
 0.0.0.0 content.notifice-google.pro
 0.0.0.0 correosncr.cc
@@ -142,6 +136,8 @@
 0.0.0.0 dhl-express-dev.firebaseapp.com
 0.0.0.0 discoveryloft.com
 0.0.0.0 docs-ledgrr-eng.square.site
+0.0.0.0 dpd-ie-pack.ink
+0.0.0.0 dpd-ie-pack.xin
 0.0.0.0 dpd-lalnira.click
 0.0.0.0 dpd-norvexa.com
 0.0.0.0 dpd-packages.club
@@ -209,6 +205,7 @@
 0.0.0.0 facebook-seven-xi.vercel.app
 0.0.0.0 facebook-six-delta.vercel.app
 0.0.0.0 facebook-space.blogspot.com
+0.0.0.0 facebook-support-189876.de
 0.0.0.0 facebook-system.blogspot.com
 0.0.0.0 facebook-theta.vercel.app
 0.0.0.0 facebook-three-xi.vercel.app
@@ -257,6 +254,7 @@
 0.0.0.0 fedexlabelcheck.site
 0.0.0.0 fedextrackinc.vercel.app
 0.0.0.0 findiphone-icloud.com
+0.0.0.0 findmysystem-icloud.site
 0.0.0.0 flyingnepal.com
 0.0.0.0 fmclassicos.com
 0.0.0.0 fnamazon.com
@@ -374,9 +372,11 @@
 0.0.0.0 isha-dev.com
 0.0.0.0 itau-cassino.com
 0.0.0.0 itau-snowy.vercel.app
+0.0.0.0 itauempresa.com
 0.0.0.0 itunes-cards.com
 0.0.0.0 jayaram0550.github.io
 0.0.0.0 jobson-whatsapp.com
+0.0.0.0 join-my-group-whatsapp-13k.pages.dev
 0.0.0.0 kata0003.net
 0.0.0.0 kcucoin-login.gitbook.io
 0.0.0.0 kraken-tor.co.com
@@ -388,7 +388,6 @@
 0.0.0.0 kucoinloign.gitbook.io
 0.0.0.0 kucoinprologin.gitbook.io
 0.0.0.0 kucoinrewards.blogspot.com
-0.0.0.0 kucoins-logins.gitbook.io
 0.0.0.0 kucoinspro.com
 0.0.0.0 kucoinu.com
 0.0.0.0 kunden-revolut.online
@@ -401,7 +400,6 @@
 0.0.0.0 login-facebookaccount.blogspot.com
 0.0.0.0 login-my-facebook.blogspot.com
 0.0.0.0 login-page-instagram.blogspot.com
-0.0.0.0 login-page-instagram.vercel.app
 0.0.0.0 lovefive-facebook.blogspot.com
 0.0.0.0 ly-facebook.blogspot.com
 0.0.0.0 m--whatsapp.com
@@ -449,7 +447,6 @@
 0.0.0.0 microsoft365updates.com
 0.0.0.0 microsoftjk.eu.org
 0.0.0.0 microsoftonline-sharepoint.online
-0.0.0.0 microsoftonlinesecurity.com
 0.0.0.0 microsoftsafety.com
 0.0.0.0 microsoftsignin.azurewebsites.net
 0.0.0.0 microsoftwordob.blogspot.com
@@ -459,7 +456,6 @@
 0.0.0.0 myaccount.notifice-google.pro
 0.0.0.0 mydhlapp.com
 0.0.0.0 neda-facebook.blogspot.com
-0.0.0.0 nenadic.net
 0.0.0.0 netflix-app-u4o2.vercel.app
 0.0.0.0 netflix-clown-blush.vercel.app
 0.0.0.0 netflix-coral-zeta.vercel.app
@@ -508,7 +504,6 @@
 0.0.0.0 pagina-inicial-instagram-anesoledar.vercel.app
 0.0.0.0 pagina-inicial-instagram.vercel.app
 0.0.0.0 pagina-instagram.vercel.app
-0.0.0.0 paykmc.com
 0.0.0.0 payment-verify-amazon.com
 0.0.0.0 paypal-flax-three.vercel.app
 0.0.0.0 paypal-password.blogspot.com
@@ -522,7 +517,6 @@
 0.0.0.0 photos-instagram.vercel.app
 0.0.0.0 pivotino.com
 0.0.0.0 pl-6435523432.shop
-0.0.0.0 pl-offerta-72082-80280-80281-13312.sbs
 0.0.0.0 plat-forme.com
 0.0.0.0 platform-kraken.cc
 0.0.0.0 play-amazon.site
@@ -548,6 +542,7 @@
 0.0.0.0 roblox-login.com
 0.0.0.0 roblox.com.ag
 0.0.0.0 roblox.com.et
+0.0.0.0 roblox.com.gr
 0.0.0.0 roblox.com.kz
 0.0.0.0 roblox.com.pt
 0.0.0.0 roblox.com.ss
@@ -568,7 +563,6 @@
 0.0.0.0 securedsupport-coinbase.com
 0.0.0.0 securelinkvault.com
 0.0.0.0 security-google.my.id
-0.0.0.0 sell-roblox-accounts-for-robux-discord.pages.dev
 0.0.0.0 service-microsoft.info
 0.0.0.0 seurespana2.wpenginepowered.com
 0.0.0.0 seurexpress.wpenginepowered.com
@@ -650,7 +644,6 @@
 0.0.0.0 verifica.notifice-google.pro
 0.0.0.0 verificaordine-vinted.com
 0.0.0.0 verification-amaz0n-u8aw2.162-222-205-219.cpanel.site
-0.0.0.0 view-google.com
 0.0.0.0 viewclass.com
 0.0.0.0 viewpackagetracking.com
 0.0.0.0 vinted-order453.com
@@ -694,7 +687,6 @@
 0.0.0.0 www.www.www.www.appleid-support-security-verify.8-219-97-148.cpanel.site
 0.0.0.0 www.www.www.www.netflix-dashboard-login.8-219-97-148.cpanel.site
 0.0.0.0 www.www.www.www.www.appleid-support-security-verify.8-219-97-148.cpanel.site
-0.0.0.0 xcellservices.com
 0.0.0.0 xn--nstagram-skb.net
 0.0.0.0 xp-amazon.com
 0.0.0.0 xr-amazon.com
