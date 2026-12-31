@@ -1,6 +1,6 @@
 # phishunt.io blocklist - plain domain list (Pi-hole compatible)
-# Entries: 716
-# Updated: 2026-12-30T19:33:04Z
+# Entries: 704
+# Updated: 2026-12-31T06:20:00Z
 # License: CC0 1.0
 # Source: https://phishunt.io/blocklist/domains.txt
 # https://phishunt.io
@@ -10,7 +10,6 @@
 1056804.com
 1lets3.com
 2017-facebook.blogspot.com
-316713-kraken.com
 32173-coinbase.com
 838328-coinbase.com
 95921-kraken.com
@@ -18,6 +17,7 @@ a2zapk.co
 a2zapk.dev
 account-apple.app
 accounts.notifice-google.pro
+accountverification-amazon.com
 add-tx2-kraken.com
 adobegivesthanks.com
 adobeinthepalms.com
@@ -43,11 +43,13 @@ app-whatsapp-hl.com
 app81-facebook.blogspot.com
 apple-account-check.com
 apple-icloudfind.info
+apple-supporter.com
 appleid-icloudmac.com
 aramazon.yachts
 arbisoft.pk
 argocts.com
 asso-entrautres.fr
+atma-facebook.blogspot.com
 att-mail-108282.square.site
 att-mail-com-110087.square.site
 attmailerupdate-108544.square.site
@@ -56,9 +58,6 @@ avaturefed.net
 b35159-facebookebertlangcom-3133.site.rb-hosting.io
 bankofamericatreasury.info
 barclaysea.com
-battery-ledger-live-login-cdn-us-ch-nine.vercel.app
-battery-support-ledger-livelogin-e7-mu.vercel.app
-battery-support-ledger-livelogin-e7.vercel.app
 bbvalues.uk
 berbagi-facebook.blogspot.com
 beritanasional.eu.org
@@ -98,7 +97,6 @@ chatgptown.cn
 chatgptuser.cloud
 christchapel.org.ng
 click-facebook.blogspot.com
-cnw-binance.com.cn
 coinbase-109015.square.site
 coinbase-advanced-trial.pages.dev
 coinbase-beryl.vercel.app
@@ -126,7 +124,7 @@ com-acc.cc
 com-microsoft-onedrive.ca
 com-microsoftonline-ondrive.ca
 com-onedrive-folder.com
-com-security.vip
+com-s.cc
 com-token.cc
 com-user.cc
 com-web3.cc
@@ -151,9 +149,7 @@ dpd-polnexa.com
 drive-google.org
 drive03.com
 dropboxpdf.com
-e7-ledger-livelogin-battery-support.vercel.app
 ebay-phone-number.blogspot.com
-ebay-seller-center-managedpayments.vercel.app
 ebayoverseaonline.shop
 en-trezor-hardware-wallets.pages.dev
 eng-starts-trezor-io.pages.dev
@@ -299,13 +295,9 @@ googleyahooaol.com
 granometrics.io
 grupodns.com.br
 gruposuplidores.com
-hardware-wallete7-ledger-live-login.vercel.app
 hashnode.dev
 hellzing.my.id
-help-ledger-live-login-wallet-suppo-two.vercel.app
-help-ledger-live-loginwallet-suppor.vercel.app
 help-trezo-en-docs.pages.dev
-helpdesk-ledger-live-logincdn-us.vercel.app
 hk-whatsapp-live.com
 hk-whatsapp-now.com
 hk-whatsapp-talk.com
@@ -382,21 +374,17 @@ ionoscloud.com
 isha-dev.com
 itau-cassino.com
 itau-snowy.vercel.app
-itauuy.vercel.app
 itunes-cards.com
 jayaram0550.github.io
 jobson-whatsapp.com
 kata0003.net
 kcucoin-login.gitbook.io
 kraken-tor.co.com
-kuc0inlgin2.gitbook.io
 kuc0inlgin5.gitbook.io
 kucoin-referral-code-pt.vercel.app
 kucoinapp.pages.dev
 kucoindeep.com
 kucoinlogin.blogspot.com
-kucoinloginab.gitbook.io
-kucoinloginii-1.gitbook.io
 kucoinloign.gitbook.io
 kucoinprologin.gitbook.io
 kucoinrewards.blogspot.com
@@ -438,6 +426,7 @@ meet-googlee7563454656.pages.dev
 meet-googlee7823629056.pages.dev
 meraksoul.com
 mercadonagpt-pt.fyi
+merkuramazon.best
 mesontags.com
 metamask-connect.vercel.app
 metamask-login.vercel.app
@@ -558,6 +547,7 @@ reserveringenavonturenboerderij.nl
 rev.it
 roblox-login.com
 roblox.com.ag
+roblox.com.et
 roblox.com.kz
 roblox.com.pt
 roblox.com.ss
@@ -566,7 +556,6 @@ rodjagalli.com
 ruddycruzc.github.io
 sa-onedrive.com
 sagers.com
-samplel-ks6yxvur5-instagramm.vercel.app
 santander-dev-week.vercel.app
 santanderarena.cl
 santandercitas.com
@@ -579,6 +568,7 @@ secure-inbox.com
 securedsupport-coinbase.com
 securelinkvault.com
 security-google.my.id
+sell-roblox-accounts-for-robux-discord.pages.dev
 service-microsoft.info
 seurespana2.wpenginepowered.com
 seurexpress.wpenginepowered.com
@@ -596,6 +586,7 @@ spotifycareerswebsite.com
 spotifypremium.sh
 spotifypremiumapk.pk
 spotifypremiumz.net
+ssacffio.com
 ssl.notifice-google.pro
 sslip.io
 sso-auth-login.net
@@ -605,21 +596,17 @@ start-trezra-io.pages.dev
 static.notifice-google.pro
 steamcommunity.ing
 steuerquimica.cl
+storage-whatsapp.hk.cn
 strong-whatsapp.hk.cn
 strutsupportsystems.com
 sue-wellsfargo.com
 sugar-outlook.com
-support-coinbase-help.vercel.app
 support-netflix-konto.com
-support-wallet-ledger-live-login-cd-five.vercel.app
-support-wallet-ledger-live-login-cd-lyart.vercel.app
-support-wallet-ledger-live-logincdn.vercel.app
 support.zoom.us.on1.d165.dpdns.org
 support.zoom.us.trojan.d165.dpdns.org
 support.zoom.us.vless.d165.dpdns.org
 support24h.app
 swift-hsbc.com
-sylwester-2026-89953.sbs
 t4-kraken.com
 tamil.bid
 tara-facebook.blogspot.com
@@ -694,6 +681,7 @@ whatsappseprint.shop
 whatsappwebred.blogspot.com
 whatsappwebtop.blogspot.com
 whatsappzen.com
+wide-whatsapp.hk.cn
 wise-transfer.com
 ww-facebook.blogspot.com
 www-uspstracking.com
