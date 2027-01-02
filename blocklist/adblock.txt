@@ -1,16 +1,14 @@
 ! phishunt.io blocklist - uBlock Origin / AdGuard filter list
-! Entries: 698
-! Updated: 2027-01-01T19:52:49Z
+! Entries: 681
+! Updated: 2027-01-02T06:19:22Z
 ! License: CC0 1.0
 ! Source: https://phishunt.io/blocklist/adblock.txt
 ! https://phishunt.io
 ! Community-reported phishing domains. Use at your own risk.
 
-||064951-coinbase.com^
 ||1056804.com^
 ||1lets3.com^
 ||2017-facebook.blogspot.com^
-||32173-coinbase.com^
 ||838328-coinbase.com^
 ||a2zapk.co^
 ||a2zapk.dev^
@@ -18,7 +16,6 @@
 ||accounts.notifice-google.pro^
 ||add-tx2-kraken.com^
 ||adobegivesthanks.com^
-||adobeinthepalms.com^
 ||agentforce.cc^
 ||alibabacn.cn^
 ||alibabamobaile.ir^
@@ -44,7 +41,6 @@
 ||app-facebook.vercel.app^
 ||app-whatsapp-hl.com^
 ||app81-facebook.blogspot.com^
-||appcn-binance.com.cn^
 ||apple-account-check.com^
 ||apple-icloudfind.info^
 ||apple-supporter.com^
@@ -92,8 +88,6 @@
 ||cashappps.com^
 ||cc-binance.hl.cn^
 ||cek-profil-facebook-com1fgv234vdxytr6.blogspot.com^
-||chat-whatsapp-phi.vercel.app^
-||chat-whatsapp-verif.vercel.app^
 ||chatgpt-vwas-us.com^
 ||chatgptown.cn^
 ||chatgptuser.cloud^
@@ -117,12 +111,12 @@
 ||coinbaseprotect.com^
 ||coinbaserescue.com^
 ||coinbases-support.vercel.app^
-||coinbaseupdate.app^
 ||coinbasewalletsupport.vercel.app^
 ||coinbaseweb3wallet.com^
 ||com-microsoft-onedrive.ca^
 ||com-microsoftonline-ondrive.ca^
 ||com-onedrive-folder.com^
+||com-wallet.cc^
 ||connect-trezorr-io-start-us.pages.dev^
 ||content.notifice-google.pro^
 ||correosncr.cc^
@@ -147,9 +141,9 @@
 ||drive03.com^
 ||dropboxpdf.com^
 ||ebay-phone-number.blogspot.com^
+||ebaydess.com^
 ||ebayoverseaonline.shop^
 ||en-trezor-hardware-wallets.pages.dev^
-||encuestasseleccionadasconrecompensa.lat^
 ||eng-starts-trezor-io.pages.dev^
 ||epicgenetics.com^
 ||epicgtx.com^
@@ -169,7 +163,6 @@
 ||facebook-carol.blogspot.com^
 ||facebook-cdn.blogspot.com^
 ||facebook-channel.blogspot.com^
-||facebook-check.vercel.app^
 ||facebook-community.blogspot.com^
 ||facebook-developers.blogspot.com^
 ||facebook-do.blogspot.com^
@@ -208,14 +201,12 @@
 ||facebook-space.blogspot.com^
 ||facebook-system.blogspot.com^
 ||facebook-theta.vercel.app^
-||facebook-three-xi.vercel.app^
 ||facebook-trk.blogspot.com^
 ||facebook-verification-system3.blogspot.com^
 ||facebook-verification-system5.blogspot.com^
 ||facebook-visitantes.blogspot.com^
 ||facebook-vn-com.blogspot.com^
 ||facebook-vu.blogspot.com^
-||facebook-xi-coral.vercel.app^
 ||facebook1019key.blogspot.com^
 ||facebook24-facebook.blogspot.com^
 ||facebookaccountsmanager.blogspot.com^
@@ -261,9 +252,9 @@
 ||fnamazon.com^
 ||folder-onedrive-live.com^
 ||forsakens-crew-teman-facebook.blogspot.com^
+||fraserfrance.fr^
 ||fwh.is^
 ||fyqho.click^
-||g0ogle.com^
 ||gestorweb.cl^
 ||ggzh-google.com.cn^
 ||goaexplocation.com^
@@ -290,6 +281,7 @@
 ||googleplsky.com^
 ||googlerelayinbox.blogspot.com^
 ||googlereuniao.com.br^
+||googlettp.shop^
 ||googleyahooaol.com^
 ||granometrics.io^
 ||grupodns.com.br^
@@ -301,7 +293,6 @@
 ||hk-whatsapp-now.com^
 ||hk-whatsapp-talk.com^
 ||home-suite-trezor-io.pages.dev^
-||homecn-binance.com.cn^
 ||homezh-binance.com.cn^
 ||hopkinstrusted-onedrive.com^
 ||hopkintrusted-onedrive.com^
@@ -370,6 +361,7 @@
 ||ios-binance.cc^
 ||isha-dev.com^
 ||itau-cassino.com^
+||itau-personnalite.org^
 ||itau-snowy.vercel.app^
 ||itunes-cards.com^
 ||jayaram0550.github.io^
@@ -491,8 +483,7 @@
 ||opensea-six.vercel.app^
 ||opensealogin1.blogspot.com^
 ||openseavxr.vercel.app^
-||order3194.shop^
-||order38131.shop^
+||order28498.shop^
 ||orientethanol.com^
 ||outlook-notifications.com^
 ||outlook1.cc^
@@ -552,7 +543,6 @@
 ||sa-onedrive.com^
 ||sagers.com^
 ||santander-dev-week.vercel.app^
-||santander-serfin.com^
 ||santanderarena.cl^
 ||santandercitas.com^
 ||saque-instagram.com^
@@ -607,12 +597,9 @@
 ||tb-facebook.blogspot.com^
 ||teams-google.com^
 ||temporary.site^
-||test.ww17.jorgazsb.scotiabank-secure.info^
 ||theamazon.vercel.app^
 ||therelayservice.com^
-||thrift.ww17.jorgazsb.scotiabank-secure.info^
 ||trackingnumbers.org^
-||traefik.ww17.jorgazsb.scotiabank-secure.info^
 ||trezo-webs.zapier.app^
 ||trezo.shop^
 ||trezoorr--thego.gitbook.io^
@@ -624,15 +611,12 @@
 ||trezorsuite-app.gitbook.io^
 ||trezorwlthrds.gitbook.io^
 ||truegamefishing.com^
-||trustwallet-lime.vercel.app^
 ||trustwallet-tokentwtowner.vercel.app^
 ||trustwalletindia-beta.vercel.app^
 ||tunishopia.tn^
 ||twitterkk.com^
 ||undian-whatsapp58.blogspot.com^
-||university.ww17.jorgazsb.scotiabank-secure.info^
 ||updata.net.cn^
-||uploads.ww17.jorgazsb.scotiabank-secure.info^
 ||us-coinbase-pro-login.gitbook.io^
 ||us-trezr-start.pages.dev^
 ||usps-delivery-service.duckdns.org^
@@ -660,6 +644,7 @@
 ||whats-web-whatsapp.com^
 ||whatsapp-adeline-amara-angelica.vercel.app^
 ||whatsapp-dp-images.in^
+||whatsapp-message-queue.pages.dev^
 ||whatsapp-verify.blogspot.com^
 ||whatsapp.blogspot.com^
 ||whatsapp.my.canvasite.cn^
@@ -687,7 +672,6 @@
 ||www.www.www.www.appleid-support-security-verify.8-219-97-148.cpanel.site^
 ||www.www.www.www.netflix-dashboard-login.8-219-97-148.cpanel.site^
 ||www.www.www.www.www.appleid-support-security-verify.8-219-97-148.cpanel.site^
-||wwwl-roblox.com^
 ||xn--nstagram-skb.net^
 ||xp-amazon.com^
 ||xr-amazon.com^
@@ -702,5 +686,4 @@
 ||zda.com^
 ||zeta-facebook.blogspot.com^
 ||zh-google-chrome.com^
-||zhapp-binance.com.cn^
 ||zya.me^
