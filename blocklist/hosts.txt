@@ -1,6 +1,6 @@
 # phishunt.io blocklist - hosts file format
-# Entries: 681
-# Updated: 2027-01-02T06:17:11Z
+# Entries: 679
+# Updated: 2027-01-02T18:24:31Z
 # License: CC0 1.0
 # Source: https://phishunt.io/blocklist/hosts.txt
 # https://phishunt.io
@@ -15,6 +15,7 @@
 0.0.0.0 account-apple.app
 0.0.0.0 accounts.notifice-google.pro
 0.0.0.0 add-tx2-kraken.com
+0.0.0.0 adobe-xczjckcgqbuupwhxcbqtblpy.pages.dev
 0.0.0.0 adobegivesthanks.com
 0.0.0.0 agentforce.cc
 0.0.0.0 alibabacn.cn
@@ -66,6 +67,7 @@
 0.0.0.0 bill-account-netflix-dashboard.15-204-230-53.cpanel.site
 0.0.0.0 bill-account-netflix-dashboard.8-219-97-148.cpanel.site
 0.0.0.0 bill-netflix-dashboard-account.03-022-22-000.cpanel.site
+0.0.0.0 binance-k.com.cn
 0.0.0.0 binance-pnl.vercel.app
 0.0.0.0 binance-promo-code.vercel.app
 0.0.0.0 binance-referral-code-btcbonus.vercel.app
@@ -84,7 +86,6 @@
 0.0.0.0 brasil-facebook.blogspot.com
 0.0.0.0 buscarmi-icloud.app
 0.0.0.0 by-binance.cn
-0.0.0.0 cashapp-account-security-check.165-154-255-254.cpanel.site
 0.0.0.0 cashappps.com
 0.0.0.0 cc-binance.hl.cn
 0.0.0.0 cek-profil-facebook-com1fgv234vdxytr6.blogspot.com
@@ -93,6 +94,7 @@
 0.0.0.0 chatgptuser.cloud
 0.0.0.0 christchapel.org.ng
 0.0.0.0 click-facebook.blogspot.com
+0.0.0.0 cnsweb-whatsapp.com
 0.0.0.0 coinbase-advanced-trial.pages.dev
 0.0.0.0 coinbase-beryl.vercel.app
 0.0.0.0 coinbase-connetct.vercel.app
@@ -116,6 +118,7 @@
 0.0.0.0 com-microsoft-onedrive.ca
 0.0.0.0 com-microsoftonline-ondrive.ca
 0.0.0.0 com-onedrive-folder.com
+0.0.0.0 com-s.cc
 0.0.0.0 com-wallet.cc
 0.0.0.0 connect-trezorr-io-start-us.pages.dev
 0.0.0.0 content.notifice-google.pro
@@ -178,7 +181,6 @@
 0.0.0.0 facebook-hack-accounts.blogspot.com
 0.0.0.0 facebook-ic.blogspot.com
 0.0.0.0 facebook-ilham.blogspot.com
-0.0.0.0 facebook-images.eu
 0.0.0.0 facebook-in.blogspot.com
 0.0.0.0 facebook-links.blogspot.com
 0.0.0.0 facebook-login-be.blogspot.com
@@ -244,7 +246,6 @@
 0.0.0.0 facebookwebsite9.blogspot.com
 0.0.0.0 fedexairline.shop
 0.0.0.0 fedexcoin.com
-0.0.0.0 fedextrackinc.vercel.app
 0.0.0.0 findiphone-icloud.com
 0.0.0.0 findmysystem-icloud.site
 0.0.0.0 flyingnepal.com
@@ -281,12 +282,10 @@
 0.0.0.0 googleplsky.com
 0.0.0.0 googlerelayinbox.blogspot.com
 0.0.0.0 googlereuniao.com.br
-0.0.0.0 googlettp.shop
 0.0.0.0 googleyahooaol.com
 0.0.0.0 granometrics.io
 0.0.0.0 grupodns.com.br
 0.0.0.0 gruposuplidores.com
-0.0.0.0 hashnode.dev
 0.0.0.0 hellzing.my.id
 0.0.0.0 help-trezo-en-docs.pages.dev
 0.0.0.0 hk-whatsapp-live.com
@@ -321,6 +320,7 @@
 0.0.0.0 instagram-new-version.vercel.app
 0.0.0.0 instagram-one-alpha.vercel.app
 0.0.0.0 instagram-open.blogspot.com
+0.0.0.0 instagram-paginas.github.io
 0.0.0.0 instagram-register.blogspot.com
 0.0.0.0 instagram-services.com
 0.0.0.0 instagram-teal.vercel.app
@@ -330,6 +330,7 @@
 0.0.0.0 instagram5.vercel.app
 0.0.0.0 instagram90sedition.vercel.app
 0.0.0.0 instagramaccount.info
+0.0.0.0 instagrambusiness-supportcenter.pages.dev
 0.0.0.0 instagramchatsview999.blogspot.com
 0.0.0.0 instagramcoverrbrasilinstagram.blogspot.com
 0.0.0.0 instagramfollowers146.blogspot.com
@@ -397,13 +398,8 @@
 0.0.0.0 m4ntapaset.ink
 0.0.0.0 ma-amazon.com
 0.0.0.0 mail.amaz0n.com-verification-need-update.162-222-205-219.cpanel.site
-0.0.0.0 mail.cashapp-account-security-check.165-154-255-254.cpanel.site
-0.0.0.0 mail.cashapp-secure-account-access.165-154-255-254.cpanel.site
-0.0.0.0 mail.cashapp-verify-payment-info.165-154-255-254.cpanel.site
-0.0.0.0 mail.manage-cashapp-accountinformation.165-154-255-254.cpanel.site
 0.0.0.0 mail.verification-amaz0n-u8aw2.162-222-205-219.cpanel.site
 0.0.0.0 mail.verification-amaz0n-u8tk6.162-222-205-219.cpanel.site
-0.0.0.0 manage-cashapp-accountinformation.165-154-255-254.cpanel.site
 0.0.0.0 map-findmy-signin.live
 0.0.0.0 mb-facebook.blogspot.com
 0.0.0.0 meet-google.vip
@@ -439,8 +435,8 @@
 0.0.0.0 microsoft365updates.com
 0.0.0.0 microsoftjk.eu.org
 0.0.0.0 microsoftonline-sharepoint.online
-0.0.0.0 microsoftsafety.com
 0.0.0.0 microsoftsignin.azurewebsites.net
+0.0.0.0 microsofttac.com
 0.0.0.0 microsoftwordob.blogspot.com
 0.0.0.0 monjaro-amazon.com
 0.0.0.0 my-coinbase.vercel.app
@@ -458,6 +454,7 @@
 0.0.0.0 netflix-signin-update-payment-secured-billing-mainapp.8-219-97-148.cpanel.site
 0.0.0.0 netflix-updatepayment.com
 0.0.0.0 netflix-web-site-three.vercel.app
+0.0.0.0 netflix.com.gi
 0.0.0.0 netflix.surf
 0.0.0.0 netflix6.com
 0.0.0.0 netflixa.shop
@@ -483,7 +480,6 @@
 0.0.0.0 opensea-six.vercel.app
 0.0.0.0 opensealogin1.blogspot.com
 0.0.0.0 openseavxr.vercel.app
-0.0.0.0 order28498.shop
 0.0.0.0 orientethanol.com
 0.0.0.0 outlook-notifications.com
 0.0.0.0 outlook1.cc
@@ -496,18 +492,18 @@
 0.0.0.0 pagina-inicial-instagram.vercel.app
 0.0.0.0 pagina-instagram.vercel.app
 0.0.0.0 payment-verify-amazon.com
+0.0.0.0 paypal-com-aspi-dll.us
 0.0.0.0 paypal-password.blogspot.com
 0.0.0.0 paypal-sicherheits-check.com
 0.0.0.0 paypal-verify.vercel.app
 0.0.0.0 paypalbusterguanwangrukou.com.cn
 0.0.0.0 paypalcorp.blogspot.com
-0.0.0.0 paypalmoneyfree.com
 0.0.0.0 perfectgiftchoice.life
 0.0.0.0 ph-whatsapp.com
 0.0.0.0 photos-instagram.vercel.app
 0.0.0.0 pivotino.com
 0.0.0.0 pl-6435523432.shop
-0.0.0.0 pl-offerta-59215-47011-23317-30858.sbs
+0.0.0.0 pl-oferta9575424.sbs
 0.0.0.0 plat-forme.com
 0.0.0.0 platform-kraken.cc
 0.0.0.0 play-amazon.site
@@ -591,6 +587,7 @@
 0.0.0.0 support.zoom.us.vless.d165.dpdns.org
 0.0.0.0 support24h.app
 0.0.0.0 swift-hsbc.com
+0.0.0.0 systeme.io
 0.0.0.0 t4-kraken.com
 0.0.0.0 tamil.bid
 0.0.0.0 tara-facebook.blogspot.com
@@ -633,6 +630,7 @@
 0.0.0.0 viewpackagetracking.com
 0.0.0.0 vinted-order453.com
 0.0.0.0 vodafone-business-berlin.store
+0.0.0.0 vodafone-eg.netlify.app
 0.0.0.0 vpnuse.eu.org
 0.0.0.0 wap--whatsapp.com
 0.0.0.0 wapstatic--whatsapp.com
@@ -644,7 +642,6 @@
 0.0.0.0 whats-web-whatsapp.com
 0.0.0.0 whatsapp-adeline-amara-angelica.vercel.app
 0.0.0.0 whatsapp-dp-images.in
-0.0.0.0 whatsapp-message-queue.pages.dev
 0.0.0.0 whatsapp-verify.blogspot.com
 0.0.0.0 whatsapp.blogspot.com
 0.0.0.0 whatsapp.my.canvasite.cn
@@ -662,6 +659,7 @@
 0.0.0.0 wise-transfer.com
 0.0.0.0 ww-facebook.blogspot.com
 0.0.0.0 www-app-google.com
+0.0.0.0 www-google-vipp.com
 0.0.0.0 www-uspstracking.com
 0.0.0.0 www.dashboard-netflix-en-us-verification.8-219-97-148.cpanel.site
 0.0.0.0 www.netflix-dashboard-login.03-022-22-000.cpanel.site
@@ -676,8 +674,8 @@
 0.0.0.0 xp-amazon.com
 0.0.0.0 xr-amazon.com
 0.0.0.0 yahoo888.xyz
+0.0.0.0 yahooinbox-bolu.onrender.com
 0.0.0.0 yahool.com.cn
-0.0.0.0 ylpt5-6u4-dpdb-dl6vz-10122026-aa.pages.dev
 0.0.0.0 ytaccounts.notifice-google.pro
 0.0.0.0 ytopenai.eu.org
 0.0.0.0 z-facebook.blogspot.com
